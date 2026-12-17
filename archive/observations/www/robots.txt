@@ -1,0 +1,212 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: anthropic-ai
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: Claude-Web
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: GoogleOther
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: Applebot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: meta-externalagent
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: DuckAssistBot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: Bytespider
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: Diffbot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: cohere-ai
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+User-Agent: YouBot
+Allow: /
+Disallow: /api/
+Disallow: /cabinet/
+Disallow: /marketplace/
+Disallow: /merch
+Disallow: /fr/cabinet/
+Disallow: /fr/marche/
+Disallow: /fr/boutique
+
+Host: https://snow.ca
+Sitemap: https://snow.ca/sitemap.xml

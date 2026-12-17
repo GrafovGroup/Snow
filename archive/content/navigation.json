@@ -1,0 +1,1030 @@
+{
+  "switcher": {
+    "/": "/fr",
+    "/services": "/fr/services",
+    "/equipment": "/fr/equipement",
+    "/equipment/rentals": "/fr/equipement/location",
+    "/supplies": "/fr/fournitures",
+    "/cities": "/fr/villes",
+    "/tenders": "/fr/appels-offres",
+    "/resources": "/fr/ressources",
+    "/technology": "/fr/technologie",
+    "/technology/weather-intelligence": "/fr/technologie/intelligence-meteo",
+    "/insurance": "/fr/assurance",
+    "/marketplace": "/fr/marche",
+    "/merch": "/fr/boutique",
+    "/cabinet": "/fr/cabinet",
+    "/cabinet/account": "/fr/cabinet/compte",
+    "/about": "/fr/a-propos",
+    "/contact": "/fr/contact",
+    "/quote": "/fr/soumission",
+    "/privacy": "/fr/confidentialite",
+    "/terms": "/fr/conditions"
+  },
+  "menu": {
+    "en": [
+      {
+        "key": "Services",
+        "sub": "Snow Removal · Commercial · Residential · Ice Control · Roof · Hauling",
+        "href": "/services",
+        "items": [
+          {
+            "t": "Snow Removal",
+            "tag": "Most booked",
+            "img": "PLOW TRUCK",
+            "href": "/services/snow-removal"
+          },
+          {
+            "t": "Commercial",
+            "tag": "B2B",
+            "img": "COMMERCIAL LOT",
+            "href": "/services/commercial-snow-removal"
+          },
+          {
+            "t": "Residential",
+            "tag": "B2C",
+            "img": "DRIVEWAY",
+            "href": "/services/residential-snow-removal"
+          },
+          {
+            "t": "Ice Control",
+            "tag": "Critical",
+            "img": "SPREADER",
+            "href": "/services/ice-control"
+          },
+          {
+            "t": "Roof Clearing",
+            "tag": "Seasonal",
+            "img": "ROOF CREW",
+            "href": "/services/roof-snow-removal"
+          },
+          {
+            "t": "Hauling",
+            "tag": "Spring",
+            "img": "TIPPER",
+            "href": "/services/snow-hauling"
+          }
+        ]
+      },
+      {
+        "key": "Equipment",
+        "sub": "Snow Blowers · Plows · Salt Spreaders · Melters · Rentals",
+        "href": "/equipment",
+        "items": [
+          {
+            "t": "Snow Blowers",
+            "tag": "42 models",
+            "img": "BLOWER",
+            "href": "/equipment/snow-blowers"
+          },
+          {
+            "t": "Plows",
+            "tag": "28 models",
+            "img": "PLOW BLADE",
+            "href": "/equipment/snow-plows"
+          },
+          {
+            "t": "Salt Spreaders",
+            "tag": "18 models",
+            "img": "SPREADER",
+            "href": "/equipment/salt-spreaders"
+          },
+          {
+            "t": "Melters",
+            "tag": "9 models",
+            "img": "MELTER",
+            "href": "/equipment/snow-melters"
+          },
+          {
+            "t": "Skid-Steers",
+            "tag": "Rental",
+            "img": "SKID-STEER",
+            "href": "/equipment/rentals/skid-steer"
+          },
+          {
+            "t": "Used",
+            "tag": "1,210 listings",
+            "img": "USED",
+            "href": "/marketplace"
+          }
+        ]
+      },
+      {
+        "key": "Supplies",
+        "sub": "Ice Melt · Rock Salt · Calcium Chloride · Brine · Deicer",
+        "href": "/supplies",
+        "items": [
+          {
+            "t": "Ice Melt",
+            "tag": "Pet-safe",
+            "img": "ICE MELT",
+            "href": "/supplies/ice-melt"
+          },
+          {
+            "t": "Rock Salt",
+            "tag": "Bulk",
+            "img": "ROCK SALT",
+            "href": "/supplies/rock-salt"
+          },
+          {
+            "t": "Calcium Chloride",
+            "tag": "−32 °C rated",
+            "img": "CALCIUM",
+            "href": "/supplies/calcium-chloride"
+          },
+          {
+            "t": "Brine",
+            "tag": "Pre-treatment",
+            "img": "BRINE",
+            "href": "/supplies/brine-deicer"
+          },
+          {
+            "t": "Deicer",
+            "tag": "Liquid · granular",
+            "img": "DEICER",
+            "href": "/supplies/deicer"
+          }
+        ]
+      },
+      {
+        "key": "Marketplace",
+        "sub": "Buy · rent · sell used. 1,840 listings across Canada.",
+        "href": "/marketplace",
+        "items": [
+          {
+            "t": "Used Equipment",
+            "tag": "1,210 listings",
+            "img": "BOBCAT S650",
+            "href": "/marketplace"
+          },
+          {
+            "t": "Rentals",
+            "tag": "200 listings",
+            "img": "SKID-STEER · RENTAL",
+            "href": "/equipment"
+          },
+          {
+            "t": "Auctions",
+            "tag": "18 active",
+            "img": "AUCTION",
+            "href": "/marketplace"
+          },
+          {
+            "t": "List your gear",
+            "tag": "Free to list",
+            "img": "LIST · CTA",
+            "href": "/cabinet"
+          }
+        ]
+      },
+      {
+        "key": "Tenders",
+        "sub": "45 open public + private snow contracts across Canada.",
+        "href": "/tenders",
+        "items": [
+          {
+            "t": "Municipal",
+            "tag": "18 open",
+            "img": "MUNICIPAL",
+            "href": "/tenders",
+            "imgSlug": "tenders-municipal"
+          },
+          {
+            "t": "Corporate",
+            "tag": "14 open",
+            "img": "CORPORATE",
+            "href": "/tenders",
+            "imgSlug": "tenders-corporate"
+          },
+          {
+            "t": "Schools & hospitals",
+            "tag": "9 open",
+            "img": "INSTITUTIONAL",
+            "href": "/tenders",
+            "imgSlug": "tenders-schools"
+          },
+          {
+            "t": "Submit a tender",
+            "tag": "For posters",
+            "img": "POST · CTA",
+            "href": "/cabinet"
+          }
+        ]
+      },
+      {
+        "key": "Resources",
+        "sub": "Buyer guides, cost references, comparisons, how-tos.",
+        "href": "/resources",
+        "items": [
+          {
+            "t": "Best snow blower 2026",
+            "tag": "Buyer guide",
+            "img": "BUYER GUIDE",
+            "href": "/resources/guides/best-snow-blower-2026"
+          },
+          {
+            "t": "Calcium vs rock salt",
+            "tag": "Comparison",
+            "img": "COMPARE",
+            "href": "/resources/guides/calcium-vs-rock-salt"
+          },
+          {
+            "t": "Snow removal cost",
+            "tag": "Cost guide",
+            "img": "COST",
+            "href": "/resources/cost/snow-removal-cost"
+          }
+        ]
+      },
+      {
+        "key": "Cities",
+        "sub": "80+ Canadian cities, 10 provinces.",
+        "href": "/cities",
+        "items": [
+          {
+            "t": "Toronto",
+            "tag": "GTA",
+            "img": "TORONTO",
+            "href": "/cities/toronto"
+          },
+          {
+            "t": "Montreal",
+            "tag": "QC",
+            "img": "MONTREAL",
+            "href": "/cities/montreal"
+          },
+          {
+            "t": "Calgary",
+            "tag": "AB",
+            "img": "CALGARY",
+            "href": "/cities/calgary"
+          },
+          {
+            "t": "Vancouver",
+            "tag": "BC",
+            "img": "VANCOUVER",
+            "href": "/cities/vancouver"
+          },
+          {
+            "t": "Ottawa",
+            "tag": "ON",
+            "img": "OTTAWA",
+            "href": "/cities/ottawa"
+          },
+          {
+            "t": "All 80 cities",
+            "tag": "Directory",
+            "img": "CITIES",
+            "href": "/cities"
+          }
+        ]
+      },
+      {
+        "key": "Insurance",
+        "sub": "$5M GL on commercial · slip-and-fall defence · winter property.",
+        "href": "/insurance",
+        "items": [
+          {
+            "t": "Contractor insurance",
+            "tag": "B2B",
+            "img": "CONTRACTOR",
+            "href": "/insurance/snow-contractor-insurance"
+          },
+          {
+            "t": "Commercial GL",
+            "tag": "$5M minimum",
+            "img": "COMMERCIAL",
+            "href": "/insurance/commercial-snow-insurance"
+          },
+          {
+            "t": "Slip-and-fall",
+            "tag": "Defence",
+            "img": "SLIP FALL",
+            "href": "/insurance/slip-and-fall-insurance"
+          },
+          {
+            "t": "Winter property",
+            "tag": "Coverage",
+            "img": "PROPERTY",
+            "href": "/insurance/winter-property"
+          }
+        ]
+      },
+      {
+        "key": "Technology",
+        "sub": "Storm radar · weather intelligence · operations.",
+        "href": "/technology",
+        "items": [
+          {
+            "t": "Operations cabinet",
+            "tag": "Schedule",
+            "img": "CABINET",
+            "href": "/cabinet",
+            "imgSlug": "tech-cabinet"
+          },
+          {
+            "t": "Weather intelligence",
+            "tag": "Radar",
+            "img": "WEATHER",
+            "href": "/technology/weather-intelligence",
+            "imgSlug": "tech-weather-radar"
+          }
+        ]
+      },
+      {
+        "key": "Company",
+        "sub": "About snow.ca · contact · quote.",
+        "href": "/about",
+        "items": [
+          {
+            "t": "About snow.ca",
+            "tag": "Platform",
+            "img": "ABOUT",
+            "href": "/about"
+          },
+          {
+            "t": "Crew",
+            "tag": "Coming Winter 2026",
+            "img": "CREW",
+            "href": "/crew",
+            "imgSlug": "crew"
+          },
+          {
+            "t": "Contact",
+            "tag": "888-471-SNOW",
+            "img": "CONTACT",
+            "href": "/contact"
+          },
+          {
+            "t": "Get a quote",
+            "tag": "Free",
+            "img": "QUOTE",
+            "href": "/quote"
+          }
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "key": "Services",
+        "sub": "Déneigement · Commercial · Résidentiel · Contrôle du verglas · Toiture · Transport",
+        "href": "/fr/services",
+        "items": [
+          {
+            "t": "Déneigement",
+            "tag": "Le plus réservé",
+            "img": "PLOW TRUCK",
+            "href": "/fr/services/deneigement"
+          },
+          {
+            "t": "Commercial",
+            "tag": "B2B",
+            "img": "COMMERCIAL LOT",
+            "href": "/fr/services/deneigement-commercial"
+          },
+          {
+            "t": "Résidentiel",
+            "tag": "B2C",
+            "img": "DRIVEWAY",
+            "href": "/fr/services/deneigement-residentiel"
+          },
+          {
+            "t": "Contrôle du verglas",
+            "tag": "Critique",
+            "img": "SPREADER",
+            "href": "/fr/services/controle-de-glace"
+          },
+          {
+            "t": "Déneigement toiture",
+            "tag": "Saisonnier",
+            "img": "ROOF CREW",
+            "href": "/fr/services/deneigement-de-toiture"
+          },
+          {
+            "t": "Transport",
+            "tag": "Printemps",
+            "img": "TIPPER",
+            "href": "/fr/services/transport-de-neige"
+          }
+        ]
+      },
+      {
+        "key": "Équipement",
+        "sub": "Souffleuses · Chasse-neige · Épandeurs · Fondeuses · Location",
+        "href": "/fr/equipement",
+        "items": [
+          {
+            "t": "Souffleuses",
+            "tag": "42 modèles",
+            "img": "BLOWER",
+            "href": "/fr/equipement/souffleuses-a-neige"
+          },
+          {
+            "t": "Chasse-neige",
+            "tag": "28 modèles",
+            "img": "PLOW BLADE",
+            "href": "/fr/equipement/chasse-neige"
+          },
+          {
+            "t": "Épandeurs à sel",
+            "tag": "18 modèles",
+            "img": "SPREADER",
+            "href": "/fr/equipement/epandeurs-a-sel"
+          },
+          {
+            "t": "Fondeuses",
+            "tag": "9 modèles",
+            "img": "MELTER",
+            "href": "/fr/equipement/fondeuses-a-neige"
+          },
+          {
+            "t": "Chargeurs compacts",
+            "tag": "Location",
+            "img": "SKID-STEER",
+            "href": "/fr/equipement/location/mini-chargeuse"
+          },
+          {
+            "t": "Usagé",
+            "tag": "1 210 annonces",
+            "img": "USED",
+            "href": "/fr/marche"
+          }
+        ]
+      },
+      {
+        "key": "Fournitures",
+        "sub": "Fondant · Sel gemme · Chlorure de calcium · Saumure · Déglaceur",
+        "href": "/fr/fournitures",
+        "items": [
+          {
+            "t": "Fondant",
+            "tag": "Sécuritaire animaux",
+            "img": "ICE MELT",
+            "href": "/fr/fournitures/fondant-a-glace"
+          },
+          {
+            "t": "Sel gemme",
+            "tag": "Vrac",
+            "img": "ROCK SALT",
+            "href": "/fr/fournitures/sel-de-deglacage"
+          },
+          {
+            "t": "Chlorure de calcium",
+            "tag": "−32 °C",
+            "img": "CALCIUM",
+            "href": "/fr/fournitures/chlorure-de-calcium"
+          },
+          {
+            "t": "Saumure",
+            "tag": "Prétraitement",
+            "img": "BRINE",
+            "href": "/fr/fournitures/saumure-de-deglacage"
+          },
+          {
+            "t": "Déglaceur",
+            "tag": "Liquide · granulaire",
+            "img": "DEICER",
+            "href": "/fr/fournitures/deglacant"
+          }
+        ]
+      },
+      {
+        "key": "Marché",
+        "sub": "Acheter · louer · vendre usagé. 1 840 annonces partout au Canada.",
+        "href": "/fr/marche",
+        "items": [
+          {
+            "t": "Équipement usagé",
+            "tag": "1 210 annonces",
+            "img": "BOBCAT S650",
+            "href": "/fr/marche"
+          },
+          {
+            "t": "Location",
+            "tag": "200 annonces",
+            "img": "SKID-STEER · RENTAL",
+            "href": "/fr/equipement"
+          },
+          {
+            "t": "Enchères",
+            "tag": "18 actives",
+            "img": "AUCTION",
+            "href": "/fr/marche"
+          },
+          {
+            "t": "Inscrire mon équipement",
+            "tag": "Gratuit",
+            "img": "LIST · CTA",
+            "href": "/fr/cabinet"
+          }
+        ]
+      },
+      {
+        "key": "Appels d’offres",
+        "sub": "45 contrats publics + privés ouverts partout au Canada.",
+        "href": "/fr/appels-offres",
+        "items": [
+          {
+            "t": "Municipaux",
+            "tag": "18 ouverts",
+            "img": "MUNICIPAL",
+            "href": "/fr/appels-offres",
+            "imgSlug": "tenders-municipal"
+          },
+          {
+            "t": "Corporatifs",
+            "tag": "14 ouverts",
+            "img": "CORPORATE",
+            "href": "/fr/appels-offres",
+            "imgSlug": "tenders-corporate"
+          },
+          {
+            "t": "Écoles et hôpitaux",
+            "tag": "9 ouverts",
+            "img": "INSTITUTIONAL",
+            "href": "/fr/appels-offres",
+            "imgSlug": "tenders-schools"
+          },
+          {
+            "t": "Publier un appel d’offres",
+            "tag": "Pour acheteurs",
+            "img": "POST · CTA",
+            "href": "/fr/cabinet"
+          }
+        ]
+      },
+      {
+        "key": "Ressources",
+        "sub": "Guides d’achat, coûts, comparaisons, guides pratiques.",
+        "href": "/fr/ressources",
+        "items": [
+          {
+            "t": "Guides climat",
+            "tag": "Gratuit",
+            "img": "CLIMATE",
+            "href": "/fr/ressources/guides/chlorure-calcium-vs-sel"
+          },
+          {
+            "t": "Comparaisons",
+            "tag": "Comparaison",
+            "img": "COMPARE",
+            "href": "/fr/ressources/comparaisons"
+          },
+          {
+            "t": "Meilleure souffleuse 2026",
+            "tag": "Éditorial",
+            "img": "BUYER GUIDE",
+            "href": "/fr/ressources/guides/meilleure-souffleuse-2026"
+          }
+        ]
+      },
+      {
+        "key": "Villes",
+        "sub": "Service francophone complet dans 9 villes québécoises · 80+ villes au total.",
+        "href": "/fr/villes",
+        "items": [
+          {
+            "t": "Montréal",
+            "tag": "QC",
+            "img": "MONTREAL",
+            "href": "/fr/villes/montreal"
+          },
+          {
+            "t": "Québec",
+            "tag": "QC",
+            "img": "QUEBEC",
+            "href": "/fr/villes/quebec"
+          },
+          {
+            "t": "Laval",
+            "tag": "QC",
+            "img": "LAVAL",
+            "href": "/fr/villes/laval"
+          },
+          {
+            "t": "Gatineau",
+            "tag": "QC",
+            "img": "GATINEAU",
+            "href": "/fr/villes/gatineau"
+          },
+          {
+            "t": "Longueuil",
+            "tag": "QC",
+            "img": "LONGUEUIL",
+            "href": "/fr/villes/longueuil"
+          },
+          {
+            "t": "Toutes les villes",
+            "tag": "Répertoire",
+            "img": "CITIES",
+            "href": "/fr/villes"
+          }
+        ]
+      },
+      {
+        "key": "Assurance",
+        "sub": "5 M$ GL sur les contrats commerciaux · défense glissade-et-chute · propriété hivernale.",
+        "href": "/fr/assurance",
+        "items": [
+          {
+            "t": "Assurance entrepreneurs",
+            "tag": "B2B",
+            "img": "CONTRACTOR",
+            "href": "/fr/assurance/assurance-entrepreneur-deneigement"
+          },
+          {
+            "t": "GL commerciale",
+            "tag": "5 M$ minimum",
+            "img": "COMMERCIAL",
+            "href": "/fr/assurance/assurance-deneigement-commercial"
+          },
+          {
+            "t": "Chute et glissade",
+            "tag": "Défense",
+            "img": "SLIP FALL",
+            "href": "/fr/assurance/chute-et-glissade"
+          },
+          {
+            "t": "Propriété hivernale",
+            "tag": "Couverture",
+            "img": "PROPERTY",
+            "href": "/fr/assurance/propriete-hivernale"
+          }
+        ]
+      },
+      {
+        "key": "Technologie",
+        "sub": "Radar tempête · intelligence météo · opérations.",
+        "href": "/fr/technologie",
+        "items": [
+          {
+            "t": "Cabinet d’opérations",
+            "tag": "Planification",
+            "img": "CABINET",
+            "href": "/fr/cabinet",
+            "imgSlug": "tech-cabinet"
+          },
+          {
+            "t": "Intelligence météo",
+            "tag": "Radar",
+            "img": "WEATHER",
+            "href": "/fr/technologie/intelligence-meteo",
+            "imgSlug": "tech-weather-radar"
+          }
+        ]
+      },
+      {
+        "key": "Entreprise",
+        "sub": "À propos de snow.ca · contact · soumission.",
+        "href": "/fr/a-propos",
+        "items": [
+          {
+            "t": "À propos de snow.ca",
+            "tag": "Plateforme",
+            "img": "ABOUT",
+            "href": "/fr/a-propos"
+          },
+          {
+            "t": "Équipage",
+            "tag": "Hiver 2026",
+            "img": "ÉQUIPAGE",
+            "href": "/fr/equipage",
+            "imgSlug": "crew"
+          },
+          {
+            "t": "Contact",
+            "tag": "888-471-SNOW",
+            "img": "CONTACT",
+            "href": "/fr/contact"
+          },
+          {
+            "t": "Demander une soumission",
+            "tag": "Gratuit",
+            "img": "QUOTE",
+            "href": "/fr/soumission"
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "en": [
+      {
+        "title": "Services",
+        "items": [
+          {
+            "label": "Snow Removal",
+            "href": "/services/snow-removal"
+          },
+          {
+            "label": "Commercial",
+            "href": "/services/commercial-snow-removal"
+          },
+          {
+            "label": "Residential",
+            "href": "/services/residential-snow-removal"
+          },
+          {
+            "label": "Ice Control",
+            "href": "/services/ice-control"
+          },
+          {
+            "label": "Roof Clearing",
+            "href": "/services/roof-snow-removal"
+          },
+          {
+            "label": "Hauling",
+            "href": "/services/snow-hauling"
+          },
+          {
+            "label": "Get a Quote",
+            "href": "/quote"
+          }
+        ]
+      },
+      {
+        "title": "Equipment",
+        "items": [
+          {
+            "label": "Snow Blowers",
+            "href": "/equipment/snow-blowers"
+          },
+          {
+            "label": "Plows",
+            "href": "/equipment/snow-plows"
+          },
+          {
+            "label": "Salt Spreaders",
+            "href": "/equipment/salt-spreaders"
+          },
+          {
+            "label": "Shovels",
+            "href": "/equipment/snow-shovels"
+          },
+          {
+            "label": "Melters",
+            "href": "/equipment/snow-melters"
+          },
+          {
+            "label": "Rentals",
+            "href": "/equipment/rentals/skid-steer"
+          },
+          {
+            "label": "Used Equipment",
+            "href": "/marketplace/used-snow-equipment"
+          }
+        ]
+      },
+      {
+        "title": "Supplies",
+        "items": [
+          {
+            "label": "Ice Melt",
+            "href": "/supplies/ice-melt"
+          },
+          {
+            "label": "Rock Salt",
+            "href": "/supplies/rock-salt"
+          },
+          {
+            "label": "Calcium Chloride",
+            "href": "/supplies/calcium-chloride"
+          },
+          {
+            "label": "Brine",
+            "href": "/supplies/brine-deicer"
+          },
+          {
+            "label": "Deicer",
+            "href": "/supplies/deicer"
+          },
+          {
+            "label": "Bulk Orders",
+            "href": "/supplies"
+          }
+        ]
+      },
+      {
+        "title": "Platform",
+        "items": [
+          {
+            "label": "Operations Cabinet",
+            "href": "/cabinet"
+          },
+          {
+            "label": "Weather Intelligence",
+            "href": "/technology/weather-intelligence"
+          },
+          {
+            "label": "Tenders",
+            "href": "/tenders"
+          },
+          {
+            "label": "Insurance",
+            "href": "/insurance"
+          },
+          {
+            "label": "Marketplace",
+            "href": "/marketplace"
+          }
+        ]
+      },
+      {
+        "title": "Snow.ca",
+        "items": [
+          {
+            "label": "About",
+            "href": "/about"
+          },
+          {
+            "label": "Crew",
+            "href": "/crew"
+          },
+          {
+            "label": "Press",
+            "href": "/about"
+          },
+          {
+            "label": "Careers",
+            "href": "/about"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          },
+          {
+            "label": "Help Centre",
+            "href": "/contact"
+          },
+          {
+            "label": "Terms",
+            "href": "/terms"
+          },
+          {
+            "label": "Privacy",
+            "href": "/privacy"
+          }
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "title": "Services",
+        "items": [
+          {
+            "label": "Déneigement",
+            "href": "/fr/services/deneigement"
+          },
+          {
+            "label": "Commercial",
+            "href": "/fr/services/deneigement-commercial"
+          },
+          {
+            "label": "Résidentiel",
+            "href": "/fr/services/deneigement-residentiel"
+          },
+          {
+            "label": "Contrôle du verglas",
+            "href": "/fr/services/controle-de-glace"
+          },
+          {
+            "label": "Déneigement toiture",
+            "href": "/fr/services/deneigement-de-toiture"
+          },
+          {
+            "label": "Transport",
+            "href": "/fr/services/transport-de-neige"
+          },
+          {
+            "label": "Demander une soumission",
+            "href": "/fr/soumission"
+          }
+        ]
+      },
+      {
+        "title": "Équipement",
+        "items": [
+          {
+            "label": "Souffleuses",
+            "href": "/fr/equipement/souffleuses-a-neige"
+          },
+          {
+            "label": "Chasse-neige",
+            "href": "/fr/equipement/chasse-neige"
+          },
+          {
+            "label": "Épandeurs à sel",
+            "href": "/fr/equipement/epandeurs-a-sel"
+          },
+          {
+            "label": "Pelles",
+            "href": "/fr/equipement/pelles-a-neige"
+          },
+          {
+            "label": "Fondeuses",
+            "href": "/fr/equipement/fondeuses-a-neige"
+          },
+          {
+            "label": "Location",
+            "href": "/fr/equipement/location/mini-chargeuse"
+          },
+          {
+            "label": "Équipement usagé",
+            "href": "/fr/marche"
+          }
+        ]
+      },
+      {
+        "title": "Fournitures",
+        "items": [
+          {
+            "label": "Fondant",
+            "href": "/fr/fournitures/fondant-a-glace"
+          },
+          {
+            "label": "Sel gemme",
+            "href": "/fr/fournitures/sel-de-deglacage"
+          },
+          {
+            "label": "Chlorure de calcium",
+            "href": "/fr/fournitures/chlorure-de-calcium"
+          },
+          {
+            "label": "Saumure",
+            "href": "/fr/fournitures/saumure-de-deglacage"
+          },
+          {
+            "label": "Déglaceur",
+            "href": "/fr/fournitures/deglacant"
+          },
+          {
+            "label": "Commandes en vrac",
+            "href": "/fr/fournitures"
+          }
+        ]
+      },
+      {
+        "title": "Plateforme",
+        "items": [
+          {
+            "label": "Cabinet d’opérations",
+            "href": "/fr/cabinet"
+          },
+          {
+            "label": "Intelligence météo",
+            "href": "/fr/technologie/intelligence-meteo"
+          },
+          {
+            "label": "Appels d’offres",
+            "href": "/fr/appels-offres"
+          },
+          {
+            "label": "Assurance",
+            "href": "/fr/assurance"
+          },
+          {
+            "label": "Marché",
+            "href": "/fr/marche"
+          }
+        ]
+      },
+      {
+        "title": "Snow.ca",
+        "items": [
+          {
+            "label": "À propos",
+            "href": "/fr/a-propos"
+          },
+          {
+            "label": "Équipage",
+            "href": "/fr/equipage"
+          },
+          {
+            "label": "Presse",
+            "href": "/fr/a-propos"
+          },
+          {
+            "label": "Carrières",
+            "href": "/fr/a-propos"
+          },
+          {
+            "label": "Contact",
+            "href": "/fr/contact"
+          },
+          {
+            "label": "Centre d’aide",
+            "href": "/fr/contact"
+          },
+          {
+            "label": "Conditions",
+            "href": "/fr/conditions"
+          },
+          {
+            "label": "Confidentialité",
+            "href": "/fr/confidentialite"
+          }
+        ]
+      }
+    ]
+  }
+}

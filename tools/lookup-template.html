@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-CA">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>URL index · Snow.ca archive</title>
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f7f8fa,#101927);--ink:light-dark(#0f172a,#eff4fa);--muted:light-dark(#53677d,#b6c5d7);--accent:light-dark(#036493,#9cdaff);--edge:light-dark(#d5dce5,#38485a);--link:light-dark(#00567a,#a6daff);--box:light-dark(#fff,#192638)}
+*{box-sizing:border-box}body{font:16px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);margin:0;border-top:5px solid #1377ad}
+main{max-width:1040px;margin:0 auto;padding:32px 4vw 52px}
+header,nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+header{font-size:15px;border-bottom:1px solid var(--edge);padding-bottom:18px}
+strong{font-size:20px;letter-spacing:-.6px}strong b{color:var(--accent)}h1{font-size:clamp(30px,5vw,45px);line-height:1.1;letter-spacing:-1.2px;margin:30px 0 10px}
+p,small,time,output{color:var(--muted);margin:0;overflow-wrap:anywhere}p{font-size:15px}small,output{font-size:14px}
+fieldset{border:0;padding:0;min-width:0;display:grid;grid-template-columns:1.8fr 1fr 1fr;gap:12px;margin:24px 0 20px}
+label{display:grid;gap:5px;min-width:0;font-weight:600;font-size:14px}select,input,button{min-width:0;width:100%;border:1px solid var(--edge);border-radius:7px;background:var(--box);font:inherit;font-weight:400;font-size:16px;color:inherit;padding:10px;height:46px}
+button{width:auto;cursor:pointer;font-size:14px;padding:0 16px}button:disabled{opacity:.48;cursor:default}
+nav{font-variant-numeric:tabular-nums;margin-bottom:10px}
+a{color:var(--link);text-underline-offset:3px}a:hover{color:var(--accent)}
+article{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:16px;padding:16px 0;border-top:1px solid var(--edge);overflow-wrap:anywhere}
+article a,article b{font-size:16px;font-weight:600}article small{display:block;margin-top:4px}aside{text-align:right;font-size:14px;color:var(--muted)}
+aside strong{font-size:15px;font-weight:600;color:var(--ink);letter-spacing:0}aside small{margin-top:3px}
+code{font-size:.93em}#results{margin-bottom:8px}#results:empty::after{content:"No matching URLs. Try a shorter path or change the filters.";display:block;padding:24px 0}
+@media(max-width:680px){fieldset{grid-template-columns:1fr 1fr}label:first-child{grid-column:1/-1}article{grid-template-columns:1fr;gap:5px}aside{text-align:left}aside small{display:inline}aside small::before{content:" · "}main{padding-top:18px}h1{margin-top:20px}}
+@media(max-width:540px){fieldset{grid-template-columns:1fr}}
+</style>
+<main>
+<header><strong>Snow<b>.ca</b></strong><time datetime="2026-12-16">Archive · December 16, 2026</time></header>
+<h1>URL index</h1>
+<p id="hint">Run <code>python3 tools/preview.py</code> from the archive folder to open the saved pages. Search works offline.</p>
+<fieldset aria-label="Find an archived URL">
+<label>Page or URL<input id="q" type="search" placeholder="Try Toronto or déneigement" autocomplete="off"></label>
+<label>Route type<select id="kind"><option value="">All routes</option></select></label>
+<label>Page filter<select id="rule">
+<option value="">All pages</option><option value="listed">In sitemap</option><option value="extra">Pages outside sitemap</option>
+<option value="index">Index</option><option value="noindex">Noindex</option>
+<option value="fix">Broken links with alternatives</option><option value="translation">Missing translations</option><option value="unlinked">Unreachable from home</option><option value="switch">Language switch mismatch</option><option value="fragment">Missing fragment IDs</option></select></label>
+</fieldset>
+<nav aria-label="Results"><output id="count" aria-live="polite"></output><div><button id="back">Previous</button> <button id="next">Next</button></div></nav>
+<section id="results" aria-label="URL matches"></section>
+<noscript>Enable JavaScript for search, or open docs/url-map.csv.</noscript>
+</main>
+<script>
+'use strict';
+const rows = /* ROWS */[];
+const $ = id => document.getElementById(id);
+const local = location.protocol === 'file:' ? 'http://127.0.0.1:8787' : location.origin;
+if (location.protocol !== 'file:') $('hint').textContent = 'Links open local copies. Indexing rules and HTTP status codes reflect the original site.';
+const labels = {'canonical page':'Self-canonical', 'alternate path':'Alternate path', 'quote option':'Quote option', 'discovery file':'Discovery file', 'HTTP redirect':'Redirect', 'missing at source':'Source 404'};
+labels['www sample'] = 'www sample';
+const kinds = new Set(rows.map(row => row[1]));
+for (const key of kinds) $('kind').add(new Option(labels[key] || key, key));
+const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const index = rows.map(([path,,,,,,title]) => fold((path.startsWith('/') ? 'https://snow.ca' : '') + path + ' ' + title));
+const n = value => value.toLocaleString('en-CA');
+let start = 0;
+const limit = 12;
+function add(container,tag,label) {
+  const el = document.createElement(tag);
+  el.textContent = label;
+  container.append(el);
+  return el;
+}
+function show(offset) {
+  const words = fold($('q').value).trim().split(/\s+/);
+  const type = $('kind').value, rule = $('rule').value;
+  const matches = rows.filter((r,i) => (!type || type === r[1]) &&
+    (!rule || (rule === 'listed' ? r[4] :
+        r[8].includes(rule) || rule === r[3])) &&
+    words.every(word => index[i].includes(word)));
+  start = offset;
+  const end = Math.min(start + limit, matches.length);
+  $('count').textContent = matches.length ? n(start+1)+'–'+n(end)+' of '+n(matches.length)+' URLs' : '0 URLs';
+  $('back').disabled = !start;
+  $('next').disabled = end >= matches.length;
+  $('results').replaceChildren();
+  for (const [path,kind,code,robot,listed,to,title,other,flags] of matches.slice(start,end)) {
+    const row = add($('results'),'article',''), item = add(row,'div','');
+    if (path.startsWith('/') && !path.startsWith('//')) {
+      const a = add(item, 'a', path);
+      a.href = local + path;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+    } else add(item,'b',path);
+    if (title) add(item,'small',title);
+    for (const [url,label] of [
+      [to,code >= 300 ? 'Redirects to' : 'Canonical'],
+      [other,code === 404 ? (flags.includes('topic') ? 'Broader topic' : flags.includes('product') ? 'Related product' : 'Suggested replacement') : flags.includes('translation') ? 'Missing translation' : (other === '/fr' || other.startsWith('/fr/') ? 'Français' : 'English')]
+    ]) {
+      if (!url) continue;
+      const detail = add(item,'small',label + ' · ');
+      if (url.startsWith('/') && !url.startsWith('//')) {
+        const jump = add(detail,'a',url);
+        jump.style.fontSize = '14px';
+        jump.style.fontWeight = '400';
+        jump.href = local + url;
+        jump.target = '_blank';
+        jump.rel = 'noopener noreferrer';
+      } else detail.append(url);
+    }
+    const meta = add(row,'aside','');
+    add(meta,'strong',(labels[kind] || kind)+' · '+code);
+    if (robot) add(meta,'small',robot + (listed ? ' · In sitemap' : ' · Outside sitemap'));
+    else if (listed) add(meta,'small','In sitemap');
+    if (flags.includes('fragment')) add(meta,'small','Missing fragment IDs');
+    if (flags.includes('unlinked')) add(meta,'small','No path from home');
+    if (flags.includes('switch')) add(meta,'small','Language switch mismatch');
+  }
+}
+for (const id of ['q','kind','rule']) $(id).addEventListener('input',()=>show(0));
+$('back').onclick = () => show(Math.max(0,start-limit));
+$('next').onclick = () => show(start+limit);
+show(0);
+</script>
+</html>

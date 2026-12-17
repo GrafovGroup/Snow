@@ -1,0 +1,1 @@
+/ajax/mini-skid-steer-rental

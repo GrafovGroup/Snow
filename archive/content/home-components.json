@@ -1,0 +1,756 @@
+{
+  "audiences": {
+    "en": [
+      {
+        "key": "homeowner",
+        "label": "Homeowners",
+        "verb": "book a clearing",
+        "headline": [
+          "homeowners",
+          "book a",
+          "clearing."
+        ],
+        "short": "Book a plow",
+        "cta": "Book my driveway",
+        "ctaHref": "/quote",
+        "desc": "From $79 a visit. Photo proof on your phone. Pay by card."
+      },
+      {
+        "key": "pm",
+        "label": "Property managers",
+        "verb": "clear a building",
+        "headline": [
+          "property",
+          "managers",
+          "clear a building."
+        ],
+        "short": "Quote a building",
+        "cta": "Get a portfolio quote",
+        "ctaHref": "/quote",
+        "desc": "Lots, walks, roofs. One invoice, GPS-tracked, photo proof."
+      },
+      {
+        "key": "municipality",
+        "label": "Municipalities",
+        "verb": "post and award tenders",
+        "headline": [
+          "municipalities",
+          "post and award",
+          "tenders."
+        ],
+        "short": "Browse tenders",
+        "cta": "See 45 open tenders",
+        "ctaHref": "/tenders",
+        "desc": "Public + private snow contracts across Canada. Filter, submit, track."
+      },
+      {
+        "key": "marketplace",
+        "label": "Buyers & sellers",
+        "verb": "trade equipment",
+        "headline": [
+          "buyers + sellers",
+          "trade",
+          "equipment."
+        ],
+        "short": "Browse marketplace",
+        "cta": "Notify me at launch",
+        "ctaHref": "/marketplace",
+        "desc": "Marketplace launches late 2026. Buy, rent, or sell snow equipment."
+      }
+    ],
+    "fr": [
+      {
+        "key": "homeowner",
+        "label": "Propriétaires",
+        "verb": "réserver un déneigement",
+        "headline": [
+          "propriétaires",
+          "réservent un",
+          "déneigement."
+        ],
+        "short": "Réserver",
+        "cta": "Réserver mon entrée",
+        "ctaHref": "/fr/soumission",
+        "desc": "À partir de 79 $ par visite. Preuve photo sur votre téléphone. Paiement par carte."
+      },
+      {
+        "key": "pm",
+        "label": "Gestionnaires d’immeubles",
+        "verb": "déneiger un immeuble",
+        "headline": [
+          "gestionnaires",
+          "déneigent un",
+          "immeuble."
+        ],
+        "short": "Soumission immeuble",
+        "cta": "Soumission portefeuille",
+        "ctaHref": "/fr/soumission",
+        "desc": "Stationnements, trottoirs, toitures. Une facture, suivi GPS, preuve photo."
+      },
+      {
+        "key": "municipality",
+        "label": "Municipalités",
+        "verb": "afficher et octroyer des appels d’offres",
+        "headline": [
+          "municipalités",
+          "publient des",
+          "appels d’offres."
+        ],
+        "short": "Voir les appels d’offres",
+        "cta": "Voir les appels d’offres",
+        "ctaHref": "/fr/appels-offres",
+        "desc": "Contrats publics et privés partout au Canada. Filtrer, soumettre, suivre."
+      },
+      {
+        "key": "marketplace",
+        "label": "Acheteurs & vendeurs",
+        "verb": "échanger de l’équipement",
+        "headline": [
+          "marché",
+          "achetez ou",
+          "vendez."
+        ],
+        "short": "Voir le marché",
+        "cta": "Me prévenir au lancement",
+        "ctaHref": "/fr/marche",
+        "desc": "Le marché arrive fin 2026. Acheter, louer ou vendre de l’équipement de déneigement."
+      }
+    ]
+  },
+  "benefits": {
+    "en": [
+      {
+        "n": "01",
+        "t": "National coverage",
+        "d": "80+ cities, 10 provinces, 2 territories. One platform, one number.",
+        "stat": "CA-wide"
+      },
+      {
+        "n": "02",
+        "t": "Crews",
+        "d": "Insured, bonded, GPS-tracked. Photo proof on every job.",
+        "stat": "CA-wide"
+      },
+      {
+        "n": "03",
+        "t": "Equipment + supplies",
+        "d": "New, used, rentals. ISO-certified salt, calcium, brine.",
+        "stat": "1 catalogue"
+      },
+      {
+        "n": "04",
+        "t": "On call",
+        "d": "888-471-SNOW answers 24/7 during winter season. Real reps.",
+        "stat": "24/7"
+      }
+    ],
+    "fr": [
+      {
+        "n": "01",
+        "t": "Couverture nationale",
+        "d": "80+ villes, 10 provinces, 2 territoires. Une plateforme, un seul numéro.",
+        "stat": "Partout au Canada"
+      },
+      {
+        "n": "02",
+        "t": "Équipes",
+        "d": "Assurées, cautionnées, suivies par GPS. Preuve photo à chaque visite.",
+        "stat": "Partout au Canada"
+      },
+      {
+        "n": "03",
+        "t": "Équipement + fournitures",
+        "d": "Neuf, usagé, location. Sel, calcium et saumure certifiés ISO.",
+        "stat": "1 catalogue"
+      },
+      {
+        "n": "04",
+        "t": "En ligne",
+        "d": "888-471-SNOW répond 24/7 pendant la saison hivernale. Vrais représentants.",
+        "stat": "24/7"
+      }
+    ]
+  },
+  "services": {
+    "en": [
+      {
+        "tag": "01",
+        "t": "Snow Removal",
+        "sub": "Plow, haul, return-to-grass",
+        "n": "$0.025 / sq ft / visit",
+        "href": "/services/snow-removal",
+        "imgSlug": "snow-removal"
+      },
+      {
+        "tag": "02",
+        "t": "Commercial",
+        "sub": "Lots, drives, complexes",
+        "n": "24/7 SLA",
+        "href": "/services/commercial-snow-removal",
+        "imgSlug": "commercial-snow-removal"
+      },
+      {
+        "tag": "03",
+        "t": "Residential",
+        "sub": "Drives, walks, decks",
+        "n": "From $79",
+        "href": "/services/residential-snow-removal",
+        "imgSlug": "residential-snow-removal"
+      },
+      {
+        "tag": "04",
+        "t": "Ice Control",
+        "sub": "Salt, brine, calcium",
+        "n": "Per-pass",
+        "href": "/services/ice-control",
+        "imgSlug": "ice-control"
+      },
+      {
+        "tag": "05",
+        "t": "Roof Clearing",
+        "sub": "Snow load relief, ice dams",
+        "n": "Crews of 2",
+        "href": "/services/roof-snow-removal",
+        "imgSlug": "roof-snow-removal"
+      },
+      {
+        "tag": "06",
+        "t": "Hauling",
+        "sub": "Off-site removal, dumps",
+        "n": "By volume",
+        "href": "/services/snow-hauling",
+        "imgSlug": "snow-hauling"
+      }
+    ],
+    "fr": [
+      {
+        "tag": "01",
+        "t": "Déneigement",
+        "sub": "Charrue, transport, retour au gazon",
+        "n": "0,025 $ / pi² / visite",
+        "href": "/fr/services/deneigement",
+        "imgSlug": "snow-removal"
+      },
+      {
+        "tag": "02",
+        "t": "Commercial",
+        "sub": "Stationnements, allées, complexes",
+        "n": "SLA 24/7",
+        "href": "/fr/services/deneigement-commercial",
+        "imgSlug": "commercial-snow-removal"
+      },
+      {
+        "tag": "03",
+        "t": "Résidentiel",
+        "sub": "Allées, trottoirs, terrasses",
+        "n": "Dès 79 $",
+        "href": "/fr/services/deneigement-residentiel",
+        "imgSlug": "residential-snow-removal"
+      },
+      {
+        "tag": "04",
+        "t": "Contrôle du verglas",
+        "sub": "Sel, saumure, calcium",
+        "n": "Au passage",
+        "href": "/fr/services/controle-de-glace",
+        "imgSlug": "ice-control"
+      },
+      {
+        "tag": "05",
+        "t": "Déneigement toiture",
+        "sub": "Décharge, barrages de glace",
+        "n": "Équipes de 2",
+        "href": "/fr/services/deneigement-de-toiture",
+        "imgSlug": "roof-snow-removal"
+      },
+      {
+        "tag": "06",
+        "t": "Transport",
+        "sub": "Enlèvement, sites de dépôt",
+        "n": "Au volume",
+        "href": "/fr/services/transport-de-neige",
+        "imgSlug": "snow-hauling"
+      }
+    ]
+  },
+  "equipment": {
+    "en": [
+      {
+        "t": "Snow Blowers",
+        "p": "From $1,299",
+        "tag": "2-stage · 3-stage",
+        "href": "/equipment/snow-blowers",
+        "imgSlug": "snow-blowers"
+      },
+      {
+        "t": "Plows",
+        "p": "From $4,800",
+        "tag": "V-blade · straight",
+        "href": "/equipment/snow-plows",
+        "imgSlug": "snow-plows"
+      },
+      {
+        "t": "Salt Spreaders",
+        "p": "From $890",
+        "tag": "Walk · tow · truck",
+        "href": "/equipment/salt-spreaders",
+        "imgSlug": "salt-spreaders"
+      },
+      {
+        "t": "Melters",
+        "p": "From $14k",
+        "tag": "200–600 tn/hr",
+        "href": "/equipment/snow-melters",
+        "imgSlug": "snow-melters"
+      },
+      {
+        "t": "Shovels & Tools",
+        "p": "From $24",
+        "tag": "Crew kit",
+        "href": "/equipment/snow-shovels",
+        "imgSlug": "snow-shovels"
+      },
+      {
+        "t": "Rentals",
+        "p": "By day / week",
+        "tag": "Skid-steers · loaders",
+        "href": "/equipment/rentals/skid-steer",
+        "imgSlug": "skid-steer-rental"
+      }
+    ],
+    "fr": [
+      {
+        "t": "Souffleuses",
+        "p": "Dès 1 299 $",
+        "tag": "2 phases · 3 phases",
+        "href": "/fr/equipement/souffleuses-a-neige",
+        "imgSlug": "snow-blowers"
+      },
+      {
+        "t": "Chasse-neige",
+        "p": "Dès 4 800 $",
+        "tag": "Lame V · droite",
+        "href": "/fr/equipement/chasse-neige",
+        "imgSlug": "snow-plows"
+      },
+      {
+        "t": "Épandeurs à sel",
+        "p": "Dès 890 $",
+        "tag": "Piéton · attelé · camion",
+        "href": "/fr/equipement/epandeurs-a-sel",
+        "imgSlug": "salt-spreaders"
+      },
+      {
+        "t": "Fondeuses",
+        "p": "Dès 14 000 $",
+        "tag": "200–600 tn/h",
+        "href": "/fr/equipement/fondeuses-a-neige",
+        "imgSlug": "snow-melters"
+      },
+      {
+        "t": "Pelles & outils",
+        "p": "Dès 24 $",
+        "tag": "Équipement d’équipe",
+        "href": "/fr/equipement/pelles-a-neige",
+        "imgSlug": "snow-shovels"
+      },
+      {
+        "t": "Location",
+        "p": "Jour / semaine",
+        "tag": "Chargeurs compacts · chargeuses",
+        "href": "/fr/equipement/location/mini-chargeuse",
+        "imgSlug": "skid-steer-rental"
+      }
+    ]
+  },
+  "supplies": {
+    "en": [
+      {
+        "t": "Ice Melt",
+        "tag": "Blended, pet-safe",
+        "spec": "10–50 lb",
+        "href": "/supplies/ice-melt"
+      },
+      {
+        "t": "Rock Salt",
+        "tag": "NaCl, bulk",
+        "spec": "Tonne / pallet",
+        "href": "/supplies/rock-salt"
+      },
+      {
+        "t": "Calcium Chloride",
+        "tag": "Cold-rated −32°C",
+        "spec": "Pellet · flake",
+        "href": "/supplies/calcium-chloride"
+      },
+      {
+        "t": "Brine",
+        "tag": "Anti-icing pre-treat",
+        "spec": "IBC · tanker",
+        "href": "/supplies/brine-deicer"
+      },
+      {
+        "t": "Deicer",
+        "tag": "Liquid · granular",
+        "spec": "Custom blend",
+        "href": "/supplies/deicer"
+      }
+    ],
+    "fr": [
+      {
+        "t": "Fondant",
+        "tag": "Mélange, sécuritaire animaux",
+        "spec": "4,5–23 kg",
+        "href": "/fr/fournitures/fondant-a-glace"
+      },
+      {
+        "t": "Sel gemme",
+        "tag": "NaCl, vrac",
+        "spec": "Tonne / palette",
+        "href": "/fr/fournitures/sel-de-deglacage"
+      },
+      {
+        "t": "Chlorure de calcium",
+        "tag": "Performant −32 °C",
+        "spec": "Granulé · flocon",
+        "href": "/fr/fournitures/chlorure-de-calcium"
+      },
+      {
+        "t": "Saumure",
+        "tag": "Prétraitement antigivre",
+        "spec": "IBC · citerne",
+        "href": "/fr/fournitures/saumure-de-deglacage"
+      },
+      {
+        "t": "Déglaceur",
+        "tag": "Liquide · granulaire",
+        "spec": "Mélange sur mesure",
+        "href": "/fr/fournitures/deglacant"
+      }
+    ]
+  },
+  "accounts": {
+    "en": [
+      {
+        "tag": "Homeowner",
+        "bg": "var(--paper)",
+        "fg": "var(--ink-900)",
+        "label": "My Account",
+        "title": "Book your driveway, walks, and roof in two minutes.",
+        "sub": "Single-visit, season plans, or storm-by-storm. Photo proof to your phone, paid by card.",
+        "stats": [
+          [
+            "$79",
+            "Per visit, from"
+          ],
+          [
+            "$580",
+            "Per season, from"
+          ],
+          [
+            "2 min",
+            "Setup"
+          ]
+        ],
+        "primary": "Create my account",
+        "primaryHref": "/cabinet",
+        "secondary": "Sign in",
+        "secondaryHref": "/cabinet",
+        "accent": "var(--ice-500)",
+        "darkPalette": false
+      },
+      {
+        "tag": "Property Manager",
+        "bg": "var(--ink-800)",
+        "fg": "var(--paper)",
+        "label": "Manager Dashboard",
+        "title": "Quote a building. Run the whole portfolio.",
+        "sub": "Lots, drives, walks, roofs across multiple properties. One invoice, GPS-tracked, photo proof.",
+        "stats": [
+          [
+            "SLA",
+            "24/7"
+          ],
+          [
+            "10+",
+            "Properties"
+          ],
+          [
+            "Local",
+            "Service"
+          ]
+        ],
+        "primary": "Get a portfolio quote",
+        "primaryHref": "/quote",
+        "secondary": "Sign in to dashboard",
+        "secondaryHref": "/cabinet",
+        "accent": "var(--ice-300)",
+        "darkPalette": true
+      },
+      {
+        "tag": "Municipality",
+        "bg": "var(--ice-700)",
+        "fg": "var(--paper)",
+        "label": "Tender Desk",
+        "title": "Post a tender. Award by week’s end.",
+        "sub": "Roads, public lots, schools, transit. Compliant, insured, bilingual response across Canada.",
+        "stats": [
+          [
+            "45",
+            "Open tenders"
+          ],
+          [
+            "10",
+            "Provinces"
+          ],
+          [
+            "10",
+            "Provinces"
+          ]
+        ],
+        "primary": "Browse open tenders",
+        "primaryHref": "/tenders",
+        "secondary": "Post a tender",
+        "secondaryHref": "/contact",
+        "accent": "var(--paper)",
+        "darkPalette": true
+      }
+    ],
+    "fr": [
+      {
+        "tag": "Propriétaire",
+        "bg": "var(--paper)",
+        "fg": "var(--ink-900)",
+        "label": "Mon compte",
+        "title": "Réservez entrée, trottoirs et toiture en deux minutes.",
+        "sub": "Une visite, plan saisonnier ou à la tempête. Preuve photo sur votre téléphone, paiement par carte.",
+        "stats": [
+          [
+            "79 $",
+            "Par visite, dès"
+          ],
+          [
+            "580 $",
+            "Par saison, dès"
+          ],
+          [
+            "2 min",
+            "Configuration"
+          ]
+        ],
+        "primary": "Créer mon compte",
+        "primaryHref": "/fr/cabinet",
+        "secondary": "Se connecter",
+        "secondaryHref": "/fr/cabinet",
+        "accent": "var(--ice-500)",
+        "darkPalette": false
+      },
+      {
+        "tag": "Gestionnaire d’immeubles",
+        "bg": "var(--ink-800)",
+        "fg": "var(--paper)",
+        "label": "Tableau de bord gestionnaire",
+        "title": "Soumissionnez un immeuble. Gérez tout le portefeuille.",
+        "sub": "Stationnements, allées, trottoirs et toitures sur plusieurs propriétés. Une seule facture, suivi GPS, preuve photo.",
+        "stats": [
+          [
+            "SLA",
+            "24/7"
+          ],
+          [
+            "10+",
+            "Propriétés"
+          ],
+          [
+            "Local",
+            "Service"
+          ]
+        ],
+        "primary": "Soumission portefeuille",
+        "primaryHref": "/fr/soumission",
+        "secondary": "Se connecter au tableau de bord",
+        "secondaryHref": "/fr/cabinet",
+        "accent": "var(--ice-300)",
+        "darkPalette": true
+      },
+      {
+        "tag": "Municipalité",
+        "bg": "var(--ice-700)",
+        "fg": "var(--paper)",
+        "label": "Bureau des appels d’offres",
+        "title": "Affichez un appel d’offres. Adjugez en une semaine.",
+        "sub": "Routes, stationnements publics, écoles, transport. Réponse conforme, assurée et bilingue partout au Canada.",
+        "stats": [
+          [
+            "45",
+            "Appels d’offres"
+          ],
+          [
+            "10",
+            "Provinces"
+          ],
+          [
+            "10",
+            "Provinces"
+          ]
+        ],
+        "primary": "Parcourir les appels d’offres",
+        "primaryHref": "/fr/appels-offres",
+        "secondary": "Publier un appel d’offres",
+        "secondaryHref": "/fr/contact",
+        "accent": "var(--paper)",
+        "darkPalette": true
+      }
+    ]
+  },
+  "marketplace": {
+    "en": [
+      {
+        "t": "Bobcat S650",
+        "tag": "PREVIEW",
+        "p": "Coming 2026",
+        "loc": "",
+        "href": "/marketplace",
+        "imgSlug": "skid-steer"
+      },
+      {
+        "t": "Western HTS Plow",
+        "tag": "PREVIEW",
+        "p": "Coming 2026",
+        "loc": "",
+        "href": "/marketplace",
+        "imgSlug": "snow-plows"
+      },
+      {
+        "t": "Skid-steer rental",
+        "tag": "WEEKLY",
+        "p": "$1,200/wk",
+        "loc": "Toronto, ON",
+        "href": "/equipment/rentals/skid-steer",
+        "imgSlug": "skid-steer-rental"
+      }
+    ],
+    "fr": [
+      {
+        "t": "Bobcat S650",
+        "tag": "BIENTÔT",
+        "p": "Dès 2026",
+        "loc": "",
+        "href": "/fr/marche",
+        "imgSlug": "skid-steer"
+      },
+      {
+        "t": "Chasse-neige Western HTS",
+        "tag": "BIENTÔT",
+        "p": "Dès 2026",
+        "loc": "",
+        "href": "/fr/marche",
+        "imgSlug": "snow-plows"
+      },
+      {
+        "t": "Location chargeur compact",
+        "tag": "SEMAINE",
+        "p": "1 200 $/sem",
+        "loc": "Toronto, ON",
+        "href": "/fr/equipement/location/mini-chargeuse",
+        "imgSlug": "skid-steer-rental"
+      }
+    ]
+  },
+  "resources": {
+    "en": [
+      {
+        "tag": "Buyer guide",
+        "title": "Best snow blower of 2026.",
+        "caption": "Twelve current-year models compared by snowfall band, drive type, and price. Single-stage to three-stage. Gas vs 80V cordless. Free to read.",
+        "bg": "var(--ice-700)",
+        "cta": "Read the guide",
+        "href": "/resources/guides/best-snow-blower-2026",
+        "imgSlug": "article-best-snow-blower"
+      },
+      {
+        "tag": "Climate · Guide",
+        "title": "Climate-adjusted ice control.",
+        "caption": "Why calcium chloride beats rock salt below −10 °C — and when not to switch. Free download.",
+        "bg": "var(--ink-800)",
+        "cta": "Download the guide",
+        "href": "/resources/guides/calcium-vs-rock-salt",
+        "imgSlug": "calcium-vs-rock-salt"
+      },
+      {
+        "tag": "Cost guide",
+        "title": "What does snow removal actually cost?",
+        "caption": "Residential, seasonal, and commercial pricing structures across Canadian cities. Per-visit, per-season, and per-square-foot benchmarks with source citations.",
+        "bg": "var(--ink-700)",
+        "cta": "Read the cost guide",
+        "href": "/resources/cost/snow-removal-cost",
+        "imgSlug": "cost-hub"
+      }
+    ],
+    "fr": [
+      {
+        "tag": "Guide d’achat",
+        "title": "Meilleure souffleuse à neige 2026.",
+        "caption": "Douze modèles comparés par bande de précipitations, type d’entraînement et prix. Une, deux et trois étages. Essence vs 80V sans fil. Gratuit.",
+        "bg": "var(--ice-700)",
+        "cta": "Lire le guide",
+        "href": "/fr/ressources/guides/meilleure-souffleuse-2026",
+        "imgSlug": "article-best-snow-blower"
+      },
+      {
+        "tag": "Climat · Guide",
+        "title": "Contrôle du verglas ajusté au climat.",
+        "caption": "Pourquoi le chlorure de calcium dépasse le sel gemme sous −10 °C — et quand ne pas changer. Téléchargement gratuit.",
+        "bg": "var(--ink-800)",
+        "cta": "Télécharger le guide",
+        "href": "/fr/ressources/guides/chlorure-calcium-vs-sel",
+        "imgSlug": "calcium-vs-rock-salt"
+      },
+      {
+        "tag": "Guide de coût",
+        "title": "Combien coûte vraiment le déneigement?",
+        "caption": "Tarifs résidentiels, saisonniers et commerciaux dans les villes canadiennes. Repères par visite, par saison et au pied carré, avec citations.",
+        "bg": "var(--ink-700)",
+        "cta": "Lire le guide de coût",
+        "href": "/fr/ressources/couts",
+        "imgSlug": "cost-hub"
+      }
+    ]
+  },
+  "testimonials": {
+    "en": [
+      {
+        "q": "Snow.ca cleared fourteen of our properties through one blizzard. We didn't field a single tenant call.",
+        "who": "M. Tremblay",
+        "role": "Property Director, Brookfield"
+      },
+      {
+        "q": "From a quote on Sunday to plowed lots Monday morning. The Cabinet pays for itself in one storm.",
+        "who": "D. Reyes",
+        "role": "Director of Operations, Metro Schools"
+      },
+      {
+        "q": "The bilingual support and Québec coverage closed the deal for us. Finally a partner with both.",
+        "who": "S. Lavoie",
+        "role": "Facilities, Hydro-Québec"
+      }
+    ],
+    "fr": [
+      {
+        "q": "Snow.ca a déneigé quatorze de nos immeubles pendant une tempête. Aucun appel de locataire à gérer.",
+        "who": "M. Tremblay",
+        "role": "Directeur immobilier, Brookfield"
+      },
+      {
+        "q": "D’une soumission le dimanche à des stationnements déneigés le lundi matin. Le Cabinet se paie en une seule tempête.",
+        "who": "D. Reyes",
+        "role": "Directeur des opérations, Metro Schools"
+      },
+      {
+        "q": "Le soutien bilingue et la couverture du Québec ont scellé l’entente. Enfin un partenaire qui a les deux.",
+        "who": "S. Lavoie",
+        "role": "Installations, Hydro-Québec"
+      }
+    ]
+  }
+}

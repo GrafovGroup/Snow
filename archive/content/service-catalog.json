@@ -1,0 +1,147 @@
+{
+  "prices": {
+    "visit": {
+      "min": 79,
+      "max": 129
+    },
+    "season": {
+      "min": 580,
+      "max": 960
+    },
+    "sqft": {
+      "min": 0.025,
+      "max": 0.055
+    }
+  },
+  "cards": [
+    {
+      "slug": "snow-removal",
+      "tag": "Most booked",
+      "title": "Snow Removal",
+      "img": "PLOW TRUCK",
+      "sub": "Plowing, salting, hauling. Triggered automatically at 2 cm.",
+      "bullets": [
+        "Per-storm or seasonal",
+        "GPS + photo proof",
+        "Local depots, not call centres"
+      ],
+      "from": "From $79 / visit",
+      "audiences": [
+        "Homeowner",
+        "Property Manager"
+      ]
+    },
+    {
+      "slug": "commercial-snow-removal",
+      "tag": "B2B",
+      "title": "Commercial",
+      "img": "COMMERCIAL LOT",
+      "sub": "Lots, drives, complexes, schools, hospitals. Per sq ft or flat-rate.",
+      "bullets": [
+        "24/7 SLA",
+        "Multi-property invoicing",
+        "Insurance pre-approved"
+      ],
+      "from": "From $0.025 / sq ft / visit",
+      "audiences": [
+        "Property Manager",
+        "Municipality"
+      ]
+    },
+    {
+      "slug": "residential-snow-removal",
+      "tag": "B2C",
+      "title": "Residential",
+      "img": "DRIVEWAY",
+      "sub": "Driveways, walks, decks. Single visits or season plans.",
+      "bullets": [
+        "Bilingual dispatch",
+        "Photo proof per visit",
+        "Card on file"
+      ],
+      "from": "From $79 / visit",
+      "audiences": [
+        "Homeowner"
+      ]
+    },
+    {
+      "slug": "ice-control",
+      "tag": "Critical",
+      "title": "Ice Control",
+      "img": "SPREADER · CLOSEUP",
+      "sub": "Salt, brine, calcium chloride. Climate-adjusted per province.",
+      "bullets": [
+        "Calcium down to −32 °C",
+        "Pre-treatment brine",
+        "Bulk pricing"
+      ],
+      "from": "Per-pass · from $44",
+      "audiences": [
+        "Homeowner",
+        "Property Manager",
+        "Municipality"
+      ]
+    },
+    {
+      "slug": "roof-snow-removal",
+      "tag": "Seasonal",
+      "title": "Roof Clearing",
+      "img": "ROOF CREW",
+      "sub": "Snow-load relief and ice-dam removal. Crews of two, insured.",
+      "bullets": [
+        "Lift + tether crews",
+        "Ice-dam steam",
+        "Insurance-grade"
+      ],
+      "from": "From $280 / visit",
+      "audiences": [
+        "Homeowner",
+        "Property Manager"
+      ]
+    },
+    {
+      "slug": "snow-hauling",
+      "tag": "Spring",
+      "title": "Hauling",
+      "img": "TIPPER · LOADING",
+      "sub": "End-of-season pile haul-away to municipal dumps. Tippers, loaders, dispatch.",
+      "bullets": [
+        "By volume",
+        "Municipal-approved dumps",
+        "Same-week scheduling"
+      ],
+      "from": "By volume",
+      "audiences": [
+        "Property Manager",
+        "Municipality"
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "key": "all",
+      "label": "All services",
+      "heading": "All snow services across Canada"
+    },
+    {
+      "key": "Homeowner",
+      "label": "For homeowners",
+      "heading": "Snow services for homeowners"
+    },
+    {
+      "key": "Property Manager",
+      "label": "For property managers",
+      "heading": "Snow services for property managers"
+    },
+    {
+      "key": "Municipality",
+      "label": "For municipalities",
+      "heading": "Snow services for municipalities"
+    },
+    {
+      "key": "emergency",
+      "label": "Emergency response",
+      "heading": "Emergency response services"
+    }
+  ]
+}

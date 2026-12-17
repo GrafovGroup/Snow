@@ -1,0 +1,1 @@
+/windsor/salt-spreaders

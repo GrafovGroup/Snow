@@ -1,0 +1,1 @@
+/lethbridge/salt-spreader-rental

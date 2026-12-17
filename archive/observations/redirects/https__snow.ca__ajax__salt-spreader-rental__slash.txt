@@ -1,0 +1,1 @@
+/ajax/salt-spreader-rental

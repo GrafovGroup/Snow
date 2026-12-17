@@ -1,0 +1,1 @@
+/ajax/snowfall-accumulation

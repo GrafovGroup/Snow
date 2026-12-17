@@ -1,0 +1,54 @@
+{
+  "buyerLabels": {
+    "municipal": "MUNICIPAL",
+    "provincial": "PROVINCIAL",
+    "federal": "FEDERAL",
+    "school": "SCHOOLS",
+    "hospital": "HOSPITAL",
+    "corporate": "CORPORATE",
+    "other": "OTHER"
+  },
+  "buyerFilters": [
+    {
+      "key": "all",
+      "label": "All"
+    },
+    {
+      "key": "municipal",
+      "label": "Municipal"
+    },
+    {
+      "key": "provincial",
+      "label": "Provincial"
+    },
+    {
+      "key": "federal",
+      "label": "Federal"
+    },
+    {
+      "key": "school",
+      "label": "Schools"
+    },
+    {
+      "key": "hospital",
+      "label": "Hospitals"
+    }
+  ],
+  "deadlineFilters": [
+    {
+      "key": "lt7",
+      "label": "< 7 days"
+    },
+    {
+      "key": "7to30",
+      "label": "7–30 days"
+    },
+    {
+      "key": "gt30",
+      "label": "> 30 days"
+    }
+  ],
+  "board": {
+    "tenders": []
+  }
+}

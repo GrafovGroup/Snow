@@ -1,0 +1,565 @@
+{
+  "endpoint": "/api/quote",
+  "method": "POST",
+  "encoding": "multipart/form-data",
+  "updatedFields": [
+    "phone",
+    "locale",
+    "page",
+    "product",
+    "attribution"
+  ],
+  "bannerParameters": [
+    "product",
+    "subject"
+  ],
+  "selectionParameter": "property_type",
+  "en": {
+    "whatHeading": "What you get back.",
+    "benefits": [
+      [
+        "Quote by 9 AM next business day",
+        "Real number, real scope, real start date — not a phone tree promise."
+      ],
+      [
+        "Locked-in seasonal price",
+        "No mid-storm surge billing. The number we send is the number you pay."
+      ],
+      [
+        "Photo proof on every visit",
+        "$5M GL, ISO-certified material, time-stamped GPS evidence packet."
+      ],
+      [
+        "Cancel free in 14 days",
+        "Try one storm. If it doesn&rsquo;t hit our SLA, you don&rsquo;t owe us."
+      ]
+    ],
+    "formHeading": "Tell us about the property.",
+    "formSub": "Seven fields, one minute. We&rsquo;ll match you with the depot manager for your city and respond by 9 AM next business day.",
+    "propertyOptions": [
+      "Residential — driveway + walkways",
+      "Residential — multi-unit / condo",
+      "Commercial — single site",
+      "Commercial — portfolio (5+ sites)",
+      "Institutional (school, hospital, government)",
+      "Municipal contract / RFP"
+    ],
+    "scopeOptions": [
+      "Plowing + salting",
+      "Plowing + salting + hauling",
+      "Salting + ice control only",
+      "Roof snow removal",
+      "Sidewalks + accessible paths only",
+      "Full winter contract (everything)"
+    ],
+    "freqOptions": [
+      "Per-storm trigger (≥2 cm)",
+      "Daily push during winter",
+      "Storm-event response (commercial)",
+      "Custom — tell us in notes"
+    ],
+    "submit": "Send quote request",
+    "submitting": "Sending…",
+    "orCall": "Or call 888-471-SNOW",
+    "privacy": "No spam, no SMS lists. Your details go to the depot manager for your city only. Privacy policy.",
+    "productBanner": "Requesting a price for:",
+    "phoneError": "Please enter a valid phone number.",
+    "formErrorSummary": "Please fix the highlighted fields below.",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Please enter a valid email address."
+    },
+    "successHeading": "Request received.",
+    "successBody": "Thanks — your request is in. The depot manager for your city will get back to you with a real quote by 9 AM next business day.",
+    "errorMsg": "Something went wrong sending your request. Please try again, or call 888-471-SNOW.",
+    "customerHeading": "Already a snow.ca customer?",
+    "customerSub": "Adding a site, changing scope, or escalating a storm response — go straight to the cabinet.",
+    "customerCta": "Open Operations Cabinet",
+    "customerHref": "/cabinet",
+    "path": "/quote",
+    "hero": {
+      "step": "Step 1 of 2",
+      "q": "Property type",
+      "cta": "Continue",
+      "note": "Quote by 9 AM next business day",
+      "href": "/quote",
+      "options": [
+        {
+          "key": "residential",
+          "label": "Residential",
+          "value": "Residential — driveway + walkways"
+        },
+        {
+          "key": "commercial",
+          "label": "Commercial",
+          "value": "Commercial — single site"
+        },
+        {
+          "key": "municipal",
+          "label": "Municipal",
+          "value": "Municipal contract / RFP"
+        }
+      ]
+    },
+    "labels": {
+      "property": "Property type",
+      "address": "Site address",
+      "postal": "Postal code",
+      "city": "City",
+      "scope": "Scope of service",
+      "frequency": "Frequency expectation",
+      "notes": "Notes",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone (optional)",
+      "photos": "Photos of the property (optional)",
+      "photosHelp": "Up to 5 images. A driveway or lot photo helps us verify dimensions — or skip and we satellite-verify from the address.",
+      "notesPh": "Site size, special access notes, current pain points, anything we should know…",
+      "select": "Select…"
+    },
+    "fields": [
+      {
+        "type": "text",
+        "autoComplete": "off",
+        "name": "website",
+        "hidden": true,
+        "required": false
+      },
+      {
+        "name": "property_type",
+        "type": "select",
+        "label": "Property type",
+        "required": true,
+        "options": [
+          {
+            "value": "",
+            "label": "Select…"
+          },
+          {
+            "value": "Residential — driveway + walkways",
+            "label": "Residential — driveway + walkways"
+          },
+          {
+            "value": "Residential — multi-unit / condo",
+            "label": "Residential — multi-unit / condo"
+          },
+          {
+            "value": "Commercial — single site",
+            "label": "Commercial — single site"
+          },
+          {
+            "value": "Commercial — portfolio (5+ sites)",
+            "label": "Commercial — portfolio (5+ sites)"
+          },
+          {
+            "value": "Institutional (school, hospital, government)",
+            "label": "Institutional (school, hospital, government)"
+          },
+          {
+            "value": "Municipal contract / RFP",
+            "label": "Municipal contract / RFP"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "placeholder": "250 Front St W",
+        "name": "address",
+        "label": "Site address",
+        "required": true
+      },
+      {
+        "type": "text",
+        "placeholder": "M5V 2T6",
+        "name": "postal",
+        "label": "Postal code",
+        "required": true
+      },
+      {
+        "type": "text",
+        "placeholder": "Toronto",
+        "name": "city",
+        "label": "City",
+        "required": true
+      },
+      {
+        "name": "scope",
+        "type": "select",
+        "label": "Scope of service",
+        "required": true,
+        "options": [
+          {
+            "value": "",
+            "label": "Select…"
+          },
+          {
+            "value": "Plowing + salting",
+            "label": "Plowing + salting"
+          },
+          {
+            "value": "Plowing + salting + hauling",
+            "label": "Plowing + salting + hauling"
+          },
+          {
+            "value": "Salting + ice control only",
+            "label": "Salting + ice control only"
+          },
+          {
+            "value": "Roof snow removal",
+            "label": "Roof snow removal"
+          },
+          {
+            "value": "Sidewalks + accessible paths only",
+            "label": "Sidewalks + accessible paths only"
+          },
+          {
+            "value": "Full winter contract (everything)",
+            "label": "Full winter contract (everything)"
+          }
+        ]
+      },
+      {
+        "name": "frequency",
+        "type": "select",
+        "label": "Frequency expectation",
+        "required": false,
+        "options": [
+          {
+            "value": "",
+            "label": "Select…"
+          },
+          {
+            "value": "Per-storm trigger (≥2 cm)",
+            "label": "Per-storm trigger (≥2 cm)"
+          },
+          {
+            "value": "Daily push during winter",
+            "label": "Daily push during winter"
+          },
+          {
+            "value": "Storm-event response (commercial)",
+            "label": "Storm-event response (commercial)"
+          },
+          {
+            "value": "Custom — tell us in notes",
+            "label": "Custom — tell us in notes"
+          }
+        ]
+      },
+      {
+        "name": "notes",
+        "placeholder": "Site size, special access notes, current pain points, anything we should know…",
+        "rows": "4",
+        "minLength": "10",
+        "type": "textarea",
+        "label": "Notes",
+        "required": true
+      },
+      {
+        "type": "text",
+        "placeholder": "Jane Smith",
+        "name": "name",
+        "label": "Name",
+        "required": true
+      },
+      {
+        "type": "email",
+        "placeholder": "jane@yourcompany.ca",
+        "name": "email",
+        "label": "Email",
+        "required": true
+      },
+      {
+        "type": "tel",
+        "placeholder": "416-555-0199",
+        "inputMode": "tel",
+        "autoComplete": "tel",
+        "name": "phone",
+        "label": "Phone (optional)",
+        "required": false
+      },
+      {
+        "type": "file",
+        "accept": "image/*",
+        "name": "images",
+        "label": "Photos of the property (optional)",
+        "required": false,
+        "multiple": true
+      }
+    ]
+  },
+  "fr": {
+    "whatHeading": "Ce que vous recevez.",
+    "benefits": [
+      [
+        "Soumission d’ici 9 h le prochain jour ouvrable",
+        "Un vrai chiffre, une vraie portée, une vraie date de début — pas une promesse au téléphone."
+      ],
+      [
+        "Prix saisonnier verrouillé",
+        "Pas de surfacturation en pleine tempête. Le chiffre envoyé est le chiffre payé."
+      ],
+      [
+        "Preuve photo à chaque visite",
+        "RC de 5 M$, matériau certifié ISO, dossier de preuves GPS horodaté."
+      ],
+      [
+        "Annulation gratuite sous 14 jours",
+        "Essayez une tempête. Si notre SLA n’est pas respecté, vous ne nous devez rien."
+      ]
+    ],
+    "formHeading": "Parlez-nous de la propriété.",
+    "formSub": "Sept champs, une minute. Nous vous mettrons en lien avec le gestionnaire de dépôt de votre ville et répondrons d’ici 9 h le prochain jour ouvrable.",
+    "propertyOptions": [
+      "Résidentiel — entrée + trottoirs",
+      "Résidentiel — multilogement / condo",
+      "Commercial — un site",
+      "Commercial — portefeuille (5+ sites)",
+      "Institutionnel (école, hôpital, gouvernement)",
+      "Contrat municipal / appel d’offres"
+    ],
+    "scopeOptions": [
+      "Déneigement + épandage",
+      "Déneigement + épandage + transport",
+      "Épandage et contrôle du verglas seulement",
+      "Déneigement de toiture",
+      "Trottoirs et chemins accessibles seulement",
+      "Contrat hivernal complet (tout)"
+    ],
+    "freqOptions": [
+      "Déclencheur par tempête (≥2 cm)",
+      "Passage quotidien en hiver",
+      "Réponse événement tempête (commercial)",
+      "Personnalisé — précisez dans les notes"
+    ],
+    "submit": "Envoyer la demande",
+    "submitting": "Envoi…",
+    "orCall": "Ou appelez 888-471-SNOW",
+    "privacy": "Pas de pourriel, pas de listes SMS. Vos coordonnées vont uniquement au gestionnaire de dépôt de votre ville. Politique de confidentialité.",
+    "productBanner": "Demande de prix pour :",
+    "phoneError": "Veuillez entrer un numéro de téléphone valide.",
+    "formErrorSummary": "Veuillez corriger les champs surlignés ci-dessous.",
+    "errors": {
+      "required": "Ce champ est obligatoire.",
+      "email": "Veuillez entrer une adresse courriel valide."
+    },
+    "successHeading": "Demande reçue.",
+    "successBody": "Merci — votre demande est enregistrée. Le gestionnaire de dépôt de votre ville vous reviendra avec une vraie soumission d’ici 9 h le prochain jour ouvrable.",
+    "errorMsg": "Une erreur est survenue lors de l’envoi. Réessayez, ou appelez le 888-471-SNOW.",
+    "customerHeading": "Déjà client snow.ca ?",
+    "customerSub": "Ajouter un site, modifier la portée ou escalader une réponse de tempête — allez directement au cabinet.",
+    "customerCta": "Ouvrir le Cabinet d’opérations",
+    "customerHref": "/fr/cabinet",
+    "path": "/fr/soumission",
+    "hero": {
+      "step": "Étape 1 sur 2",
+      "q": "Type de propriété",
+      "cta": "Continuer",
+      "note": "Soumission d’ici 9 h le prochain jour ouvrable",
+      "href": "/fr/soumission",
+      "options": [
+        {
+          "key": "residential",
+          "label": "Résidentiel",
+          "value": "Résidentiel — entrée + trottoirs"
+        },
+        {
+          "key": "commercial",
+          "label": "Commercial",
+          "value": "Commercial — un site"
+        },
+        {
+          "key": "municipal",
+          "label": "Municipal",
+          "value": "Contrat municipal / appel d’offres"
+        }
+      ]
+    },
+    "labels": {
+      "property": "Type de propriété",
+      "address": "Adresse du site",
+      "postal": "Code postal",
+      "city": "Ville",
+      "scope": "Portée du service",
+      "frequency": "Fréquence attendue",
+      "notes": "Notes",
+      "name": "Nom",
+      "email": "Courriel",
+      "phone": "Téléphone (facultatif)",
+      "photos": "Photos de la propriété (facultatif)",
+      "photosHelp": "Jusqu’à 5 images. Une photo de l’entrée ou du stationnement nous aide à vérifier les dimensions — ou sautez, nous vérifions par satellite à partir de l’adresse.",
+      "notesPh": "Taille du site, notes d’accès, points sensibles actuels, tout ce qu’on devrait savoir…",
+      "select": "Choisir…"
+    },
+    "fields": [
+      {
+        "type": "text",
+        "autoComplete": "off",
+        "name": "website",
+        "hidden": true,
+        "required": false
+      },
+      {
+        "name": "property_type",
+        "type": "select",
+        "label": "Type de propriété",
+        "required": true,
+        "options": [
+          {
+            "value": "",
+            "label": "Choisir…"
+          },
+          {
+            "value": "Résidentiel — entrée + trottoirs",
+            "label": "Résidentiel — entrée + trottoirs"
+          },
+          {
+            "value": "Résidentiel — multilogement / condo",
+            "label": "Résidentiel — multilogement / condo"
+          },
+          {
+            "value": "Commercial — un site",
+            "label": "Commercial — un site"
+          },
+          {
+            "value": "Commercial — portefeuille (5+ sites)",
+            "label": "Commercial — portefeuille (5+ sites)"
+          },
+          {
+            "value": "Institutionnel (école, hôpital, gouvernement)",
+            "label": "Institutionnel (école, hôpital, gouvernement)"
+          },
+          {
+            "value": "Contrat municipal / appel d’offres",
+            "label": "Contrat municipal / appel d’offres"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "placeholder": "1250, rue Sainte-Catherine O",
+        "name": "address",
+        "label": "Adresse du site",
+        "required": true
+      },
+      {
+        "type": "text",
+        "placeholder": "H2X 1Y4",
+        "name": "postal",
+        "label": "Code postal",
+        "required": true
+      },
+      {
+        "type": "text",
+        "placeholder": "Montréal",
+        "name": "city",
+        "label": "Ville",
+        "required": true
+      },
+      {
+        "name": "scope",
+        "type": "select",
+        "label": "Portée du service",
+        "required": true,
+        "options": [
+          {
+            "value": "",
+            "label": "Choisir…"
+          },
+          {
+            "value": "Déneigement + épandage",
+            "label": "Déneigement + épandage"
+          },
+          {
+            "value": "Déneigement + épandage + transport",
+            "label": "Déneigement + épandage + transport"
+          },
+          {
+            "value": "Épandage et contrôle du verglas seulement",
+            "label": "Épandage et contrôle du verglas seulement"
+          },
+          {
+            "value": "Déneigement de toiture",
+            "label": "Déneigement de toiture"
+          },
+          {
+            "value": "Trottoirs et chemins accessibles seulement",
+            "label": "Trottoirs et chemins accessibles seulement"
+          },
+          {
+            "value": "Contrat hivernal complet (tout)",
+            "label": "Contrat hivernal complet (tout)"
+          }
+        ]
+      },
+      {
+        "name": "frequency",
+        "type": "select",
+        "label": "Fréquence attendue",
+        "required": false,
+        "options": [
+          {
+            "value": "",
+            "label": "Choisir…"
+          },
+          {
+            "value": "Déclencheur par tempête (≥2 cm)",
+            "label": "Déclencheur par tempête (≥2 cm)"
+          },
+          {
+            "value": "Passage quotidien en hiver",
+            "label": "Passage quotidien en hiver"
+          },
+          {
+            "value": "Réponse événement tempête (commercial)",
+            "label": "Réponse événement tempête (commercial)"
+          },
+          {
+            "value": "Personnalisé — précisez dans les notes",
+            "label": "Personnalisé — précisez dans les notes"
+          }
+        ]
+      },
+      {
+        "name": "notes",
+        "placeholder": "Taille du site, notes d’accès, points sensibles actuels, tout ce qu’on devrait savoir…",
+        "rows": "4",
+        "minLength": "10",
+        "type": "textarea",
+        "label": "Notes",
+        "required": true
+      },
+      {
+        "type": "text",
+        "placeholder": "Marie Tremblay",
+        "name": "name",
+        "label": "Nom",
+        "required": true
+      },
+      {
+        "type": "email",
+        "placeholder": "marie@votreentreprise.ca",
+        "name": "email",
+        "label": "Courriel",
+        "required": true
+      },
+      {
+        "type": "tel",
+        "placeholder": "416-555-0199",
+        "inputMode": "tel",
+        "autoComplete": "tel",
+        "name": "phone",
+        "label": "Téléphone (facultatif)",
+        "required": false
+      },
+      {
+        "type": "file",
+        "accept": "image/*",
+        "name": "images",
+        "label": "Photos de la propriété (facultatif)",
+        "required": false,
+        "multiple": true
+      }
+    ]
+  }
+}

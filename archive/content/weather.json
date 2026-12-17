@@ -1,0 +1,333 @@
+{
+  "stations": {
+    "toronto": {
+      "id": "on-143",
+      "prov": "ON",
+      "label": "Toronto"
+    },
+    "ottawa": {
+      "id": "on-52",
+      "prov": "ON",
+      "label": "Ottawa"
+    },
+    "mississauga": {
+      "id": "on-24",
+      "prov": "ON",
+      "label": "Mississauga"
+    },
+    "brampton": {
+      "id": "on-4",
+      "prov": "ON",
+      "label": "Brampton"
+    },
+    "hamilton": {
+      "id": "on-77",
+      "prov": "ON",
+      "label": "Hamilton"
+    },
+    "london": {
+      "id": "on-137",
+      "prov": "ON",
+      "label": "London"
+    },
+    "kitchener": {
+      "id": "on-82",
+      "prov": "ON",
+      "label": "Kitchener"
+    },
+    "kitchener-waterloo": {
+      "id": "on-82",
+      "prov": "ON",
+      "label": "Kitchener-Waterloo"
+    },
+    "waterloo": {
+      "id": "on-82",
+      "prov": "ON",
+      "label": "Waterloo"
+    },
+    "windsor": {
+      "id": "ns-15",
+      "prov": "NS",
+      "label": "Windsor (NS)"
+    },
+    "montreal": {
+      "id": "qc-147",
+      "prov": "QC",
+      "label": "Montréal"
+    },
+    "quebec-city": {
+      "id": "qc-133",
+      "prov": "QC",
+      "label": "Québec"
+    },
+    "quebec": {
+      "id": "qc-133",
+      "prov": "QC",
+      "label": "Québec"
+    },
+    "laval": {
+      "id": "qc-76",
+      "prov": "QC",
+      "label": "Laval"
+    },
+    "gatineau": {
+      "id": "qc-126",
+      "prov": "QC",
+      "label": "Gatineau"
+    },
+    "vancouver": {
+      "id": "bc-74",
+      "prov": "BC",
+      "label": "Vancouver"
+    },
+    "victoria": {
+      "id": "bc-85",
+      "prov": "BC",
+      "label": "Victoria"
+    },
+    "surrey": {
+      "id": "bc-74",
+      "prov": "BC",
+      "label": "Surrey"
+    },
+    "burnaby": {
+      "id": "bc-74",
+      "prov": "BC",
+      "label": "Burnaby"
+    },
+    "calgary": {
+      "id": "ab-52",
+      "prov": "AB",
+      "label": "Calgary"
+    },
+    "edmonton": {
+      "id": "ab-50",
+      "prov": "AB",
+      "label": "Edmonton"
+    },
+    "winnipeg": {
+      "id": "mb-38",
+      "prov": "MB",
+      "label": "Winnipeg"
+    },
+    "saskatoon": {
+      "id": "sk-40",
+      "prov": "SK",
+      "label": "Saskatoon"
+    },
+    "regina": {
+      "id": "sk-32",
+      "prov": "SK",
+      "label": "Regina"
+    },
+    "halifax": {
+      "id": "ns-19",
+      "prov": "NS",
+      "label": "Halifax"
+    },
+    "st-johns": {
+      "id": "nl-24",
+      "prov": "NL",
+      "label": "St. John's"
+    },
+    "fredericton": {
+      "id": "nb-29",
+      "prov": "NB",
+      "label": "Fredericton"
+    },
+    "moncton": {
+      "id": "nb-36",
+      "prov": "NB",
+      "label": "Moncton"
+    },
+    "charlottetown": {
+      "id": "pe-5",
+      "prov": "PE",
+      "label": "Charlottetown"
+    }
+  },
+  "translations": {
+    "tonight": "Ce soir",
+    "this evening": "Ce soir",
+    "overnight": "Cette nuit",
+    "today": "Aujourd’hui",
+    "tomorrow": "Demain",
+    "monday": "Lundi",
+    "tuesday": "Mardi",
+    "wednesday": "Mercredi",
+    "thursday": "Jeudi",
+    "friday": "Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche"
+  },
+  "conditions": {
+    "endpoint": "/api/v1/storms",
+    "parameters": [
+      "city",
+      "lang"
+    ],
+    "pollMs": 12000
+  },
+  "radar": {
+    "markers": [
+      {
+        "name": "Vancouver",
+        "lat": 49.28,
+        "lon": -123.12,
+        "dir": "right"
+      },
+      {
+        "name": "Calgary",
+        "lat": 51.05,
+        "lon": -114.07,
+        "dir": "right"
+      },
+      {
+        "name": "Winnipeg",
+        "lat": 49.9,
+        "lon": -97.14,
+        "dir": "right"
+      },
+      {
+        "name": "Toronto",
+        "lat": 43.65,
+        "lon": -79.38,
+        "dir": "bottom"
+      },
+      {
+        "name": "Ottawa",
+        "lat": 45.42,
+        "lon": -75.7,
+        "dir": "top"
+      },
+      {
+        "name": "Montréal",
+        "lat": 45.5,
+        "lon": -73.57,
+        "dir": "right"
+      },
+      {
+        "name": "Halifax",
+        "lat": 44.65,
+        "lon": -63.58,
+        "dir": "right"
+      }
+    ],
+    "bounds": [
+      [
+        42,
+        -125
+      ],
+      [
+        55,
+        -60
+      ]
+    ],
+    "background": "https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png",
+    "endpoint": "https://geo.weather.gc.ca/geomet",
+    "layers": {
+      "snow": "RADAR_1KM_RSNO",
+      "rain": "RADAR_1KM_RRAI"
+    }
+  },
+  "en": {
+    "city": "Toronto",
+    "province": "ON",
+    "updatedAt": "2026-12-17T01:01:30Z",
+    "current": {
+      "tempC": 1,
+      "feelsLikeC": 1,
+      "conditions": "Mostly Cloudy",
+      "windKph": 19,
+      "windDir": "W",
+      "snowfall24hCm": 0
+    },
+    "alerts": [],
+    "forecast": [
+      {
+        "hour": "Tonight",
+        "tempC": -5,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Thursday",
+        "tempC": 2,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Thursday night",
+        "tempC": 1,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Friday",
+        "tempC": 4,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Friday night",
+        "tempC": -6,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Saturday",
+        "tempC": 0,
+        "snowIntensity": 0
+      }
+    ],
+    "next24hSnowfallCm": 0,
+    "active": false,
+    "forecastUrl": "https://weather.gc.ca/city/pages/on-143_metric_e.html",
+    "siteId": "on-143"
+  },
+  "fr": {
+    "city": "Toronto",
+    "province": "ON",
+    "updatedAt": "2026-12-17T01:01:30Z",
+    "current": {
+      "tempC": 1,
+      "feelsLikeC": 1,
+      "conditions": "Généralement nuageux",
+      "windKph": 19,
+      "windDir": "O",
+      "snowfall24hCm": 0
+    },
+    "alerts": [],
+    "forecast": [
+      {
+        "hour": "Ce soir",
+        "tempC": -5,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Jeudi",
+        "tempC": 2,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Jeudi soir",
+        "tempC": 1,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Vendredi",
+        "tempC": 4,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Vendredi soir",
+        "tempC": -6,
+        "snowIntensity": 0
+      },
+      {
+        "hour": "Samedi",
+        "tempC": 0,
+        "snowIntensity": 0
+      }
+    ],
+    "next24hSnowfallCm": 0,
+    "active": false,
+    "forecastUrl": "https://meteo.gc.ca/city/pages/on-143_metric_f.html",
+    "siteId": "on-143"
+  }
+}

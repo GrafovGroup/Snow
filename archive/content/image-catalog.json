@@ -1,0 +1,918 @@
+{
+  "images": {
+    "home-hero": {
+      "src": "/images/hero/home-hero.webp",
+      "alt": {
+        "en": "Quiet Canadian residential street at dawn covered in fresh winter snow — snow removal service-area context.",
+        "fr": "Rue résidentielle canadienne paisible à l’aube couverte de neige fraîche hivernale — contexte de zone de déneigement."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "service-snow-removal": {
+      "src": "/images/hero/service-snow-removal.webp",
+      "alt": {
+        "en": "Snow removal in progress on a Canadian residential driveway — truck-mounted plow, GPS-tracked crew, photo proof.",
+        "fr": "Déneigement en cours sur une entrée résidentielle canadienne — chasse-neige sur camion, équipe suivie par GPS."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "service-salting": {
+      "src": "/images/hero/service-salting.webp",
+      "alt": {
+        "en": "Salt spreader truck applying de-icing salt to a Canadian commercial parking lot — calibrated, documented.",
+        "fr": "Camion épandeur appliquant du sel de déglaçage sur un stationnement commercial canadien — calibré."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "service-roof": {
+      "src": "/images/hero/service-roof.webp",
+      "alt": {
+        "en": "Roof snow removal crew clearing heavy snow load from a Canadian residential roof — fall-arrest certified.",
+        "fr": "Équipe de déneigement de toiture dégageant une charge de neige lourde sur un toit résidentiel canadien."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "service-commercial": {
+      "src": "/images/hero/service-commercial.webp",
+      "alt": {
+        "en": "Commercial snow removal at golden hour on a Canadian office complex — fleet-coordinated plowing and salting.",
+        "fr": "Déneigement commercial à l’heure dorée sur un complexe de bureaux canadien — déneigement coordonné en flotte."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "equipment-yard": {
+      "src": "/images/hero/equipment-yard.webp",
+      "alt": {
+        "en": "snow.ca commercial equipment yard at dusk — plow trucks, skid-steers, salt spreaders staged for the next Canadian storm.",
+        "fr": "Parc d’équipement commercial snow.ca au crépuscule — camions chasse-neige, mini-chargeuses, épandeurs prêts pour la tempête — Canada."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "supplies-salt-depot": {
+      "src": "/images/hero/supplies-salt-depot.webp",
+      "alt": {
+        "en": "Bulk rock salt and ice melt pallets stacked at a Canadian winter supply depot — AMS-2014 certified de-icer inventory.",
+        "fr": "Palettes de sel de roche et fondant à glace en vrac empilées au dépôt canadien — inventaire de déglaçant certifié AMS-2014."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "marketplace-used-equipment": {
+      "src": "/images/hero/marketplace-used-equipment.webp",
+      "alt": {
+        "en": "Photo-verified used snow plows and skid-steers on a Canadian dealer lot — snow.ca marketplace contractor fleet retirements.",
+        "fr": "Chasse-neige et mini-chargeuses usagés photo-vérifiés sur un terrain de concessionnaire canadien — marché snow.ca."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "technology-dashboard": {
+      "src": "/images/hero/technology-dashboard.webp",
+      "alt": {
+        "en": "Snow operations dispatch dashboard — GPS fleet tracking, storm radar overlay, photo proof for every visit — Canada.",
+        "fr": "Tableau de bord de dispatching pour opérations de déneigement — suivi GPS, radar de tempête, preuve photo — Canada."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "cost-hub": {
+      "src": "/images/hero/cost-hub.webp",
+      "alt": {
+        "en": "A hand reviewing a snow-service invoice on a clipboard — line-item pricing context for snow.ca cost guides across Canadian cities and service types.",
+        "fr": "Une main révise une facture de déneigement sur une planchette à pince — contexte de tarification détaillée pour les guides de coût snow.ca au Canada."
+      },
+      "width": 1280,
+      "height": 960
+    },
+    "guides-hub": {
+      "src": "/images/hero/guides-hub.webp",
+      "alt": {
+        "en": "A homeowner operating a two-stage snow blower on a snow-covered Canadian driveway at blue-hour dusk — hands-on buyer’s-guide context for snow.ca equipment reviews.",
+        "fr": "Un propriétaire opérant une souffleuse à deux étages sur une entrée enneigée canadienne au crépuscule — contexte concret pour les guides d’achat d’équipement snow.ca."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "comparisons-hub": {
+      "src": "/images/hero/comparisons-hub.webp",
+      "alt": {
+        "en": "Two snow shovels staged side-by-side on a Canadian residential driveway — head-to-head comparison context for snow.ca buying guides.",
+        "fr": "Deux pelles à neige côte à côte sur une entrée résidentielle canadienne — contexte de comparaison directe pour les guides d’achat snow.ca."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "how-to-hub": {
+      "src": "/images/hero/how-to-hub.webp",
+      "alt": {
+        "en": "A Canadian operator demonstrating snow-removal technique on a residential driveway — step-by-step how-to context for snow.ca operational guides.",
+        "fr": "Un opérateur canadien démontrant la technique de déneigement sur une entrée résidentielle — contexte pas-à-pas pour les guides pratiques snow.ca."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "about-snow-ca-fleet": {
+      "src": "/images/hero/about-snow-ca-fleet.webp",
+      "alt": {
+        "en": "snow.ca fleet vehicles staged at a Canadian operations depot — plow trucks, salt spreaders, and crew vans for the platform behind 80+ cities.",
+        "fr": "Véhicules de la flotte snow.ca au dépôt opérationnel canadien — camions chasse-neige, épandeurs de sel et fourgonnettes d’équipe."
+      },
+      "width": 1920,
+      "height": 1280
+    },
+    "city-canada-winter": {
+      "src": "/images/hero/city-canada-winter.webp",
+      "alt": {
+        "en": "Quiet Canadian residential street at dawn covered in fresh winter snow — generic neighbourhood scene for snow.ca service-area context.",
+        "fr": "Rue résidentielle canadienne paisible à l’aube couverte de neige fraîche — scène générique de quartier pour le contexte des zones de service snow.ca."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "crew": {
+      "src": "/images/crew/mega-crew.webp",
+      "alt": {
+        "en": "Operator in a snow.ca Crew hoodie with ‘Built for Canada’s winters’ back print, snow falling on a residential street.",
+        "fr": "Équipier portant un kangourou snow.ca Équipage avec l’inscription « Built for Canada’s winters » dans le dos, sous la neige."
+      },
+      "width": 800,
+      "height": 640
+    },
+    "tenders-municipal": {
+      "src": "/images/hero/tenders-municipal.webp",
+      "alt": {
+        "en": "Municipal public works yard with plow trucks and salt spreaders — Canadian snow procurement and tender context.",
+        "fr": "Cour de travaux publics municipale avec camions chasse-neige et épandeurs — contexte d’appels d’offres de déneigement canadien."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "tenders-corporate": {
+      "src": "/images/hero/tenders-corporate.webp",
+      "alt": {
+        "en": "Downtown Toronto Flatiron building and surrounding corporate towers in winter — snow.ca commercial snow procurement and corporate tender context for Canadian business districts.",
+        "fr": "Bâtiment Flatiron et tours corporatives du centre-ville de Toronto en hiver — contexte d’appels d’offres corporatifs snow.ca pour les quartiers d’affaires canadiens."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "tenders-schools": {
+      "src": "/images/hero/tenders-schools.webp",
+      "alt": {
+        "en": "Snow-buried yellow school bus parked beside snow-laden trees after overnight storm — snow.ca institutional tender context for Canadian schools and hospital snow contracts.",
+        "fr": "Autobus scolaire jaune enseveli sous la neige près d’arbres chargés après une tempête nocturne — contexte d’appels d’offres institutionnels snow.ca pour les contrats de déneigement d’écoles et d’hôpitaux canadiens."
+      },
+      "width": 1280,
+      "height": 960
+    },
+    "tech-weather-radar": {
+      "src": "/images/hero/tech-weather-radar.webp",
+      "alt": {
+        "en": "Satellite view of a massive winter storm system spiralling over the North Atlantic — snow.ca weather intelligence and storm tracking radar feeding Canadian dispatch decisions.",
+        "fr": "Vue satellite d’un vaste système de tempête hivernale en spirale au-dessus de l’Atlantique Nord — intelligence météo et suivi radar snow.ca alimentant les décisions de répartition canadiennes."
+      },
+      "width": 1280,
+      "height": 873
+    },
+    "insurance-winter-property": {
+      "src": "/images/hero/insurance-winter-property.webp",
+      "alt": {
+        "en": "Winter property scene relevant to a snow-related insurance claim — heavy snow on a Canadian building.",
+        "fr": "Scène hivernale liée à une réclamation d’assurance — neige abondante sur un bâtiment canadien."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "equipment-snow-blowers": {
+      "src": "/images/hero/equipment-snow-blowers.webp",
+      "alt": {
+        "en": "Two-stage snow blower clearing a Canadian residential driveway — gas-powered snow removal in deep winter.",
+        "fr": "Souffleuse à neige à deux étages dégageant une entrée résidentielle canadienne — déneigement hivernal au gaz."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "equipment-snow-plows": {
+      "src": "/images/hero/equipment-snow-plows.webp",
+      "alt": {
+        "en": "Truck-mounted snow plow with V-blade clearing a commercial parking lot in Canada — heavy winter operation.",
+        "fr": "Camion équipé d’un chasse-neige en V dégageant un stationnement commercial au Canada — déneigement intensif."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "equipment-snow-shovels": {
+      "src": "/images/hero/equipment-snow-shovels.webp",
+      "alt": {
+        "en": "Canadian snow shovel kit — ergonomic and scoop blades ready for residential driveway and walkway clearing.",
+        "fr": "Trousse de pelles à neige canadiennes — modèles ergonomiques et à godet prêts pour entrées et trottoirs."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "equipment-salt-spreaders": {
+      "src": "/images/hero/equipment-salt-spreaders.webp",
+      "alt": {
+        "en": "V-box salt spreader on a one-ton truck applying de-icing salt to a commercial Canadian parking lot.",
+        "fr": "Épandeur à sel V-box monté sur camion une tonne appliquant du sel de déglaçage sur un stationnement — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "equipment-snow-melters": {
+      "src": "/images/hero/equipment-snow-melters.webp",
+      "alt": {
+        "en": "Industrial snow melter machine on-site, melting stacked commercial snow to meltwater for storm-drain discharge — Canada.",
+        "fr": "Fondeuse à neige industrielle sur site, transformant la neige empilée en eau de fonte pour évacuation — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "equipment-snow-pushers": {
+      "src": "/images/hero/equipment-snow-pushers.webp",
+      "alt": {
+        "en": "Skid-steer with 12-foot snow pusher box clearing a Canadian commercial parking lot at peak storm operation.",
+        "fr": "Mini-chargeuse avec pousseur à neige de 12 pieds dégageant un stationnement commercial canadien."
+      },
+      "width": 1280,
+      "height": 719
+    },
+    "supply-rock-salt": {
+      "src": "/images/hero/supply-rock-salt.webp",
+      "alt": {
+        "en": "Bulk highway-grade rock salt crystals in macro view — coarse sodium chloride de-icer stockpile for Canadian commercial and municipal snow.ca accounts.",
+        "fr": "Cristaux de sel gemme de qualité routière en gros plan — chlorure de sodium grossier en vrac pour les comptes commerciaux et municipaux canadiens snow.ca."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "supply-ice-melt": {
+      "src": "/images/hero/supply-ice-melt.webp",
+      "alt": {
+        "en": "A Canadian operator spreading pink ice-melt pellets with a shovel across a snow-covered walkway — calcium-chloride blend in field application for snow.ca commercial walkway and entrance accounts.",
+        "fr": "Un opérateur canadien épand des granules de fondant à glace rosés à la pelle sur un trottoir enneigé — mélange à base de chlorure de calcium en application terrain pour les comptes commerciaux snow.ca."
+      },
+      "width": 1280,
+      "height": 670
+    },
+    "supply-calcium-chloride": {
+      "src": "/images/hero/supply-calcium-chloride.webp",
+      "alt": {
+        "en": "Open hands cupping a mound of white calcium-chloride de-icer pellets above the supply bag — strongest chloride de-icer effective to -32°C for Canadian deep-cold snow.ca commercial accounts.",
+        "fr": "Mains ouvertes tenant une poignée de granules blancs de chlorure de calcium au-dessus du sac — déglaçant le plus puissant efficace jusqu’à -32°C pour les comptes commerciaux canadiens snow.ca par grand froid."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "supply-magnesium-chloride": {
+      "src": "/images/hero/supply-magnesium-chloride.webp",
+      "alt": {
+        "en": "Magnesium chloride flakes — pet-safe and concrete-safe Canadian de-icer for environmentally sensitive sites.",
+        "fr": "Flocons de chlorure de magnésium — déglaçant canadien sécuritaire pour animaux, béton et zones sensibles."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "supply-brine-deicer": {
+      "src": "/images/hero/supply-brine-deicer.webp",
+      "alt": {
+        "en": "Truck-mounted IBC brine tote with electric pump, flow meter and rear spray boom — salt-brine applicator rig for snow.ca Canadian anti-icing pre-treatment routes ahead of forecast storms.",
+        "fr": "Cuve IBC de saumure montée sur camion avec pompe électrique, débitmètre et rampe d’épandage arrière — équipement d’application de saumure pour les tournées canadiennes snow.ca d’antigivrage avant les tempêtes prévues."
+      },
+      "width": 1280,
+      "height": 960
+    },
+    "supply-deicer": {
+      "src": "/images/hero/supply-deicer.webp",
+      "alt": {
+        "en": "Six bowls comparing de-icer blends — rock salt, treated green and pink chlorides, calcium-chloride flakes and magnesium pellets — the snow.ca product catalog of Canadian commercial de-icers for parking lots and walkways.",
+        "fr": "Six bols comparant les mélanges de déglaçants — sel gemme, chlorures traités verts et roses, flocons de chlorure de calcium et granules de magnésium — catalogue snow.ca de déglaçants commerciaux canadiens pour stationnements et trottoirs."
+      },
+      "width": 1280,
+      "height": 792
+    },
+    "supply-sodium-chloride": {
+      "src": "/images/hero/supply-sodium-chloride.webp",
+      "alt": {
+        "en": "Sodium chloride industrial salt — NaCl 95%+ purity for Canadian municipal and commercial winter operations.",
+        "fr": "Sel industriel de chlorure de sodium — pureté NaCl 95%+ pour opérations hivernales municipales canadiennes."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "supply-traction-grit": {
+      "src": "/images/hero/supply-traction-grit.webp",
+      "alt": {
+        "en": "Winter traction grit on a Canadian sidewalk — 2-4 mm screened aggregate for pedestrian safety below -25°C.",
+        "fr": "Gravier de traction hivernale sur trottoir canadien — granulat tamisé 2-4 mm pour sécurité piétonne."
+      },
+      "width": 1280,
+      "height": 960
+    },
+    "service-residential-snow-removal": {
+      "src": "/images/hero/service-residential-snow-removal.webp",
+      "alt": {
+        "en": "Residential snow removal on a Canadian suburban driveway at dawn — single-visit or seasonal plan.",
+        "fr": "Déneigement résidentiel sur une entrée de banlieue canadienne à l’aube — visite unique ou forfait saisonnier."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "service-sidewalk-snow-removal": {
+      "src": "/images/hero/service-sidewalk-snow-removal.webp",
+      "alt": {
+        "en": "Sidewalk snow removal crew with walk-behind thrower clearing condo association walkways before morning rush — Canada.",
+        "fr": "Équipe de déneigement de trottoirs avec souffleuse à pousser dégageant les allées de condo avant la pointe — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "service-ice-control": {
+      "src": "/images/hero/service-ice-control.webp",
+      "alt": {
+        "en": "Ice control application on a Canadian commercial sidewalk — calibrated calcium chloride for slip-fall prevention.",
+        "fr": "Application de contrôle de glace sur trottoir commercial canadien — chlorure de calcium calibré."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "service-snow-hauling": {
+      "src": "/images/hero/service-snow-hauling.webp",
+      "alt": {
+        "en": "Snow hauling tandem-axle dump truck loaded for transport to a municipal snow dump in downtown Canada.",
+        "fr": "Camion à benne tandem chargé pour transport de neige vers un dépôt municipal au centre-ville canadien."
+      },
+      "width": 1280,
+      "height": 960
+    },
+    "insurance-contractor": {
+      "src": "/images/hero/insurance-contractor.webp",
+      "alt": {
+        "en": "Snow contractor at work with documented photo proof — $5M general liability coverage standard in Canada.",
+        "fr": "Entrepreneur en déneigement au travail avec preuve photographique documentée — couverture RC 5 M$ standard — Canada."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "insurance-slip-fall": {
+      "src": "/images/hero/insurance-slip-fall.webp",
+      "alt": {
+        "en": "Icy sidewalk hazard — context for slip-and-fall liability claims that average $340,000 in Ontario — Canada.",
+        "fr": "Trottoir glacé — contexte pour les réclamations de glissade et chute (340 000 $ en moyenne en Ontario) — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "insurance-commercial": {
+      "src": "/images/hero/insurance-commercial.webp",
+      "alt": {
+        "en": "Commercial property in Canadian winter — context for $5M+ commercial GL and snow contractor indemnification.",
+        "fr": "Propriété commerciale en hiver canadien — contexte pour la RC commerciale 5 M$+ et l’indemnité d’entrepreneur."
+      },
+      "width": 1280,
+      "height": 960
+    },
+    "marketplace-used-equipment-yard": {
+      "src": "/images/hero/marketplace-used-equipment-yard.webp",
+      "alt": {
+        "en": "Used snow equipment marketplace lot — Bobcat skid-steers, plow trucks, salt spreaders available for purchase across Canada.",
+        "fr": "Terrain du marché d’équipement de déneigement usagé — mini-chargeuses Bobcat, camions, épandeurs en vente partout au Canada."
+      },
+      "width": 1280,
+      "height": 813
+    },
+    "marketplace-listings": {
+      "src": "/images/hero/marketplace-listings.webp",
+      "alt": {
+        "en": "snow.ca marketplace listing lineup — 1,840+ photo-verified used snow equipment listings across Canada.",
+        "fr": "Présentation des annonces du marché snow.ca — plus de 1 840 annonces d’équipement de déneigement usagé photo-vérifiées — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "tech-dispatch": {
+      "src": "/images/hero/tech-dispatch.webp",
+      "alt": {
+        "en": "Storm response dispatch control room — multi-screen operations monitoring 80+ Canadian snow routes.",
+        "fr": "Salle de contrôle de dispatch pour intervention de tempête — surveillance multi-écrans de 80+ routes — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "tech-cabinet": {
+      "src": "/images/hero/tech-cabinet.webp",
+      "alt": {
+        "en": "Operations cabinet on laptop — snow.ca property manager dashboard with photo proof and storm-by-storm invoicing — Canada.",
+        "fr": "Cabinet d’opérations sur portable — tableau du gestionnaire snow.ca avec preuve photo et facturation par tempête — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "article-best-snow-blower": {
+      "src": "/images/hero/article-best-snow-blower.webp",
+      "alt": {
+        "en": "Buyer guide comparison — Honda HSS, Ariens Deluxe, Toro Power Max, Cub Cadet 3X snow blowers for Canadian winter conditions.",
+        "fr": "Comparatif d’achat — souffleuses Honda HSS, Ariens Deluxe, Toro Power Max, Cub Cadet 3X pour conditions hivernales canadiennes."
+      },
+      "width": 1280,
+      "height": 721
+    },
+    "article-snow-blower-2026": {
+      "src": "/images/hero/article-snow-blower-2026.webp",
+      "alt": {
+        "en": "2026 snow blower buyer guide — Honda HSS1332ATD, Ariens Deluxe 28 SHO, Toro 60V Power Max for Canadian operators.",
+        "fr": "Guide d’achat souffleuses 2026 — Honda HSS1332ATD, Ariens Deluxe 28 SHO, Toro 60V Power Max pour opérateurs canadiens."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "article-snow-shovel-guide": {
+      "src": "/images/hero/article-snow-shovel-guide.webp",
+      "alt": {
+        "en": "Garant Yukon, True Temper SnoBoss, ergonomic bent-shaft snow shovels — buying guide for Canadian residential winter use.",
+        "fr": "Pelles Garant Yukon, True Temper SnoBoss, manches ergonomiques courbés — guide d’achat pour usage hivernal résidentiel canadien."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "article-electric-snow-thrower": {
+      "src": "/images/hero/article-electric-snow-thrower.webp",
+      "alt": {
+        "en": "EGO SNT2114, Toro 60V Power Max e26 cordless electric snow throwers clearing a Canadian residential driveway.",
+        "fr": "Souffleuses à neige électriques sans fil EGO SNT2114, Toro 60V Power Max e26 dégageant une entrée résidentielle canadienne."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "article-snow-plow-guide": {
+      "src": "/images/hero/article-snow-plow-guide.webp",
+      "alt": {
+        "en": "Boss DXT V-plow on a Ford F-350 — truck-mounted snow plow buyer guide context for Canadian commercial operators.",
+        "fr": "Chasse-neige en V Boss DXT sur Ford F-350 — contexte du guide d’achat pour opérateurs commerciaux canadiens."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "article-calcium-vs-rock-salt": {
+      "src": "/images/hero/article-calcium-vs-rock-salt.webp",
+      "alt": {
+        "en": "Calcium chloride (CaCl₂) pellets vs sodium chloride (NaCl) rock salt — chemistry, cost, and effective temperature comparison — Canada.",
+        "fr": "Granules de chlorure de calcium (CaCl₂) vs sel de roche (NaCl) — comparatif chimie, coût et température effective — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "article-roof-snow-load": {
+      "src": "/images/hero/article-roof-snow-load.webp",
+      "alt": {
+        "en": "Heavy snow accumulation on a Canadian residential roof with ice dam at the eave — roof snow load safety warning sign.",
+        "fr": "Forte accumulation de neige sur un toit résidentiel canadien avec barrage de glace — signe d’avertissement de charge."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "article-bobcat-ops": {
+      "src": "/images/hero/article-bobcat-ops.webp",
+      "alt": {
+        "en": "Bobcat S650 skid-steer with Pro-Tech snow pusher clearing a Calgary commercial parking lot — operations case study context — Canada.",
+        "fr": "Mini-chargeuse Bobcat S650 avec pousseur Pro-Tech dégageant un stationnement commercial de Calgary — étude opérationnelle — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "article-schools-storm": {
+      "src": "/images/hero/article-schools-storm.webp",
+      "alt": {
+        "en": "Toronto school parking lot during overnight storm response — TDSB snow removal case study, 47 schools cleared in 4 hr 12 min — Canada.",
+        "fr": "Stationnement d’école torontoise pendant intervention tempête nocturne — étude de cas TDSB, 47 écoles dégagées en 4h12 — Canada."
+      },
+      "width": 1280,
+      "height": 856
+    },
+    "article-weather-api": {
+      "src": "/images/hero/article-weather-api.webp",
+      "alt": {
+        "en": "Live Environment Canada storm radar overlay with contracted accumulation threshold zones — the snow.ca scheduling view.",
+        "fr": "Superposition radar en direct d’Environnement Canada avec zones de seuil d’accumulation contracté — la vue de planification snow.ca."
+      },
+      "width": 1280,
+      "height": 873
+    },
+    "article-snow-removal-cost": {
+      "src": "/images/hero/article-snow-removal-cost.webp",
+      "alt": {
+        "en": "Canadian snow removal cost analysis — invoices, contract paperwork, per-square-foot pricing reference for 2025-26 season.",
+        "fr": "Analyse des coûts de déneigement canadien — factures, contrats, référence de tarification au pi² pour la saison 2025-26."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "article-ice-melt-vs-salt": {
+      "src": "/images/hero/article-ice-melt-vs-salt.webp",
+      "alt": {
+        "en": "Calcium chloride pellets vs rock salt vs magnesium chloride flakes — Canadian de-icer comparison by temperature and cost.",
+        "fr": "Granules de chlorure de calcium vs sel de roche vs flocons de chlorure de magnésium — comparatif déglaçant canadien."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "article-remove-ice": {
+      "src": "/images/hero/article-remove-ice.webp",
+      "alt": {
+        "en": "Ice removal in progress on a Canadian commercial walkway — steam, chemical, and mechanical methods compared.",
+        "fr": "Élimination de glace en cours sur trottoir commercial canadien — vapeur, chimique et méthodes mécaniques comparées."
+      },
+      "width": 1280,
+      "height": 1259
+    },
+    "city-toronto": {
+      "src": "/images/hero/city-toronto.webp",
+      "alt": {
+        "en": "Toronto in winter — skyline and downtown with snow — Canada.",
+        "fr": "Toronto en hiver — silhouette urbaine et centre-ville sous la neige — Canada."
+      },
+      "width": 1280,
+      "height": 713
+    },
+    "city-montreal": {
+      "src": "/images/hero/city-montreal.webp",
+      "alt": {
+        "en": "Montréal in winter — Old Port, downtown, or rue Sainte-Catherine in snow — Canada.",
+        "fr": "Montréal en hiver — Vieux-Port, centre-ville ou rue Sainte-Catherine sous la neige — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "city-calgary": {
+      "src": "/images/hero/city-calgary.webp",
+      "alt": {
+        "en": "Calgary in winter — downtown skyline with Rockies backdrop — Canada.",
+        "fr": "Calgary en hiver — centre-ville avec les Rocheuses en arrière-plan — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "city-edmonton": {
+      "src": "/images/hero/city-edmonton.webp",
+      "alt": {
+        "en": "Edmonton in winter — river valley and downtown skyline — Canada.",
+        "fr": "Edmonton en hiver — vallée de la rivière et centre-ville — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "city-vancouver": {
+      "src": "/images/hero/city-vancouver.webp",
+      "alt": {
+        "en": "Vancouver in winter — coastal mountains and harbour, mild snow — Canada.",
+        "fr": "Vancouver en hiver — montagnes côtières et port, neige modérée — Canada."
+      },
+      "width": 1280,
+      "height": 670
+    },
+    "city-ottawa": {
+      "src": "/images/hero/city-ottawa.webp",
+      "alt": {
+        "en": "Ottawa in winter — Parliament Hill and Rideau Canal under snow — Canada.",
+        "fr": "Ottawa en hiver — Colline du Parlement et canal Rideau sous la neige — Canada."
+      },
+      "width": 1280,
+      "height": 856
+    },
+    "city-quebec": {
+      "src": "/images/hero/city-quebec.webp",
+      "alt": {
+        "en": "Québec City in winter — Château Frontenac and Old Québec under snow — Canada.",
+        "fr": "Ville de Québec en hiver — Château Frontenac et Vieux-Québec sous la neige — Canada."
+      },
+      "width": 1280,
+      "height": 853
+    },
+    "city-winnipeg": {
+      "src": "/images/hero/city-winnipeg.webp",
+      "alt": {
+        "en": "Winnipeg in winter — Forks skating trail and downtown under deep cold — Canada.",
+        "fr": "Winnipeg en hiver — sentier de patinage des Forks et centre-ville par grand froid — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "city-halifax": {
+      "src": "/images/hero/city-halifax.webp",
+      "alt": {
+        "en": "Halifax in winter — waterfront, Citadel, and harbour with Atlantic snow — Canada.",
+        "fr": "Halifax en hiver — front d’eau, Citadelle et port sous la neige atlantique — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    },
+    "city-mississauga": {
+      "src": "/images/hero/city-mississauga.webp",
+      "alt": {
+        "en": "Mississauga in winter — GTA suburban skyline and lakeshore — Canada.",
+        "fr": "Mississauga en hiver — silhouette suburbaine de la RGT et rive du lac — Canada."
+      },
+      "width": 1280,
+      "height": 719
+    },
+    "city-victoria": {
+      "src": "/images/hero/city-victoria.webp",
+      "alt": {
+        "en": "Victoria BC in winter — harbour and Parliament, mild West Coast snow — Canada.",
+        "fr": "Victoria, C.-B. en hiver — port et Parlement, neige modérée de la côte Ouest — Canada."
+      },
+      "width": 1280,
+      "height": 854
+    }
+  },
+  "cityDescriptions": {
+    "abbotsford": {
+      "display": "Abbotsford",
+      "en": "Abbotsford, BC — Fraser Valley winter scene with light coastal snow on residential and commercial property, snow.ca service area — Canada.",
+      "fr": "Abbotsford, C.-B. — vallée du Fraser en hiver avec neige côtière légère sur propriétés résidentielles et commerciales, zone de service snow.ca — Canada."
+    },
+    "barrie": {
+      "display": "Barrie",
+      "en": "Barrie, ON — Lake Simcoe snowbelt city in deep winter, heavy lake-effect snow on streets and lots, snow.ca commercial snow removal — Canada.",
+      "fr": "Barrie, Ontario — ville de la ceinture de neige du lac Simcoe en plein hiver, fortes accumulations par effet de lac, déneigement commercial snow.ca — Canada."
+    },
+    "brampton": {
+      "display": "Brampton",
+      "en": "Brampton, ON — GTA suburb in winter, commercial plaza and residential subdivision snow operations, snow.ca service area — Canada.",
+      "fr": "Brampton, Ontario — banlieue de la RGT en hiver, opérations de déneigement sur centres commerciaux et lotissements résidentiels, zone snow.ca — Canada."
+    },
+    "brantford": {
+      "display": "Brantford",
+      "en": "Brantford, ON — Southern Ontario city in winter, Grand River valley snow cover, snow.ca residential and commercial snow removal — Canada.",
+      "fr": "Brantford, Ontario — ville du sud de l’Ontario en hiver, couverture de neige de la vallée du Grand River, déneigement résidentiel et commercial snow.ca — Canada."
+    },
+    "burlington": {
+      "display": "Burlington",
+      "en": "Burlington, ON — Lake Ontario waterfront in winter, GTA west snow operations on commercial and residential properties, snow.ca service area — Canada.",
+      "fr": "Burlington, Ontario — front d’eau du lac Ontario en hiver, opérations de déneigement de l’ouest de la RGT, zone de service snow.ca — Canada."
+    },
+    "burnaby": {
+      "display": "Burnaby",
+      "en": "Burnaby, BC — Metro Vancouver urban scene with mild coastal winter snow on commercial properties, snow.ca service area — Canada.",
+      "fr": "Burnaby, C.-B. — scène urbaine du Grand Vancouver avec neige côtière légère sur propriétés commerciales, zone de service snow.ca — Canada."
+    },
+    "cambridge": {
+      "display": "Cambridge",
+      "en": "Cambridge, ON — Waterloo Region city in winter, Grand River snow cover on streets and commercial lots, snow.ca service area — Canada.",
+      "fr": "Cambridge, Ontario — ville de la région de Waterloo en hiver, couverture de neige sur rues et stationnements commerciaux, zone snow.ca — Canada."
+    },
+    "charlottetown": {
+      "display": "Charlottetown",
+      "en": "Charlottetown, PEI — Maritime capital in winter with Atlantic snow on historic downtown and harbour, snow.ca service area — Canada.",
+      "fr": "Charlottetown, Î.-P.-É. — capitale maritime en hiver avec neige atlantique sur centre-ville historique et port, zone de service snow.ca — Canada."
+    },
+    "etobicoke": {
+      "display": "Etobicoke",
+      "en": "Etobicoke, ON — Toronto west-end neighbourhood in winter, commercial and residential snow operations across the GTA, snow.ca service area — Canada.",
+      "fr": "Etobicoke, Ontario — quartier ouest de Toronto en hiver, opérations de déneigement commercial et résidentiel dans la RGT, zone snow.ca — Canada."
+    },
+    "fredericton": {
+      "display": "Fredericton",
+      "en": "Fredericton, NB — New Brunswick capital in winter, Saint John River snow cover on government and commercial properties, snow.ca service area — Canada.",
+      "fr": "Fredericton, N.-B. — capitale du Nouveau-Brunswick en hiver, couverture de neige du fleuve Saint-Jean, zone de service snow.ca — Canada."
+    },
+    "gatineau": {
+      "display": "Gatineau",
+      "en": "Gatineau, QC — Ottawa River winter scene, National Capital Region snow operations on bilingual service properties, snow.ca zone de service — Canada.",
+      "fr": "Gatineau, Québec — scène hivernale de la rivière des Outaouais, opérations de déneigement de la région de la capitale nationale, zone snow.ca — Canada."
+    },
+    "guelph": {
+      "display": "Guelph",
+      "en": "Guelph, ON — university city in Wellington County winter, snow operations on campus, commercial and residential properties, snow.ca service area — Canada.",
+      "fr": "Guelph, Ontario — ville universitaire du comté de Wellington en hiver, déneigement de campus, commercial et résidentiel, zone snow.ca — Canada."
+    },
+    "hamilton": {
+      "display": "Hamilton",
+      "en": "Hamilton, ON — Lake Ontario industrial city in winter, escarpment snow operations on commercial and residential properties, snow.ca service area — Canada.",
+      "fr": "Hamilton, Ontario — ville industrielle du lac Ontario en hiver, déneigement de l’escarpement, propriétés commerciales et résidentielles, zone snow.ca — Canada."
+    },
+    "kelowna": {
+      "display": "Kelowna",
+      "en": "Kelowna, BC — Okanagan Valley winter scene, Lake Okanagan snow cover on resort and commercial properties, snow.ca service area — Canada.",
+      "fr": "Kelowna, C.-B. — scène hivernale de la vallée de l’Okanagan, couverture de neige du lac Okanagan, zone de service snow.ca — Canada."
+    },
+    "kingston": {
+      "display": "Kingston",
+      "en": "Kingston, ON — Lake Ontario heritage city in winter, limestone downtown and university properties under snow, snow.ca service area — Canada.",
+      "fr": "Kingston, Ontario — ville patrimoniale du lac Ontario en hiver, centre-ville en calcaire et propriétés universitaires sous la neige, zone snow.ca — Canada."
+    },
+    "kitchener": {
+      "display": "Kitchener",
+      "en": "Kitchener, ON — Waterloo Region tech corridor in winter, snow operations on tech-campus, commercial and residential properties, snow.ca service area — Canada.",
+      "fr": "Kitchener, Ontario — corridor technologique de la région de Waterloo en hiver, déneigement de campus, commercial et résidentiel, zone snow.ca — Canada."
+    },
+    "laval": {
+      "display": "Laval",
+      "en": "Laval, QC — Île Jesus winter scene north of Montréal, commercial and residential snow operations, snow.ca zone de service — Canada.",
+      "fr": "Laval, Québec — scène hivernale de l’Île Jésus au nord de Montréal, déneigement commercial et résidentiel, zone snow.ca — Canada."
+    },
+    "lethbridge": {
+      "display": "Lethbridge",
+      "en": "Lethbridge, AB — Southern Alberta city in winter, prairie chinook snow conditions on commercial and residential properties, snow.ca service area — Canada.",
+      "fr": "Lethbridge, Alberta — ville du sud de l’Alberta en hiver, neige de prairie et vents chinooks, zone de service snow.ca — Canada."
+    },
+    "london": {
+      "display": "London",
+      "en": "London, ON — Southwestern Ontario city in winter, Thames River snow cover and lake-effect storms, snow.ca commercial and residential service area — Canada.",
+      "fr": "London, Ontario — ville du sud-ouest de l’Ontario en hiver, neige de la Thames et tempêtes par effet de lac, zone de service snow.ca — Canada."
+    },
+    "markham": {
+      "display": "Markham",
+      "en": "Markham, ON — York Region winter scene, GTA north commercial campuses and residential subdivisions under snow, snow.ca service area — Canada.",
+      "fr": "Markham, Ontario — scène hivernale de la région de York, campus commerciaux et résidentiels du nord de la RGT sous la neige, zone snow.ca — Canada."
+    },
+    "moncton": {
+      "display": "Moncton",
+      "en": "Moncton, NB — Maritime hub city in winter, Atlantic snow on commercial corridors and residential streets, snow.ca service area — Canada.",
+      "fr": "Moncton, N.-B. — ville-pivot maritime en hiver, neige atlantique sur corridors commerciaux et rues résidentielles, zone snow.ca — Canada."
+    },
+    "nanaimo": {
+      "display": "Nanaimo",
+      "en": "Nanaimo, BC — Vancouver Island harbour city in winter, mild coastal snow on commercial and residential properties, snow.ca service area — Canada.",
+      "fr": "Nanaimo, C.-B. — ville portuaire de l’île de Vancouver en hiver, neige côtière légère, zone de service snow.ca — Canada."
+    },
+    "north-york": {
+      "display": "North York",
+      "en": "North York, ON — northern Toronto district in winter, commercial and high-rise residential snow operations, snow.ca service area — Canada.",
+      "fr": "North York, Ontario — secteur nord de Toronto en hiver, déneigement commercial et de tours résidentielles, zone snow.ca — Canada."
+    },
+    "oakville": {
+      "display": "Oakville",
+      "en": "Oakville, ON — Lake Ontario suburban town in winter, executive residential and commercial snow operations west of Toronto, snow.ca service area — Canada.",
+      "fr": "Oakville, Ontario — banlieue lacustre en hiver, déneigement résidentiel de prestige et commercial à l’ouest de Toronto, zone snow.ca — Canada."
+    },
+    "oshawa": {
+      "display": "Oshawa",
+      "en": "Oshawa, ON — Durham Region city in winter, automotive-corridor commercial snow operations east of Toronto, snow.ca service area — Canada.",
+      "fr": "Oshawa, Ontario — ville de la région de Durham en hiver, déneigement du corridor automobile à l’est de Toronto, zone snow.ca — Canada."
+    },
+    "peterborough": {
+      "display": "Peterborough",
+      "en": "Peterborough, ON — Kawartha Lakes region in winter, Otonabee River snow cover and lake-country storms, snow.ca service area — Canada.",
+      "fr": "Peterborough, Ontario — région des Kawartha en hiver, neige de la rivière Otonabee, zone de service snow.ca — Canada."
+    },
+    "red-deer": {
+      "display": "Red Deer",
+      "en": "Red Deer, AB — central Alberta city in winter, prairie snowpack on commercial corridors and residential streets, snow.ca service area — Canada.",
+      "fr": "Red Deer, Alberta — ville du centre de l’Alberta en hiver, neige de prairie sur corridors commerciaux et rues résidentielles, zone snow.ca — Canada."
+    },
+    "regina": {
+      "display": "Regina",
+      "en": "Regina, SK — Saskatchewan capital in deep prairie winter, government and commercial snow operations under blowing snow, snow.ca service area — Canada.",
+      "fr": "Regina, Saskatchewan — capitale en plein hiver des prairies, déneigement gouvernemental et commercial sous poudrerie, zone snow.ca — Canada."
+    },
+    "richmond-hill": {
+      "display": "Richmond Hill",
+      "en": "Richmond Hill, ON — York Region winter scene, executive residential and commercial snow operations north of Toronto, snow.ca service area — Canada.",
+      "fr": "Richmond Hill, Ontario — scène hivernale de la région de York, déneigement résidentiel et commercial au nord de Toronto, zone snow.ca — Canada."
+    },
+    "saint-john": {
+      "display": "Saint John",
+      "en": "Saint John, NB — Bay of Fundy port city in winter, Atlantic snow on industrial and downtown commercial properties, snow.ca service area — Canada.",
+      "fr": "Saint John, N.-B. — ville portuaire de la baie de Fundy en hiver, neige atlantique sur propriétés industrielles et centre-ville, zone snow.ca — Canada."
+    },
+    "saskatoon": {
+      "display": "Saskatoon",
+      "en": "Saskatoon, SK — South Saskatchewan River city in deep prairie winter, university and commercial snow operations, snow.ca service area — Canada.",
+      "fr": "Saskatoon, Saskatchewan — ville de la rivière Saskatchewan Sud en plein hiver des prairies, déneigement universitaire et commercial, zone snow.ca — Canada."
+    },
+    "scarborough": {
+      "display": "Scarborough",
+      "en": "Scarborough, ON — east Toronto district in winter, bluffs and Lake Ontario shoreline snow operations, snow.ca service area — Canada.",
+      "fr": "Scarborough, Ontario — secteur est de Toronto en hiver, opérations de déneigement des falaises et du littoral du lac Ontario, zone snow.ca — Canada."
+    },
+    "sherbrooke": {
+      "display": "Sherbrooke",
+      "en": "Sherbrooke, QC — Eastern Townships city in winter, Appalachian foothills snow on university and commercial properties, snow.ca zone de service — Canada.",
+      "fr": "Sherbrooke, Québec — ville des Cantons-de-l’Est en hiver, neige des contreforts appalachiens, zone de service snow.ca — Canada."
+    },
+    "st-catharines": {
+      "display": "St. Catharines",
+      "en": "St. Catharines, ON — Niagara Region city in winter, lake-effect snow on commercial corridors and residential streets, snow.ca service area — Canada.",
+      "fr": "St. Catharines, Ontario — ville de la région de Niagara en hiver, neige par effet de lac, zone de service snow.ca — Canada."
+    },
+    "st-johns": {
+      "display": "St. John's",
+      "en": "St. John's, NL — Newfoundland capital in deep Atlantic winter, harbour snow operations on heritage and commercial properties, snow.ca service area.",
+      "fr": "St. John’s, T.-N.-L. — capitale terre-neuvienne en plein hiver atlantique, déneigement portuaire et patrimonial, zone snow.ca — Canada."
+    },
+    "sudbury": {
+      "display": "Sudbury",
+      "en": "Sudbury, ON — Northern Ontario mining city in deep winter, heavy snowpack on industrial and commercial properties, snow.ca service area — Canada.",
+      "fr": "Sudbury, Ontario — ville minière du nord de l’Ontario en plein hiver, fortes accumulations sur propriétés industrielles et commerciales, zone snow.ca — Canada."
+    },
+    "surrey": {
+      "display": "Surrey",
+      "en": "Surrey, BC — Metro Vancouver suburb in winter, mild coastal snow on commercial campuses and residential subdivisions, snow.ca service area — Canada.",
+      "fr": "Surrey, C.-B. — banlieue du Grand Vancouver en hiver, neige côtière légère sur campus commerciaux et lotissements, zone snow.ca — Canada."
+    },
+    "thunder-bay": {
+      "display": "Thunder Bay",
+      "en": "Thunder Bay, ON — Lake Superior port city in deep winter, heavy lake-effect snowpack on commercial and industrial properties, snow.ca service area — Canada.",
+      "fr": "Thunder Bay, Ontario — ville portuaire du lac Supérieur en plein hiver, fortes accumulations par effet de lac, zone snow.ca — Canada."
+    },
+    "trois-rivieres": {
+      "display": "Trois-Rivières",
+      "en": "Trois-Rivières, QC — Saint-Laurent river city in winter, industrial and commercial snow operations between Montréal and Québec, snow.ca zone de service — Canada.",
+      "fr": "Trois-Rivières, Québec — ville du Saint-Laurent en hiver, déneigement industriel et commercial entre Montréal et Québec, zone snow.ca — Canada."
+    },
+    "vaughan": {
+      "display": "Vaughan",
+      "en": "Vaughan, ON — York Region city in winter, GTA north commercial and residential snow operations, snow.ca service area — Canada.",
+      "fr": "Vaughan, Ontario — ville de la région de York en hiver, déneigement commercial et résidentiel du nord de la RGT, zone snow.ca — Canada."
+    },
+    "windsor": {
+      "display": "Windsor",
+      "en": "Windsor, ON — southernmost Canadian city in winter, automotive-corridor commercial snow operations on the Detroit River, snow.ca service area.",
+      "fr": "Windsor, Ontario — ville la plus au sud du Canada en hiver, déneigement du corridor automobile sur la rivière Détroit, zone snow.ca."
+    }
+  },
+  "cityAliases": {
+    "trois-rivières": "trois-rivieres",
+    "st-john’s": "st-johns",
+    "st-john's": "st-johns",
+    "st-catherines": "st-catharines"
+  },
+  "snowCitySlugs": [
+    "abbotsford",
+    "airdrie",
+    "ajax",
+    "aurora",
+    "barrie",
+    "brampton",
+    "brandon",
+    "brantford",
+    "brossard",
+    "burlington",
+    "burnaby",
+    "caledon",
+    "charlottetown",
+    "chilliwack",
+    "cornwall",
+    "fort-mcmurray",
+    "fredericton",
+    "gatineau",
+    "grande-prairie",
+    "guelph",
+    "hamilton",
+    "innisfil",
+    "kanata",
+    "kelowna",
+    "kingston",
+    "kitchener",
+    "langley",
+    "laval",
+    "leduc",
+    "lethbridge",
+    "london",
+    "longueuil",
+    "markham",
+    "medicine-hat",
+    "milton",
+    "moncton",
+    "newmarket",
+    "north-bay",
+    "oakville",
+    "orangeville",
+    "orillia",
+    "oshawa",
+    "peterborough",
+    "pickering",
+    "prince-albert",
+    "prince-george",
+    "red-deer",
+    "regina",
+    "richmond-hill",
+    "saint-john",
+    "sarnia",
+    "saskatoon",
+    "sault-ste-marie",
+    "sherbrooke",
+    "sherwood-park",
+    "spruce-grove",
+    "st-albert",
+    "st-johns",
+    "sudbury",
+    "surrey",
+    "sydney",
+    "terrebonne",
+    "thunder-bay",
+    "trois-rivieres",
+    "vaughan",
+    "whitby",
+    "whitehorse",
+    "windsor",
+    "yellowknife"
+  ]
+}

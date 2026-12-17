@@ -1,0 +1,86 @@
+{
+  "en": {
+    "eyebrow": "CREW",
+    "title": [
+      "Built for Canada’s winters.",
+      "Made for the people who clear them."
+    ],
+    "sub": "Snow.ca Crew is a workwear line for operators, crews, and the property managers who run with us. Fleet pieces, beanies, hi-vis layers, and a few essentials. No mugs. No keychains. Just kit you’d actually wear at four in the morning.",
+    "badge": "Coming winter 2026",
+    "storyTitle": "We don’t just clear snow.",
+    "storyBody": "We keep Canada moving. Every plow truck, every salt route, every 4 a.m. dispatch is run by people who show up when the weather doesn’t. The Crew line is for them — and for anyone who respects the work.",
+    "categoriesTitle": "Four lines. One identity.",
+    "cats": [
+      {
+        "name": "Fleet",
+        "blurb": "The hero line. Hoodies, tees, and caps with BUILT FOR CANADA’S WINTERS on the back. Crew-grade cotton, reinforced seams.",
+        "img": "/images/crew/fleet-v2.webp"
+      },
+      {
+        "name": "Workwear",
+        "blurb": "Functional outdoor gear. Hi-vis jackets, insulated overalls, work pants, and the kind of beanie that survives a season on the truck.",
+        "img": "/images/crew/workwear-v2.webp"
+      },
+      {
+        "name": "Essentials",
+        "blurb": "Black-on-black logo hoodies, tees, and the neck gaiter every dispatcher already wants. Daily-driver basics in the brand uniform.",
+        "img": "/images/crew/beanies-v2.webp"
+      },
+      {
+        "name": "Footwear",
+        "blurb": "Insulated snow boots built for salt, slush, and 4 a.m. depot floors. Aggressive lug soles, waterproof uppers, snow.ca branded on the tongue and quarter.",
+        "img": "/images/crew/footwear.webp"
+      }
+    ],
+    "formLabel": "Join the Crew list",
+    "formHint": "First drop ships winter 2026. We’ll email you when the lineup is locked and pre-orders open.",
+    "emailPlaceholder": "you@property.ca",
+    "submit": "Join the Crew",
+    "success": "You’re on the list. Welcome to the Crew.",
+    "invalid": "That email doesn’t look right. Try again?",
+    "failed": "Something broke on our end. Try again in a minute.",
+    "closingLine": "First drop ships winter 2026. We’ll email you when the lineup is locked and pre-orders open."
+  },
+  "fr": {
+    "eyebrow": "ÉQUIPAGE",
+    "title": [
+      "Fait pour les hivers du Canada.",
+      "Pens\\u00e9 pour ceux qui les affrontent."
+    ],
+    "sub": "Snow.ca Équipage est une ligne de vêtements de travail pour les opérateurs, les équipes et les gestionnaires d’immeubles qui roulent avec nous. Pièces flotte, tuques, couches haute visibilité, quelques essentiels. Pas de tasses. Pas de porte-clés. Juste l’équipement qu’on porterait vraiment à quatre heures du matin.",
+    "badge": "Hiver 2026",
+    "storyTitle": "On ne fait pas que déneiger.",
+    "storyBody": "On garde le Canada en mouvement. Chaque chasse-neige, chaque route de salage, chaque répartition à 4 h du matin est mené par des gens qui se présentent quand la météo, elle, ne le fait pas. La ligne Équipage est pour eux — et pour tous ceux qui respectent le travail.",
+    "categoriesTitle": "Quatre lignes. Une seule identité.",
+    "cats": [
+      {
+        "name": "Flotte",
+        "blurb": "La ligne phare. Cotoné, t-shirts et casquettes avec BUILT FOR CANADA’S WINTERS au dos. Coton qualité équipe, coutures renforcées.",
+        "img": "/images/crew/fleet-v2.webp"
+      },
+      {
+        "name": "Travail",
+        "blurb": "Vêtements fonctionnels d’extérieur. Manteaux haute visibilité, salopettes isolées, pantalons de travail et le genre de tuque qui survit à une saison sur la route.",
+        "img": "/images/crew/workwear-v2.webp"
+      },
+      {
+        "name": "Essentiels",
+        "blurb": "Cotonés logo noir-sur-noir, t-shirts, et le cache-cou que tout répartiteur veut déjà. Les pièces de base dans l’uniforme de la marque.",
+        "img": "/images/crew/beanies-v2.webp"
+      },
+      {
+        "name": "Chaussures",
+        "blurb": "Bottes d’hiver isolées pensées pour le sel, la sloche et les planchers de dépôt à 4 h du matin. Semelles à crampons agressifs, tiges imperméables, marquage snow.ca sur la langue et le quartier.",
+        "img": "/images/crew/footwear.webp"
+      }
+    ],
+    "formLabel": "Rejoindre la liste Équipage",
+    "formHint": "Premier dépôt à l’hiver 2026. On vous écrit dès que la sélection est finalisée et les pré-commandes ouvertes.",
+    "emailPlaceholder": "vous@immeuble.ca",
+    "submit": "Rejoindre l’équipage",
+    "success": "Vous êtes sur la liste. Bienvenue dans l’équipage.",
+    "invalid": "Ce courriel ne semble pas valide. Réessayer ?",
+    "failed": "Quelque chose a flanché chez nous. Réessayez dans une minute.",
+    "closingLine": "Premier dépôt à l’hiver 2026. On vous écrit dès que la sélection est finalisée et les pré-commandes ouvertes."
+  }
+}

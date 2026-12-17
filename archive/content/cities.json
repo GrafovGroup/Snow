@@ -1,0 +1,2891 @@
+{
+  "abbotsford": {
+    "slug": "abbotsford",
+    "name": "Abbotsford",
+    "province": "BC",
+    "source": "/abbotsford/snow-removal",
+    "population": 153524,
+    "neighbourhoods": [
+      "Clearbrook",
+      "Sumas",
+      "McMillan",
+      "Aberdeen"
+    ],
+    "annualSnowfallCm": 60,
+    "winterTemperatureC": 2,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Fraser Valley cold-air outflow from the BC interior funnels through Abbotsford — overnight lows here drop 5 °C below Vancouver in any easterly wind. Fraser Valley cold-air pooling creates ice-storm and freezing-rain events 4–6 times per winter; municipal salt supply runs short most seasons.",
+    "routeDetails": {
+      "Annual snowfall": "60 cm typical (moderate band)",
+      "Winter temperature": "2 °C average (mild baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Clearbrook, Sumas, McMillan, and Aberdeen",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Conair Group, University of the Fraser Valley on a separate route book — Sumas and McMillan contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Abbotsford, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/abbotsford"
+    }
+  },
+  "airdrie": {
+    "slug": "airdrie",
+    "name": "Airdrie",
+    "province": "AB",
+    "source": "/airdrie/snow-removal",
+    "population": 74100,
+    "neighbourhoods": [
+      "Bayside",
+      "Cooper's Crossing",
+      "King's Heights",
+      "Ravenswood"
+    ],
+    "annualSnowfallCm": 115,
+    "winterTemperatureC": -8,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Airdrie's population doubled since 2011 — many new subdivisions still have private snow contracts inherited from the developer, creating coverage gaps.",
+    "routeDetails": {
+      "Annual snowfall": "115 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-8 °C average (cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Cooper's Crossing depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Bayside, Cooper's Crossing, King's Heights, and Ravenswood",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Airdrie depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Crystal Glass, Sobeys distribution on a separate route book — Cooper's Crossing and King's Heights contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Airdrie, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/airdrie"
+    }
+  },
+  "ajax": {
+    "slug": "ajax",
+    "name": "Ajax",
+    "province": "ON",
+    "source": "/ajax/snow-removal",
+    "population": 126666,
+    "neighbourhoods": [
+      "Pickering Village",
+      "South Ajax",
+      "Carruthers Creek",
+      "Riverside"
+    ],
+    "annualSnowfallCm": 122,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Ajax's lakefront subdivisions (South Ajax) flash-flood when storm-melt hits frozen ground — drainage clearance is part of the snow contract here.",
+    "routeDetails": {
+      "Annual snowfall": "122 cm typical (standard-prairie band)",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the South Ajax depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Pickering Village, South Ajax, Carruthers Creek, and Riverside",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Ajax depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Ajax-Pickering Hospital, Magna Closures on a separate route book — South Ajax and Carruthers Creek contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Ajax, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/ajax"
+    }
+  },
+  "aurora": {
+    "slug": "aurora",
+    "name": "Aurora",
+    "province": "ON",
+    "source": "/aurora/snow-removal",
+    "population": 62057,
+    "neighbourhoods": [
+      "Aurora Heights",
+      "Aurora Village",
+      "Bayview Wellington",
+      "Hills of St. Andrew"
+    ],
+    "annualSnowfallCm": 140,
+    "winterTemperatureC": -5,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Aurora sits between two snow regimes — Lake Ontario lake-effect from the south, Lake Simcoe lake-effect from the north — it gets hit by both.",
+    "routeDetails": {
+      "Annual snowfall": "140 cm typical (standard-prairie band)",
+      "Winter temperature": "-5 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Aurora Village depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Aurora Heights, Aurora Village, Bayview Wellington, and Hills of St. Andrew",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Aurora depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Southlake (next door), State Farm Canada on a separate route book — Aurora Village and Bayview Wellington contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Aurora, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/aurora"
+    }
+  },
+  "barrie": {
+    "slug": "barrie",
+    "name": "Barrie",
+    "province": "ON",
+    "source": "/barrie/snow-removal",
+    "population": 150092,
+    "neighbourhoods": [
+      "Allandale",
+      "Painswick",
+      "Innisfil shore",
+      "East Bayfield"
+    ],
+    "annualSnowfallCm": 240,
+    "winterTemperatureC": -7,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Barrie sits in Ontario's heaviest lake-effect snowbelt — Georgian Bay squalls drop 30 cm in 6 h and Highway 400 closes 4-6 times every winter.",
+    "routeDetails": {
+      "Annual snowfall": "240 cm typical (heavy-belt band)",
+      "Winter temperature": "-7 °C average (cool baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 3 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Painswick depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Allandale, Painswick, Innisfil shore, and East Bayfield",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Barrie depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Honda of Canada (just south), Georgian College on a separate route book — Painswick and Innisfil shore contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Barrie, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/barrie"
+    }
+  },
+  "brampton": {
+    "slug": "brampton",
+    "name": "Brampton",
+    "province": "ON",
+    "source": "/brampton/snow-removal",
+    "population": 656480,
+    "neighbourhoods": [
+      "Bramalea",
+      "Heart Lake",
+      "Mount Pleasant",
+      "Springdale"
+    ],
+    "annualSnowfallCm": 120,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Brampton has Canada's largest South Asian population — Diwali ice-shovel rentals spike here every November before the demographic pattern reaches other GTA cities.",
+    "routeDetails": {
+      "Annual snowfall": "120 cm typical (standard-prairie band)",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 3 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Heart Lake depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Bramalea, Heart Lake, Mount Pleasant, and Springdale",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Brampton depot",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "Maple Lodge Farms, Rogers Brampton, William Osler Health on a separate route book — Heart Lake and Mount Pleasant contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Brampton, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/brampton"
+    }
+  },
+  "brandon": {
+    "slug": "brandon",
+    "name": "Brandon",
+    "province": "MB",
+    "source": "/brandon/snow-removal",
+    "population": 51313,
+    "neighbourhoods": [
+      "Downtown",
+      "Brandon Hills",
+      "East End",
+      "Linden Lanes"
+    ],
+    "annualSnowfallCm": 105,
+    "winterTemperatureC": -15,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Brandon sits in the snowbelt south of Riding Mountain — Trans-Canada Highway closures isolate the city 4-6 times a winter.",
+    "routeDetails": {
+      "Annual snowfall": "105 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-15 °C average (deep-cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Brandon Hills depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Brandon Hills, East End, and Linden Lanes",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Brandon depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Brandon University, Assiniboine Community College on a separate route book — Brandon Hills and East End contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Brandon, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/brandon"
+    }
+  },
+  "brantford": {
+    "slug": "brantford",
+    "name": "Brantford",
+    "province": "ON",
+    "source": "/brantford/snow-removal",
+    "population": 104688,
+    "neighbourhoods": [
+      "West Brant",
+      "Echo Place",
+      "Henderson",
+      "Mayfair"
+    ],
+    "annualSnowfallCm": 148,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Brantford sits in the Lake Erie shoreline snowbelt — south-westerly winds dump 30 cm bands while Hamilton 30 km north sees nothing. Grand River valley funnels arctic air south; ice-storm frequency 3× higher than nearby Hamilton on the lakefront.",
+    "routeDetails": {
+      "Annual snowfall": "148 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Echo Place depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "West Brant, Echo Place, Henderson, and Mayfair",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Brantford depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Wilfrid Laurier Brantford, Procter & Gamble Brantford on a separate route book — Echo Place and Henderson contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Brantford, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/brantford"
+    }
+  },
+  "brossard": {
+    "slug": "brossard",
+    "name": "Brossard",
+    "province": "QC",
+    "source": "/brossard/snow-removal",
+    "population": 91525,
+    "neighbourhoods": [
+      "Secteur A à R (alphabetic plan)",
+      "DIX30",
+      "Brossard-La Prairie",
+      "Panama"
+    ],
+    "annualSnowfallCm": 210,
+    "winterTemperatureC": -9,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Brossard's entire residential plan is on lettered grid sectors A-R — a single plow loop covers two sectors and timing shifts each year alphabetically.",
+    "routeDetails": {
+      "Annual snowfall": "210 cm typical (heavy-belt band)",
+      "Winter temperature": "-9 °C average (cold baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Secteur A à R (alphabetic plan), DIX30, Brossard-La Prairie, and Panama",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Centre hospitalier Pierre-Boucher (next door), Solotech on a separate route book — DIX30 and Brossard-La Prairie contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Brossard, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/brossard",
+      "fr": "/fr/villes/brossard"
+    }
+  },
+  "burlington": {
+    "slug": "burlington",
+    "name": "Burlington",
+    "province": "ON",
+    "source": "/burlington/snow-removal",
+    "population": 186948,
+    "neighbourhoods": [
+      "Aldershot",
+      "Tyandaga",
+      "Headon Forest",
+      "Roseland"
+    ],
+    "annualSnowfallCm": 122,
+    "winterTemperatureC": -3,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Burlington's Aldershot rail-yard freight runs on a separate snow contract — train priority shapes how the rest of the city schedules its clearance.",
+    "routeDetails": {
+      "Annual snowfall": "122 cm typical (standard-prairie band)",
+      "Winter temperature": "-3 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Aldershot, Tyandaga, Headon Forest, and Roseland",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Cogeco, Voortman Cookies on a separate route book — Tyandaga and Headon Forest contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Burlington, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/burlington"
+    }
+  },
+  "burnaby": {
+    "slug": "burnaby",
+    "name": "Burnaby",
+    "province": "BC",
+    "source": "/burnaby/snow-removal",
+    "population": 249125,
+    "neighbourhoods": [
+      "Metrotown",
+      "Brentwood",
+      "Lougheed",
+      "Highgate"
+    ],
+    "annualSnowfallCm": 38,
+    "winterTemperatureC": 4,
+    "trigger": "5 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Burnaby Mountain holds snow longer than the rest of the Lower Mainland — SFU often closes for snow when downtown Vancouver is just wet.",
+    "routeDetails": {
+      "Annual snowfall": "38 cm typical (mild-coastal band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "5 cm accumulation",
+      "Winter temperature": "4 °C average (mild baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Metrotown, Brentwood, Lougheed, and Highgate",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "BC Hydro, Electronic Arts Burnaby on a separate route book — Brentwood and Lougheed contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Burnaby, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/burnaby"
+    }
+  },
+  "caledon": {
+    "slug": "caledon",
+    "name": "Caledon",
+    "province": "ON",
+    "source": "/caledon/snow-removal",
+    "population": 76581,
+    "neighbourhoods": [
+      "Bolton",
+      "Caledon Village",
+      "Inglewood",
+      "Mayfield West"
+    ],
+    "annualSnowfallCm": 155,
+    "winterTemperatureC": -5,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Caledon is the largest geographic municipality in the GTA — Bolton in the east gets lake-effect, Caledon Village in the north sits in the escarpment snowbelt. Escarpment elevation and rural concession roads mean the township carries one of Ontario's heaviest per-km plowing budgets.",
+    "routeDetails": {
+      "Annual snowfall": "155 cm typical (above-average band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-5 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Caledon Village depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Bolton, Caledon Village, Inglewood, and Mayfield West",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Caledon depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Caledon Mountain, Husky Injection Molding on a separate route book — Caledon Village and Inglewood contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Caledon, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/caledon"
+    }
+  },
+  "calgary": {
+    "slug": "calgary",
+    "name": "Calgary",
+    "province": "AB",
+    "source": "/calgary/snow-removal",
+    "population": 1306784,
+    "neighbourhoods": [
+      "Beltline",
+      "Kensington",
+      "Inglewood",
+      "Mission"
+    ],
+    "annualSnowfallCm": 128,
+    "winterTemperatureC": -7,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Chinook winds can swing temperatures 20 °C in an afternoon, turning packed snow to slush before refreezing overnight.",
+    "routeDetails": {
+      "Annual snowfall": "128 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 3 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-7 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Kensington depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Beltline, Kensington, Inglewood, and Mission",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Calgary depot",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "Imperial Oil, TC Energy, WestJet on a separate route book — Kensington and Inglewood contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Calgary, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/calgary"
+    }
+  },
+  "charlottetown": {
+    "slug": "charlottetown",
+    "name": "Charlottetown",
+    "province": "PE",
+    "source": "/charlottetown/snow-removal",
+    "population": 38809,
+    "neighbourhoods": [
+      "Downtown",
+      "West Royalty",
+      "Sherwood",
+      "Brighton"
+    ],
+    "annualSnowfallCm": 290,
+    "winterTemperatureC": -8,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Charlottetown gets the full Maritime nor'easter treatment — 2.9 m a year and the Confederation Bridge closes 8-12 times every winter from wind alone.",
+    "routeDetails": {
+      "Annual snowfall": "290 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-8 °C average (cold baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Downtown, West Royalty, Sherwood, and Brighton",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Health PEI, Province of PEI, BioFoodTech on a separate route book — West Royalty and Sherwood contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Charlottetown, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/charlottetown"
+    }
+  },
+  "chilliwack": {
+    "slug": "chilliwack",
+    "name": "Chilliwack",
+    "province": "BC",
+    "source": "/chilliwack/snow-removal",
+    "population": 93203,
+    "neighbourhoods": [
+      "Sardis",
+      "Promontory",
+      "Vedder",
+      "Yarrow"
+    ],
+    "annualSnowfallCm": 75,
+    "winterTemperatureC": 2,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Chilliwack sits at the eastern end of the Fraser Valley cold-outflow corridor — the city sees more freezing rain events per year than anywhere else in BC.",
+    "routeDetails": {
+      "Annual snowfall": "75 cm typical (moderate band)",
+      "Winter temperature": "2 °C average (mild baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Sardis, Promontory, Vedder, and Yarrow",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Sardis Schools, Fraser Health on a separate route book — Promontory and Vedder contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Chilliwack, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/chilliwack"
+    }
+  },
+  "cornwall": {
+    "slug": "cornwall",
+    "name": "Cornwall",
+    "province": "ON",
+    "source": "/cornwall/snow-removal",
+    "population": 47845,
+    "neighbourhoods": [
+      "Downtown",
+      "Riverdale",
+      "Mitchell's Bay",
+      "Cornwall Centre"
+    ],
+    "annualSnowfallCm": 240,
+    "winterTemperatureC": -7,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Cornwall sits at the eastern end of the Ontario St. Lawrence corridor — Québec storm systems hit here first before reaching Ottawa.",
+    "routeDetails": {
+      "Annual snowfall": "240 cm typical (heavy-belt band)",
+      "Winter temperature": "-7 °C average (cool baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Downtown, Riverdale, Mitchell's Bay, and Cornwall Centre",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Cornwall Community Hospital, St. Lawrence College on a separate route book — Riverdale and Mitchell's Bay contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Cornwall, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/cornwall"
+    }
+  },
+  "edmonton": {
+    "slug": "edmonton",
+    "name": "Edmonton",
+    "province": "AB",
+    "source": "/edmonton/snow-removal",
+    "population": 1010899,
+    "neighbourhoods": [
+      "Whyte Avenue",
+      "Oliver",
+      "Glenora",
+      "Strathcona"
+    ],
+    "annualSnowfallCm": 123,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Edmonton sits 700 km north of the US border and sees more sunshine hours than Calgary, but its windchill ranks among the worst on the prairies. Prairie blizzard exposure plus –30 °C cold snaps; the city averages 6 hauling operations per winter for downtown snow disposal.",
+    "routeDetails": {
+      "Annual snowfall": "123 cm typical (standard-prairie band)",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 3 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Oliver depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Whyte Avenue, Oliver, Glenora, and Strathcona",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Edmonton depot",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "EPCOR, University of Alberta, Capital Power on a separate route book — Oliver and Glenora contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Edmonton, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/edmonton"
+    }
+  },
+  "fort-mcmurray": {
+    "slug": "fort-mcmurray",
+    "name": "Fort McMurray",
+    "province": "AB",
+    "source": "/fort-mcmurray/snow-removal",
+    "population": 68002,
+    "neighbourhoods": [
+      "Thickwood",
+      "Timberlea",
+      "Beacon Hill",
+      "Abasand"
+    ],
+    "annualSnowfallCm": 155,
+    "winterTemperatureC": -17,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Operating temperatures touch −40 °C — diesel fuel gels, hydraulics lock, and rock salt stops working below −18 °C, so calcium chloride is the only viable de-icer.",
+    "routeDetails": {
+      "Annual snowfall": "155 cm typical (above-average band)",
+      "De-icer cutoff": "rock salt above −18 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-17 °C average (deep-cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Timberlea depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Thickwood, Timberlea, Beacon Hill, and Abasand",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Fort McMurray depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Syncrude, CNRL, Northern Lights Health on a separate route book — Timberlea and Beacon Hill contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Fort McMurray, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/fort-mcmurray"
+    }
+  },
+  "fredericton": {
+    "slug": "fredericton",
+    "name": "Fredericton",
+    "province": "NB",
+    "source": "/fredericton/snow-removal",
+    "population": 63116,
+    "neighbourhoods": [
+      "Downtown",
+      "Northside",
+      "Skyline Acres",
+      "Silverwood"
+    ],
+    "annualSnowfallCm": 266,
+    "winterTemperatureC": -8,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Fredericton's Saint John River corridor funnels every Atlantic storm system inland — ice storms outnumber pure snowfall events 2:1 some winters.",
+    "routeDetails": {
+      "Annual snowfall": "266 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-8 °C average (cold baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Downtown, Northside, Skyline Acres, and Silverwood",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "NB Government, Saint John River Society on a separate route book — Northside and Skyline Acres contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Fredericton, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/fredericton"
+    }
+  },
+  "gatineau": {
+    "slug": "gatineau",
+    "name": "Gatineau",
+    "province": "QC",
+    "source": "/gatineau/snow-removal",
+    "population": 291041,
+    "neighbourhoods": [
+      "Hull",
+      "Aylmer",
+      "Gatineau secteur",
+      "Buckingham"
+    ],
+    "annualSnowfallCm": 224,
+    "winterTemperatureC": -9,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Gatineau straddles the Ottawa River across from the federal capital — the city plows on Quebec timing while Ottawa plows on Ontario timing, so border streets cross-contaminate. Gatineau Park orographic lift delivers 30–50 cm more annual snow than central Ottawa; ice control on river-edge sidewalks is non-trivial.",
+    "routeDetails": {
+      "Annual snowfall": "224 cm typical (heavy-belt band)",
+      "Winter temperature": "-9 °C average (cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Hull, Aylmer, Gatineau secteur, and Buckingham",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Bombardier Recreational Products, Gatineau Hospital on a separate route book — Aylmer and Gatineau secteur contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Gatineau, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/gatineau",
+      "fr": "/fr/villes/gatineau"
+    }
+  },
+  "grande-prairie": {
+    "slug": "grande-prairie",
+    "name": "Grande Prairie",
+    "province": "AB",
+    "source": "/grande-prairie/snow-removal",
+    "population": 64141,
+    "neighbourhoods": [
+      "Country Club West",
+      "Mission Heights",
+      "Hillside",
+      "Cobblestone"
+    ],
+    "annualSnowfallCm": 170,
+    "winterTemperatureC": -13,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Grande Prairie sits in the Peace Country snowbelt — annual snowfall regularly exceeds 1.7 m and storms blow in off the Rockies without warning. Far-north Alberta averages 175 cm annual snowfall with sustained –35 °C cold; snow blower service is a year-round small-engine market.",
+    "routeDetails": {
+      "Annual snowfall": "170 cm typical (above-average band)",
+      "Winter temperature": "-13 °C average (cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Mission Heights depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Country Club West, Mission Heights, Hillside, and Cobblestone",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Grande Prairie depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Weyerhaeuser, Encana, Aquatera on a separate route book — Mission Heights and Hillside contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Grande Prairie, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/grande-prairie"
+    }
+  },
+  "guelph": {
+    "slug": "guelph",
+    "name": "Guelph",
+    "province": "ON",
+    "source": "/guelph/snow-removal",
+    "population": 143740,
+    "neighbourhoods": [
+      "Downtown",
+      "Old University",
+      "Westminster Woods",
+      "Kortright Hills"
+    ],
+    "annualSnowfallCm": 148,
+    "winterTemperatureC": -5,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Guelph's tight downtown grid restricts plow access — narrow Victorian streets fill nose-to-tail with parked cars during overnight bans.",
+    "routeDetails": {
+      "Annual snowfall": "148 cm typical (standard-prairie band)",
+      "Winter temperature": "-5 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Old University depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Old University, Westminster Woods, and Kortright Hills",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Guelph depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Linamar, Cargill, Sleeman on a separate route book — Old University and Westminster Woods contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Guelph, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/guelph"
+    }
+  },
+  "halifax": {
+    "slug": "halifax",
+    "name": "Halifax",
+    "province": "NS",
+    "source": "/halifax/snow-removal",
+    "population": 439819,
+    "neighbourhoods": [
+      "Downtown",
+      "South End",
+      "Dartmouth",
+      "Bedford"
+    ],
+    "annualSnowfallCm": 154,
+    "winterTemperatureC": -3,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Halifax sits exactly on the storm track — every Atlantic low passes overhead, so ice-snow-rain swings within a single storm are normal.",
+    "routeDetails": {
+      "Annual snowfall": "154 cm typical (above-average band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-3 °C average (cool baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Downtown, South End, Dartmouth, and Bedford",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Dalhousie University, NS Health, Port of Halifax on a separate route book — South End and Dartmouth contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Halifax, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/halifax"
+    }
+  },
+  "hamilton": {
+    "slug": "hamilton",
+    "name": "Hamilton",
+    "province": "ON",
+    "source": "/hamilton/snow-removal",
+    "population": 569353,
+    "neighbourhoods": [
+      "Westdale",
+      "Stoney Creek",
+      "Ancaster",
+      "Dundas"
+    ],
+    "annualSnowfallCm": 148,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Hamilton's escarpment creates two distinct microclimates — the Lower City gets lake rain when the Mountain gets a foot of snow.",
+    "routeDetails": {
+      "Annual snowfall": "148 cm typical (standard-prairie band)",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Stoney Creek depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Westdale, Stoney Creek, Ancaster, and Dundas",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Hamilton depot",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "McMaster, Hamilton Health Sciences, Stelco on a separate route book — Stoney Creek and Ancaster contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Hamilton, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/hamilton"
+    }
+  },
+  "innisfil": {
+    "slug": "innisfil",
+    "name": "Innisfil",
+    "province": "ON",
+    "source": "/innisfil/snow-removal",
+    "population": 43326,
+    "neighbourhoods": [
+      "Alcona",
+      "Lefroy",
+      "Stroud",
+      "Cookstown"
+    ],
+    "annualSnowfallCm": 210,
+    "winterTemperatureC": -6,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Innisfil shares Barrie's Georgian Bay lake-effect — Highway 400 corridor squalls drop heavy local bands while Newmarket 25 km south stays dry. Lake Simcoe lake-effect snow band can drop 30 cm overnight on the south shore while Barrie 10 km away gets dust.",
+    "routeDetails": {
+      "Annual snowfall": "210 cm typical (heavy-belt band)",
+      "Winter temperature": "-6 °C average (cool baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Lefroy depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Alcona, Lefroy, Stroud, and Cookstown",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Innisfil depot",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Sobeys distribution, Innisfil Town Hall on a separate route book — Lefroy and Stroud contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Innisfil, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/innisfil"
+    }
+  },
+  "kanata": {
+    "slug": "kanata",
+    "name": "Kanata",
+    "province": "ON",
+    "source": "/kanata/snow-removal",
+    "population": 101760,
+    "neighbourhoods": [
+      "Beaverbrook",
+      "Glen Cairn",
+      "Bridlewood",
+      "Morgan's Grant"
+    ],
+    "annualSnowfallCm": 224,
+    "winterTemperatureC": -8,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Kanata is Ottawa's tech belt — the office parks here run heated walkways and pre-treat lots at 02:00 to protect badge-tap entry traffic. Ottawa-region snowfall combined with tech-park employer density drives 6 AM commercial plow demand far above suburban norms.",
+    "routeDetails": {
+      "Annual snowfall": "224 cm typical (heavy-belt band)",
+      "Winter temperature": "-8 °C average (cold baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Glen Cairn depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Beaverbrook, Glen Cairn, Bridlewood, and Morgan's Grant",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Kanata depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Ciena, CMC Microsystems, Ericsson on a separate route book — Glen Cairn and Bridlewood contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Kanata, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/kanata"
+    }
+  },
+  "kelowna": {
+    "slug": "kelowna",
+    "name": "Kelowna",
+    "province": "BC",
+    "source": "/kelowna/snow-removal",
+    "population": 144576,
+    "neighbourhoods": [
+      "Downtown",
+      "Mission",
+      "Glenmore",
+      "Rutland"
+    ],
+    "annualSnowfallCm": 75,
+    "winterTemperatureC": -2,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Kelowna sits in a rain-shadow bowl — Highway 97 hill climbs flash-freeze every December, so commercial pre-treating starts before 04:00. Okanagan valley inversions trap freezing fog that glazes sidewalks; deicer demand spikes during week-long ice-fog events.",
+    "routeDetails": {
+      "Annual snowfall": "75 cm typical (moderate band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-2 °C average (mild baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Mission depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Mission, Glenmore, and Rutland",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Kelowna depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Interior Health, Kelowna Airport on a separate route book — Mission and Glenmore contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Kelowna, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/kelowna"
+    }
+  },
+  "kingston": {
+    "slug": "kingston",
+    "name": "Kingston",
+    "province": "ON",
+    "source": "/kingston/snow-removal",
+    "population": 132485,
+    "neighbourhoods": [
+      "Downtown",
+      "Sydenham",
+      "Williamsville",
+      "Reddendale"
+    ],
+    "annualSnowfallCm": 180,
+    "winterTemperatureC": -6,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Kingston's limestone heritage downtown has narrow streets with no driveway access — entire blocks rely on city plows and street parking-ban compliance. Lake Ontario snow squalls and frequent freeze-thaw cycles make salt-and-grit pre-treatment essential for downtown sidewalks.",
+    "routeDetails": {
+      "Annual snowfall": "180 cm typical (above-average band)",
+      "Winter temperature": "-6 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Downtown, Sydenham, Williamsville, and Reddendale",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Kingston General Hospital, Department of National Defence Kingston on a separate route book — Sydenham and Williamsville contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Kingston, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/kingston"
+    }
+  },
+  "kitchener": {
+    "slug": "kitchener",
+    "name": "Kitchener",
+    "province": "ON",
+    "source": "/kitchener/snow-removal",
+    "population": 256885,
+    "neighbourhoods": [
+      "Downtown",
+      "Forest Hill",
+      "Doon",
+      "Stanley Park"
+    ],
+    "annualSnowfallCm": 160,
+    "winterTemperatureC": -6,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Kitchener-Waterloo sits in a transition zone — too far from Lake Huron for sustained lake-effect but cold enough to lock up frozen rain into all-day ice.",
+    "routeDetails": {
+      "Annual snowfall": "160 cm typical (above-average band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-6 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Forest Hill depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Forest Hill, Doon, and Stanley Park",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Kitchener depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Toyota Cambridge (next door), Sun Life, Communitech on a separate route book — Forest Hill and Doon contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Kitchener, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/kitchener"
+    }
+  },
+  "langley": {
+    "slug": "langley",
+    "name": "Langley",
+    "province": "BC",
+    "source": "/langley/snow-removal",
+    "population": 132603,
+    "neighbourhoods": [
+      "Walnut Grove",
+      "Willoughby",
+      "Fort Langley",
+      "Brookswood"
+    ],
+    "annualSnowfallCm": 50,
+    "winterTemperatureC": 3,
+    "trigger": "5 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Langley straddles the Fraser Valley snow line — the south slope of 200th Street routinely gets double the snowfall of the north.",
+    "routeDetails": {
+      "Annual snowfall": "50 cm typical (mild-coastal band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "5 cm accumulation",
+      "Winter temperature": "3 °C average (mild baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Walnut Grove, Willoughby, Fort Langley, and Brookswood",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Walnut Grove distribution, Langley Memorial Hospital on a separate route book — Willoughby and Fort Langley contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Langley, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/langley"
+    }
+  },
+  "laval": {
+    "slug": "laval",
+    "name": "Laval",
+    "province": "QC",
+    "source": "/laval/snow-removal",
+    "population": 438366,
+    "neighbourhoods": [
+      "Chomedey",
+      "Vimont",
+      "Sainte-Rose",
+      "Pont-Viau"
+    ],
+    "annualSnowfallCm": 210,
+    "winterTemperatureC": -9,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Laval is built on Île Jésus — bridges in and out lock with ice every storm, and crews stage de-icer at the bridge approaches before the snow starts.",
+    "routeDetails": {
+      "Annual snowfall": "210 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-9 °C average (cold baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Chomedey, Vimont, Sainte-Rose, and Pont-Viau",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Cirque du Soleil HQ, Centre hospitalier de Laval on a separate route book — Vimont and Sainte-Rose contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Laval, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/laval",
+      "fr": "/fr/villes/laval"
+    }
+  },
+  "leduc": {
+    "slug": "leduc",
+    "name": "Leduc",
+    "province": "AB",
+    "source": "/leduc/snow-removal",
+    "population": 34094,
+    "neighbourhoods": [
+      "Robinson",
+      "Linsford",
+      "Tribute",
+      "West Haven"
+    ],
+    "annualSnowfallCm": 120,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "YEG airport runway clearance has priority over the city — Leduc fleet often waits for airport contractors to free QE2 before residential routes start. Airport-corridor wind exposure causes drift snow on rural road shoulders; municipal hauling is contracted out for the snow stockpile yard.",
+    "routeDetails": {
+      "Annual snowfall": "120 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Linsford depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Robinson, Linsford, Tribute, and West Haven",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Leduc depot",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Leduc Composite, Telford Aerospace on a separate route book — Linsford and Tribute contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Leduc, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/leduc"
+    }
+  },
+  "lethbridge": {
+    "slug": "lethbridge",
+    "name": "Lethbridge",
+    "province": "AB",
+    "source": "/lethbridge/snow-removal",
+    "population": 98406,
+    "neighbourhoods": [
+      "Downtown",
+      "West Lethbridge",
+      "Sunridge",
+      "Riverstone"
+    ],
+    "annualSnowfallCm": 72,
+    "winterTemperatureC": -5,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Lethbridge is Canada's windiest city — a 60 km/h gust will strip a freshly plowed lot in minutes and pile drifts against north-facing doors. Chinook winds drive temperature swings of 25 °C in 6 hours — refreeze ice events follow most thaw cycles, turning slush into rink.",
+    "routeDetails": {
+      "Annual snowfall": "72 cm typical (moderate band)",
+      "Winter temperature": "-5 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the West Lethbridge depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, West Lethbridge, Sunridge, and Riverstone",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Lethbridge depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Cor Van Raay Agri, Lethbridge College on a separate route book — West Lethbridge and Sunridge contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Lethbridge, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/lethbridge"
+    }
+  },
+  "london": {
+    "slug": "london",
+    "name": "London",
+    "province": "ON",
+    "source": "/london/snow-removal",
+    "population": 422324,
+    "neighbourhoods": [
+      "Old North",
+      "Byron",
+      "Masonville",
+      "Wortley"
+    ],
+    "annualSnowfallCm": 200,
+    "winterTemperatureC": -5,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "London sits squarely in the Lake Huron snowbelt — 2 m winters are normal and Highway 401 closures west of London happen every winter.",
+    "routeDetails": {
+      "Annual snowfall": "200 cm typical (heavy-belt band)",
+      "Winter temperature": "-5 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Byron depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Old North, Byron, Masonville, and Wortley",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the London depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Western University, 3M Canada, Labatt on a separate route book — Byron and Masonville contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in London, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/london"
+    }
+  },
+  "longueuil": {
+    "slug": "longueuil",
+    "name": "Longueuil",
+    "province": "QC",
+    "source": "/longueuil/snow-removal",
+    "population": 254483,
+    "neighbourhoods": [
+      "Vieux-Longueuil",
+      "Saint-Hubert",
+      "Greenfield Park",
+      "LeMoyne"
+    ],
+    "annualSnowfallCm": 210,
+    "winterTemperatureC": -9,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Longueuil's Jacques-Cartier and Champlain bridges are federal — they get cleared on a different schedule than the city streets, creating chokepoints. South-shore exposure to St. Lawrence wind events causes drift snow that buries driveways even on light-accumulation storms.",
+    "routeDetails": {
+      "Annual snowfall": "210 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-9 °C average (cold baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Vieux-Longueuil, Saint-Hubert, Greenfield Park, and LeMoyne",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Université de Sherbrooke Longueuil, Charles-Le Moyne Hospital on a separate route book — Saint-Hubert and Greenfield Park contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Longueuil, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/longueuil",
+      "fr": "/fr/villes/longueuil"
+    }
+  },
+  "markham": {
+    "slug": "markham",
+    "name": "Markham",
+    "province": "ON",
+    "source": "/markham/snow-removal",
+    "population": 338503,
+    "neighbourhoods": [
+      "Unionville",
+      "Cornell",
+      "Cathedraltown",
+      "Berczy"
+    ],
+    "annualSnowfallCm": 130,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Markham sits in the GTA snow-belt fringe — 15-20 cm storms that drop nothing in Toronto are routine here, just 25 km north.",
+    "routeDetails": {
+      "Annual snowfall": "130 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 3 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Cornell depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Unionville, Cornell, Cathedraltown, and Berczy",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Markham depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "AMD, Markham Stouffville Hospital, Aviva on a separate route book — Cornell and Cathedraltown contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Markham, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/markham"
+    }
+  },
+  "medicine-hat": {
+    "slug": "medicine-hat",
+    "name": "Medicine Hat",
+    "province": "AB",
+    "source": "/medicine-hat/snow-removal",
+    "population": 63271,
+    "neighbourhoods": [
+      "Downtown",
+      "Crescent Heights",
+      "Ranchlands",
+      "Southridge"
+    ],
+    "annualSnowfallCm": 60,
+    "winterTemperatureC": -6,
+    "trigger": "5 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Medicine Hat gets a full chinook 30+ days a winter — pavement thaws between storms, so pre-treating brine has more value than in any other Alberta city.",
+    "routeDetails": {
+      "Annual snowfall": "60 cm typical (moderate band)",
+      "Winter temperature": "-6 °C average (cool baseline)",
+      "Plowing trigger": "5 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Crescent Heights depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Crescent Heights, Ranchlands, and Southridge",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Medicine Hat depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Goodyear, Medicine Hat Regional Hospital on a separate route book — Crescent Heights and Ranchlands contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Medicine Hat, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/medicine-hat"
+    }
+  },
+  "milton": {
+    "slug": "milton",
+    "name": "Milton",
+    "province": "ON",
+    "source": "/milton/snow-removal",
+    "population": 132979,
+    "neighbourhoods": [
+      "Old Milton",
+      "Beaty",
+      "Hawthorne South",
+      "Coates"
+    ],
+    "annualSnowfallCm": 148,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Milton sits at the foot of the Niagara Escarpment — upslope flow drops 15-20 cm here when downtown Toronto sees rain. Niagara Escarpment elevation adds 25–35 cm to annual snowfall vs neighbouring Mississauga; ice-storm risk highest in the GTA.",
+    "routeDetails": {
+      "Annual snowfall": "148 cm typical (standard-prairie band)",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Beaty depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Old Milton, Beaty, Hawthorne South, and Coates",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Milton depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Mattamy Homes HQ, Wilfrid Laurier Milton on a separate route book — Beaty and Hawthorne South contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Milton, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/milton"
+    }
+  },
+  "mississauga": {
+    "slug": "mississauga",
+    "name": "Mississauga",
+    "province": "ON",
+    "source": "/mississauga/snow-removal",
+    "population": 717961,
+    "neighbourhoods": [
+      "Streetsville",
+      "Port Credit",
+      "Square One",
+      "Erin Mills"
+    ],
+    "annualSnowfallCm": 115,
+    "winterTemperatureC": -3,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Mississauga ranks behind Toronto and Brampton on Highway 401 plow priority — a heavy storm leaves residential streets unplowed for 18-24 h.",
+    "routeDetails": {
+      "Annual snowfall": "115 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 3 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-3 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Port Credit depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Streetsville, Port Credit, Square One, and Erin Mills",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Mississauga depot",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "Hershey Canada, Trillium Health, PepsiCo on a separate route book — Port Credit and Square One contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Mississauga, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/mississauga"
+    }
+  },
+  "moncton": {
+    "slug": "moncton",
+    "name": "Moncton",
+    "province": "NB",
+    "source": "/moncton/snow-removal",
+    "population": 79470,
+    "neighbourhoods": [
+      "Riverview",
+      "Dieppe",
+      "Magnetic Hill",
+      "Sunny Brae"
+    ],
+    "annualSnowfallCm": 288,
+    "winterTemperatureC": -8,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Moncton is the snowiest mid-size city east of Winnipeg — 2.9 m a year, and Maritime nor'easters dump 40 cm at a time. Bay of Fundy coastal storms bring wet 30+ cm snowfalls followed by ice-storm freezing rain — the worst combination for slip-and-fall claims.",
+    "routeDetails": {
+      "Annual snowfall": "288 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-8 °C average (cold baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Riverview, Dieppe, Magnetic Hill, and Sunny Brae",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "NB Power, CN Intermodal Terminal on a separate route book — Dieppe and Magnetic Hill contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Moncton, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/moncton"
+    }
+  },
+  "montreal": {
+    "slug": "montreal",
+    "name": "Montreal",
+    "province": "QC",
+    "source": "/montreal/snow-removal",
+    "population": 1762949,
+    "neighbourhoods": [
+      "Plateau",
+      "Vieux-Montréal",
+      "NDG",
+      "Outremont"
+    ],
+    "annualSnowfallCm": 210,
+    "winterTemperatureC": -9,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Montréal's street parking-ban (carte rouge / carte verte) reroutes 30% of the on-street fleet every storm — residential clearance depends on residents moving cars overnight.",
+    "routeDetails": {
+      "Annual snowfall": "210 cm typical (heavy-belt band)",
+      "Winter temperature": "-9 °C average (cold baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 3 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Plateau, Vieux-Montréal, NDG, and Outremont",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "Bombardier, Bell, McGill on a separate route book — Vieux-Montréal and NDG contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Montreal, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/montreal",
+      "fr": "/fr/villes/montreal"
+    }
+  },
+  "newmarket": {
+    "slug": "newmarket",
+    "name": "Newmarket",
+    "province": "ON",
+    "source": "/newmarket/snow-removal",
+    "population": 87942,
+    "neighbourhoods": [
+      "Old Newmarket",
+      "Stonehaven",
+      "Summerhill",
+      "Glenway"
+    ],
+    "annualSnowfallCm": 148,
+    "winterTemperatureC": -5,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Newmarket sits 30 km north of the 401 — GTA lake-effect rarely reaches it but Lake Simcoe lake-effect from the north regularly does. On the Lake Simcoe snow-squall corridor — surprise 20 cm bands hit even when the GTA forecast calls for clear skies.",
+    "routeDetails": {
+      "Annual snowfall": "148 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-5 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Stonehaven depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Old Newmarket, Stonehaven, Summerhill, and Glenway",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Newmarket depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Magna Closures, Newmarket Town Centre on a separate route book — Stonehaven and Summerhill contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Newmarket, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/newmarket"
+    }
+  },
+  "north-bay": {
+    "slug": "north-bay",
+    "name": "North Bay",
+    "province": "ON",
+    "source": "/north-bay/snow-removal",
+    "population": 51553,
+    "neighbourhoods": [
+      "Downtown",
+      "Airport",
+      "Cassellholme",
+      "West Ferris"
+    ],
+    "annualSnowfallCm": 290,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "North Bay sits on the edge of the Algonquin highland snowbelt — annual snowfall regularly tops 3 m and storms last 3-4 days. Annual snowfall over 300 cm with sustained –25 °C cold; the city budgets for snow hauling above 18 storms per season.",
+    "routeDetails": {
+      "Annual snowfall": "290 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Airport depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Airport, Cassellholme, and West Ferris",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the North Bay depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Canadian Forces Base North Bay, Nipissing University on a separate route book — Airport and Cassellholme contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in North Bay, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/north-bay"
+    }
+  },
+  "oakville": {
+    "slug": "oakville",
+    "name": "Oakville",
+    "province": "ON",
+    "source": "/oakville/snow-removal",
+    "population": 213759,
+    "neighbourhoods": [
+      "Bronte",
+      "Glen Abbey",
+      "Kerr Village",
+      "Joshua Creek"
+    ],
+    "annualSnowfallCm": 118,
+    "winterTemperatureC": -3,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Oakville lies on the lake — the QEW corridor stays wetter while inland subdivisions (Joshua Creek, Glenorchy) lock in ice every freeze-thaw cycle.",
+    "routeDetails": {
+      "Annual snowfall": "118 cm typical (standard-prairie band)",
+      "Winter temperature": "-3 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Glen Abbey depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Bronte, Glen Abbey, Kerr Village, and Joshua Creek",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Oakville depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Halton Healthcare, GM Canada engineering on a separate route book — Glen Abbey and Kerr Village contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Oakville, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/oakville"
+    }
+  },
+  "orangeville": {
+    "slug": "orangeville",
+    "name": "Orangeville",
+    "province": "ON",
+    "source": "/orangeville/snow-removal",
+    "population": 30167,
+    "neighbourhoods": [
+      "Downtown",
+      "West End",
+      "Mono Plaza area",
+      "Bythia"
+    ],
+    "annualSnowfallCm": 180,
+    "winterTemperatureC": -6,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Orangeville sits at 488 m elevation on the Niagara Escarpment — it gets 60% more snow than Brampton 30 km south at the same latitude.",
+    "routeDetails": {
+      "Annual snowfall": "180 cm typical (above-average band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-6 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the West End depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, West End, Mono Plaza area, and Bythia",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Orangeville depot",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Town of Orangeville, Dufferin Wind Power on a separate route book — West End and Mono Plaza area contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Orangeville, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/orangeville"
+    }
+  },
+  "orillia": {
+    "slug": "orillia",
+    "name": "Orillia",
+    "province": "ON",
+    "source": "/orillia/snow-removal",
+    "population": 33411,
+    "neighbourhoods": [
+      "Downtown",
+      "Westmount",
+      "Couchiching",
+      "Atherley"
+    ],
+    "annualSnowfallCm": 215,
+    "winterTemperatureC": -7,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Orillia sits between Lake Couchiching and Lake Simcoe — twin lake-effect bands can cross overhead from opposite directions in a single storm.",
+    "routeDetails": {
+      "Annual snowfall": "215 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-7 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Westmount depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Westmount, Couchiching, and Atherley",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Orillia depot",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "OPP General HQ, Casino Rama (just north) on a separate route book — Westmount and Couchiching contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Orillia, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/orillia"
+    }
+  },
+  "oshawa": {
+    "slug": "oshawa",
+    "name": "Oshawa",
+    "province": "ON",
+    "source": "/oshawa/snow-removal",
+    "population": 175383,
+    "neighbourhoods": [
+      "Downtown",
+      "North Oshawa",
+      "Eastdale",
+      "Donevan"
+    ],
+    "annualSnowfallCm": 138,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Oshawa sits at the east end of the GTA lake-effect band — bands set up over the city when prevailing south-westerlies cross Lake Ontario. Lake-effect snow squalls off Lake Ontario stack 15 cm against north-facing slopes in a single afternoon, leaving south-facing driveways bare.",
+    "routeDetails": {
+      "Annual snowfall": "138 cm typical (standard-prairie band)",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the North Oshawa depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, North Oshawa, Eastdale, and Donevan",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Oshawa depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "GM Canada, Lakeridge Health, Durham College on a separate route book — North Oshawa and Eastdale contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Oshawa, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/oshawa"
+    }
+  },
+  "ottawa": {
+    "slug": "ottawa",
+    "name": "Ottawa",
+    "province": "ON",
+    "source": "/ottawa/snow-removal",
+    "population": 1017449,
+    "neighbourhoods": [
+      "Downtown",
+      "Glebe",
+      "Westboro",
+      "Kanata"
+    ],
+    "annualSnowfallCm": 224,
+    "winterTemperatureC": -8,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Ottawa is the coldest G7 capital — winterlude infrastructure (Rideau Canal skating) means the city tolerates conditions other capitals would close for. Annual snowfall averages 224 cm with frequent –30 °C cold snaps that compact storm windrows into hardpack overnight.",
+    "routeDetails": {
+      "Annual snowfall": "224 cm typical (heavy-belt band)",
+      "Winter temperature": "-8 °C average (cold baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 3 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Glebe depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Glebe, Westboro, and Kanata",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Ottawa depot",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "Shopify, CHEO, Algonquin College on a separate route book — Glebe and Westboro contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Ottawa, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/ottawa"
+    }
+  },
+  "peterborough": {
+    "slug": "peterborough",
+    "name": "Peterborough",
+    "province": "ON",
+    "source": "/peterborough/snow-removal",
+    "population": 83651,
+    "neighbourhoods": [
+      "Downtown",
+      "East City",
+      "West End",
+      "Cavan Monaghan"
+    ],
+    "annualSnowfallCm": 160,
+    "winterTemperatureC": -6,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Peterborough sits on the Kawartha lakes — freezing-rain ice storms are more common than pure snow events in milder winters.",
+    "routeDetails": {
+      "Annual snowfall": "160 cm typical (above-average band)",
+      "Winter temperature": "-6 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the East City depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, East City, West End, and Cavan Monaghan",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Peterborough depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Peterborough Regional Health, GE Peterborough on a separate route book — East City and West End contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Peterborough, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/peterborough"
+    }
+  },
+  "pickering": {
+    "slug": "pickering",
+    "name": "Pickering",
+    "province": "ON",
+    "source": "/pickering/snow-removal",
+    "population": 99186,
+    "neighbourhoods": [
+      "Bay Ridges",
+      "Liverpool",
+      "Brougham",
+      "Rougemount"
+    ],
+    "annualSnowfallCm": 124,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Pickering's nuclear-station roads have provincial plow priority — local streets can wait 24+ hours behind the OPG access route.",
+    "routeDetails": {
+      "Annual snowfall": "124 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Liverpool depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Bay Ridges, Liverpool, Brougham, and Rougemount",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Pickering depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Pickering Town Centre, Lakeridge Health on a separate route book — Liverpool and Brougham contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Pickering, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/pickering"
+    }
+  },
+  "prince-albert": {
+    "slug": "prince-albert",
+    "name": "Prince Albert",
+    "province": "SK",
+    "source": "/prince-albert/snow-removal",
+    "population": 37756,
+    "neighbourhoods": [
+      "East Hill",
+      "West Hill",
+      "Crescent Heights",
+      "Hazeldell"
+    ],
+    "annualSnowfallCm": 100,
+    "winterTemperatureC": -16,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Prince Albert is the gateway to Saskatchewan's north — winter highways close more days than they're open in February, so urban operations stockpile salt.",
+    "routeDetails": {
+      "Annual snowfall": "100 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −18 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-16 °C average (deep-cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the West Hill depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "East Hill, West Hill, Crescent Heights, and Hazeldell",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Prince Albert depot",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Saskatchewan Penitentiary, Prince Albert Pulp Mill on a separate route book — West Hill and Crescent Heights contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Prince Albert, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/prince-albert"
+    }
+  },
+  "prince-george": {
+    "slug": "prince-george",
+    "name": "Prince George",
+    "province": "BC",
+    "source": "/prince-george/snow-removal",
+    "population": 76708,
+    "neighbourhoods": [
+      "Downtown",
+      "College Heights",
+      "Hart",
+      "Pinewood"
+    ],
+    "annualSnowfallCm": 220,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Prince George is the snowiest city in BC by a wide margin — 2 m winters are normal and storms can last 72 hours. Northern BC interior averages 220+ cm of dry powder snow with frequent –35 °C cold; snow hauling needed by mid-January most years.",
+    "routeDetails": {
+      "Annual snowfall": "220 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the College Heights depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, College Heights, Hart, and Pinewood",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Prince George depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Canfor, BCR Industrial, Northern Health on a separate route book — College Heights and Hart contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Prince George, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/prince-george"
+    }
+  },
+  "quebec": {
+    "slug": "quebec",
+    "name": "Quebec City",
+    "province": "QC",
+    "source": "/quebec/snow-removal",
+    "population": 549459,
+    "neighbourhoods": [
+      "Vieux-Québec",
+      "Limoilou",
+      "Sainte-Foy",
+      "Saint-Roch"
+    ],
+    "annualSnowfallCm": 303,
+    "winterTemperatureC": -11,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Québec City averages 3 m of snow — the most of any major Canadian city — and the historic Vieux-Québec ramparts force hand-shoveling for narrow stair access.",
+    "routeDetails": {
+      "Annual snowfall": "303 cm typical (heavy-belt band)",
+      "Winter temperature": "-11 °C average (cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 3 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Vieux-Québec, Limoilou, Sainte-Foy, and Saint-Roch",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "Industrielle Alliance, CHU de Québec, Université Laval on a separate route book — Limoilou and Sainte-Foy contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Quebec City, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/quebec",
+      "fr": "/fr/villes/quebec"
+    }
+  },
+  "red-deer": {
+    "slug": "red-deer",
+    "name": "Red Deer",
+    "province": "AB",
+    "source": "/red-deer/snow-removal",
+    "population": 100844,
+    "neighbourhoods": [
+      "Downtown",
+      "Riverside Meadows",
+      "Anders Park",
+      "Bower"
+    ],
+    "annualSnowfallCm": 110,
+    "winterTemperatureC": -9,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Sitting on the QE2 between Calgary and Edmonton, Red Deer often gets storms that miss both metros — and salt trucks routed from either city arrive late.",
+    "routeDetails": {
+      "Annual snowfall": "110 cm typical (standard-prairie band)",
+      "Winter temperature": "-9 °C average (cold baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Riverside Meadows depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Riverside Meadows, Anders Park, and Bower",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Red Deer depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Olymel, NOVA Chemicals, Westerner Park on a separate route book — Riverside Meadows and Anders Park contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Red Deer, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/red-deer"
+    }
+  },
+  "regina": {
+    "slug": "regina",
+    "name": "Regina",
+    "province": "SK",
+    "source": "/regina/snow-removal",
+    "population": 226404,
+    "neighbourhoods": [
+      "Downtown",
+      "Cathedral",
+      "Lakeview",
+      "Harbour Landing"
+    ],
+    "annualSnowfallCm": 105,
+    "winterTemperatureC": -14,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Regina is the windiest prairie capital — blowing-snow whiteouts close Trans-Canada Highway 6-8 times each winter and city streets drift hourly.",
+    "routeDetails": {
+      "Annual snowfall": "105 cm typical (standard-prairie band)",
+      "Winter temperature": "-14 °C average (cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Cathedral depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Cathedral, Lakeview, and Harbour Landing",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Regina depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Federated Co-op, Mosaic Potash, University of Regina on a separate route book — Cathedral and Lakeview contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Regina, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/regina"
+    }
+  },
+  "richmond-hill": {
+    "slug": "richmond-hill",
+    "name": "Richmond Hill",
+    "province": "ON",
+    "source": "/richmond-hill/snow-removal",
+    "population": 202022,
+    "neighbourhoods": [
+      "Bayview Hill",
+      "Oak Ridges",
+      "Yongehurst",
+      "Mill Pond"
+    ],
+    "annualSnowfallCm": 132,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Richmond Hill's Oak Ridges Moraine adds 25-30 m of elevation — north-end accumulations regularly exceed Yonge-and-Steeles by 50%. Sits at the southern edge of the GTA snow belt — 12–18 cm storms here are routine when Toronto gets 5 cm of slush.",
+    "routeDetails": {
+      "Annual snowfall": "132 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Oak Ridges depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Bayview Hill, Oak Ridges, Yongehurst, and Mill Pond",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Richmond Hill depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Compugen, Richmond Hill Centre on a separate route book — Oak Ridges and Yongehurst contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Richmond Hill, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/richmond-hill"
+    }
+  },
+  "saint-john": {
+    "slug": "saint-john",
+    "name": "Saint John",
+    "province": "NB",
+    "source": "/saint-john/snow-removal",
+    "population": 67575,
+    "neighbourhoods": [
+      "Uptown",
+      "Millidgeville",
+      "East Saint John",
+      "West Saint John"
+    ],
+    "annualSnowfallCm": 252,
+    "winterTemperatureC": -7,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Saint John's Bay of Fundy fog adds a freezing-rain glaze on top of snowfall — slip-and-fall claims here outnumber Halifax 3:1 per capita.",
+    "routeDetails": {
+      "Annual snowfall": "252 cm typical (heavy-belt band)",
+      "Winter temperature": "-7 °C average (cool baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Uptown, Millidgeville, East Saint John, and West Saint John",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "J.D. Irving, Port Saint John, Saint John Regional Hospital on a separate route book — Millidgeville and East Saint John contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Saint John, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/saint-john"
+    }
+  },
+  "sarnia": {
+    "slug": "sarnia",
+    "name": "Sarnia",
+    "province": "ON",
+    "source": "/sarnia/snow-removal",
+    "population": 72047,
+    "neighbourhoods": [
+      "Bright's Grove",
+      "Mitton Village",
+      "Blackwell",
+      "Stoke"
+    ],
+    "annualSnowfallCm": 135,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Sarnia's Chemical Valley refineries require salt-free de-icing on plant roads — calcium acetate is standard within the security perimeter.",
+    "routeDetails": {
+      "Annual snowfall": "135 cm typical (standard-prairie band)",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Bright's Grove, Mitton Village, Blackwell, and Stoke",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Lambton College, Bluewater Health on a separate route book — Mitton Village and Blackwell contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Sarnia, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/sarnia"
+    }
+  },
+  "saskatoon": {
+    "slug": "saskatoon",
+    "name": "Saskatoon",
+    "province": "SK",
+    "source": "/saskatoon/snow-removal",
+    "population": 266141,
+    "neighbourhoods": [
+      "Downtown",
+      "Nutana",
+      "Riversdale",
+      "Sutherland"
+    ],
+    "annualSnowfallCm": 95,
+    "winterTemperatureC": -13,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Saskatoon averages −13 °C in January and routinely hits −40 °C — diesel fuel needs anti-gel additive from November through March on every truck. Prairie cold-dry snow at –30 °C is easy to plow but a nightmare to broom off walkways — abrasive grit replaces salt below –15 °C.",
+    "routeDetails": {
+      "Annual snowfall": "95 cm typical (moderate band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-13 °C average (cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Nutana depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Nutana, Riversdale, and Sutherland",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Saskatoon depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "PotashCorp Nutrien, Cameco, Saskatoon Health Region on a separate route book — Nutana and Riversdale contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Saskatoon, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/saskatoon"
+    }
+  },
+  "sault-ste-marie": {
+    "slug": "sault-ste-marie",
+    "name": "Sault Ste. Marie",
+    "province": "ON",
+    "source": "/sault-ste-marie/snow-removal",
+    "population": 72051,
+    "neighbourhoods": [
+      "Downtown",
+      "West End",
+      "North End",
+      "P-Patch"
+    ],
+    "annualSnowfallCm": 310,
+    "winterTemperatureC": -9,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Sault Ste. Marie averages over 3 m of snow — Lake Superior lake-effect bands stall over the city for 12-24 hours at a time.",
+    "routeDetails": {
+      "Annual snowfall": "310 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-9 °C average (cold baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Downtown, West End, North End, and P-Patch",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Tenaris Algoma Tubes, Sault Area Hospital, Sault College on a separate route book — West End and North End contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Sault Ste. Marie, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/sault-ste-marie"
+    }
+  },
+  "sherbrooke": {
+    "slug": "sherbrooke",
+    "name": "Sherbrooke",
+    "province": "QC",
+    "source": "/sherbrooke/snow-removal",
+    "population": 172950,
+    "neighbourhoods": [
+      "Centre-Ville",
+      "Ascot",
+      "Fleurimont",
+      "Lennoxville"
+    ],
+    "annualSnowfallCm": 270,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Sherbrooke sits in the Estrie hills — the city has six campuses and four hospitals across steep terrain, so each route has 50+ stops for student walkways. Eastern Townships ridge effect brings 350+ cm annual snowfall and frequent freezing-rain transitions that ice up walkways fast.",
+    "routeDetails": {
+      "Annual snowfall": "270 cm typical (heavy-belt band)",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Ascot depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Centre-Ville, Ascot, Fleurimont, and Lennoxville",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Sherbrooke depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "CHUS, Bombardier Sherbrooke on a separate route book — Ascot and Fleurimont contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Sherbrooke, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/sherbrooke",
+      "fr": "/fr/villes/sherbrooke"
+    }
+  },
+  "sherwood-park": {
+    "slug": "sherwood-park",
+    "name": "Sherwood Park",
+    "province": "AB",
+    "source": "/sherwood-park/snow-removal",
+    "population": 70618,
+    "neighbourhoods": [
+      "Salisbury",
+      "Glen Allan",
+      "Westboro",
+      "Sherwood Heights"
+    ],
+    "annualSnowfallCm": 123,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Sherwood Park is Strathcona County's urban service area — no city status, so refinery emergency routes get priority over residential plowing. Edmonton-region snowfall combined with strong westerly winds creates drift snow that buries cul-de-sac entrances on north-south streets.",
+    "routeDetails": {
+      "Annual snowfall": "123 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Glen Allan depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Salisbury, Glen Allan, Westboro, and Sherwood Heights",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Sherwood Park depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Strathcona County, Imperial Oil Strathcona on a separate route book — Glen Allan and Westboro contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Sherwood Park, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/sherwood-park"
+    }
+  },
+  "spruce-grove": {
+    "slug": "spruce-grove",
+    "name": "Spruce Grove",
+    "province": "AB",
+    "source": "/spruce-grove/snow-removal",
+    "population": 37645,
+    "neighbourhoods": [
+      "Greenbury",
+      "Spruce Village",
+      "Westgrove",
+      "Hawthorne"
+    ],
+    "annualSnowfallCm": 120,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "A bedroom community for west-Edmonton commuters — Highway 16A backs up every storm morning, so first-shift clears need to wrap by 06:00.",
+    "routeDetails": {
+      "Annual snowfall": "120 cm typical (standard-prairie band)",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Spruce Village depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Greenbury, Spruce Village, Westgrove, and Hawthorne",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Spruce Grove depot",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Spruce Grove Composite High, Allard Industrial Park on a separate route book — Spruce Village and Westgrove contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Spruce Grove, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/spruce-grove"
+    }
+  },
+  "st-albert": {
+    "slug": "st-albert",
+    "name": "St. Albert",
+    "province": "AB",
+    "source": "/st-albert/snow-removal",
+    "population": 68232,
+    "neighbourhoods": [
+      "Mission",
+      "Akinsdale",
+      "Forest Lawn",
+      "Erin Ridge"
+    ],
+    "annualSnowfallCm": 123,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "St. Albert's curvilinear cul-de-sac plan means a single windrow blocks four driveways at once — windrow callouts dominate calls here. Strathcona-county snow events frequently exceed Edmonton totals by 5–10 cm due to slight elevation lift north of the river valley.",
+    "routeDetails": {
+      "Annual snowfall": "123 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Akinsdale depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Mission, Akinsdale, Forest Lawn, and Erin Ridge",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the St. Albert depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Sturgeon Community Hospital, NAIT Boreal on a separate route book — Akinsdale and Forest Lawn contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in St. Albert, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/st-albert"
+    }
+  },
+  "st-johns": {
+    "slug": "st-johns",
+    "name": "St. John's",
+    "province": "NL",
+    "source": "/st-johns/snow-removal",
+    "population": 110525,
+    "neighbourhoods": [
+      "Downtown",
+      "Mount Pearl",
+      "Paradise",
+      "Quidi Vidi"
+    ],
+    "annualSnowfallCm": 335,
+    "winterTemperatureC": -4,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "St. John's gets 3.4 m of snow plus 60+ freezing-rain events a year — Snowmageddon 2020 dropped 76 cm in one storm and closed the city for a week.",
+    "routeDetails": {
+      "Annual snowfall": "335 cm typical (heavy-belt band)",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Downtown, Mount Pearl, Paradise, and Quidi Vidi",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Eastern Health, Husky Energy, Fortis on a separate route book — Mount Pearl and Paradise contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in St. John's, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/st-johns"
+    }
+  },
+  "sudbury": {
+    "slug": "sudbury",
+    "name": "Sudbury",
+    "province": "ON",
+    "source": "/sudbury/snow-removal",
+    "population": 166004,
+    "neighbourhoods": [
+      "Downtown",
+      "New Sudbury",
+      "Garson",
+      "Lively"
+    ],
+    "annualSnowfallCm": 270,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Sudbury's mining shifts run 24/7 — Highway 144 mine roads have plow priority over the downtown core during a major storm.",
+    "routeDetails": {
+      "Annual snowfall": "270 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the New Sudbury depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, New Sudbury, Garson, and Lively",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Sudbury depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Glencore, Health Sciences North, Laurentian University on a separate route book — New Sudbury and Garson contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Sudbury, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/sudbury"
+    }
+  },
+  "surrey": {
+    "slug": "surrey",
+    "name": "Surrey",
+    "province": "BC",
+    "source": "/surrey/snow-removal",
+    "population": 568322,
+    "neighbourhoods": [
+      "Whalley",
+      "Newton",
+      "Cloverdale",
+      "South Surrey"
+    ],
+    "annualSnowfallCm": 45,
+    "winterTemperatureC": 4,
+    "trigger": "5 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Surrey sprawls across 316 km² — a single storm can mean light rain in South Surrey and 15 cm of snow in Cloverdale on the same morning.",
+    "routeDetails": {
+      "Annual snowfall": "45 cm typical (mild-coastal band)",
+      "Winter temperature": "4 °C average (mild baseline)",
+      "Plowing trigger": "5 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Whalley, Newton, Cloverdale, and South Surrey",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "KPU, Coast Capital on a separate route book — Newton and Cloverdale contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Surrey, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/surrey"
+    }
+  },
+  "sydney": {
+    "slug": "sydney",
+    "name": "Sydney",
+    "province": "NS",
+    "source": "/sydney/snow-removal",
+    "population": 29904,
+    "neighbourhoods": [
+      "Whitney Pier",
+      "North Sydney",
+      "Sydney Mines",
+      "Glace Bay"
+    ],
+    "annualSnowfallCm": 240,
+    "winterTemperatureC": -5,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Sydney faces the Cabot Strait — wind-driven snow off the open Atlantic builds drifts taller than fences in any north-easterly blow.",
+    "routeDetails": {
+      "Annual snowfall": "240 cm typical (heavy-belt band)",
+      "Winter temperature": "-5 °C average (cool baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Whitney Pier, North Sydney, Sydney Mines, and Glace Bay",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Sydney Steel legacy site, Membertou Trade Centre on a separate route book — North Sydney and Sydney Mines contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Sydney, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/sydney"
+    }
+  },
+  "terrebonne": {
+    "slug": "terrebonne",
+    "name": "Terrebonne",
+    "province": "QC",
+    "source": "/terrebonne/snow-removal",
+    "population": 119944,
+    "neighbourhoods": [
+      "Lachenaie",
+      "La Plaine",
+      "Vieux-Terrebonne",
+      "Terrebonne secteur"
+    ],
+    "annualSnowfallCm": 225,
+    "winterTemperatureC": -10,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Terrebonne stretches 30 km along the Mille-Îles river — sectors La Plaine and Lachenaie effectively operate as separate cities for snow logistics.",
+    "routeDetails": {
+      "Annual snowfall": "225 cm typical (heavy-belt band)",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Lachenaie, La Plaine, Vieux-Terrebonne, and Terrebonne secteur",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "CIUSSS du Nord-de-l'Île, Métro distribution Terrebonne on a separate route book — La Plaine and Vieux-Terrebonne contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Terrebonne, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/terrebonne",
+      "fr": "/fr/villes/terrebonne"
+    }
+  },
+  "thunder-bay": {
+    "slug": "thunder-bay",
+    "name": "Thunder Bay",
+    "province": "ON",
+    "source": "/thunder-bay/snow-removal",
+    "population": 108843,
+    "neighbourhoods": [
+      "Port Arthur",
+      "Fort William",
+      "Westfort",
+      "Vickers Heights"
+    ],
+    "annualSnowfallCm": 218,
+    "winterTemperatureC": -13,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Thunder Bay gets the full force of Lake Superior lake-effect — 2.2 m a winter, and Highway 11/17 east closures isolate the city regularly.",
+    "routeDetails": {
+      "Annual snowfall": "218 cm typical (heavy-belt band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-13 °C average (cold baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Port Arthur, Fort William, Westfort, and Vickers Heights",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Resolute Forest Products, Lakehead University, Confederation College on a separate route book — Fort William and Westfort contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Thunder Bay, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/thunder-bay"
+    }
+  },
+  "toronto": {
+    "slug": "toronto",
+    "name": "Toronto",
+    "province": "ON",
+    "source": "/toronto/snow-removal",
+    "population": 2794356,
+    "neighbourhoods": [
+      "Downtown",
+      "North York",
+      "Etobicoke",
+      "Scarborough"
+    ],
+    "annualSnowfallCm": 115,
+    "winterTemperatureC": -3,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Toronto's lake-effect band shifts north-south on each storm — Downsview can get 25 cm while the lakeshore gets rain in the same event.",
+    "routeDetails": {
+      "Annual snowfall": "115 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 3 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-3 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the North York depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, North York, Etobicoke, and Scarborough",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Toronto depot",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "Rogers, Sunnybrook, Magna on a separate route book — North York and Etobicoke contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Toronto, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/toronto"
+    }
+  },
+  "trois-rivieres": {
+    "slug": "trois-rivieres",
+    "name": "Trois-Rivières",
+    "province": "QC",
+    "source": "/trois-rivieres/snow-removal",
+    "population": 139163,
+    "neighbourhoods": [
+      "Centre-Ville",
+      "Cap-de-la-Madeleine",
+      "Trois-Rivières-Ouest",
+      "Sainte-Marthe"
+    ],
+    "annualSnowfallCm": 240,
+    "winterTemperatureC": -10,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Trois-Rivières sits at the confluence of the Saint-Maurice and St. Lawrence — river-fog freezing rain coats every surface 15-20 nights per winter.",
+    "routeDetails": {
+      "Annual snowfall": "240 cm typical (heavy-belt band)",
+      "Winter temperature": "-10 °C average (cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Centre-Ville, Cap-de-la-Madeleine, Trois-Rivières-Ouest, and Sainte-Marthe",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Aluminerie Alcoa Bécancour, CIUSSS Mauricie-Centre-du-Québec on a separate route book — Cap-de-la-Madeleine and Trois-Rivières-Ouest contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Trois-Rivières, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/trois-rivieres",
+      "fr": "/fr/villes/trois-rivieres"
+    }
+  },
+  "vancouver": {
+    "slug": "vancouver",
+    "name": "Vancouver",
+    "province": "BC",
+    "source": "/vancouver/snow-removal",
+    "population": 662248,
+    "neighbourhoods": [
+      "Downtown",
+      "Kitsilano",
+      "Mount Pleasant",
+      "Yaletown"
+    ],
+    "annualSnowfallCm": 38,
+    "winterTemperatureC": 4,
+    "trigger": "5 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Vancouver gets two or three real snowstorms a year, and the city owns barely enough equipment to clear arterials — driveway service is gold during a dump. Snow events are rare but disruptive — when temperatures drop, the city has no salt brining program, and slip-and-fall claims spike.",
+    "routeDetails": {
+      "Annual snowfall": "38 cm typical (mild-coastal band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "5 cm accumulation",
+      "Winter temperature": "4 °C average (mild baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Downtown, Kitsilano, Mount Pleasant, and Yaletown",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "Lululemon, Vancouver Coastal Health, PNE on a separate route book — Kitsilano and Mount Pleasant contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Vancouver, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/vancouver"
+    }
+  },
+  "vaughan": {
+    "slug": "vaughan",
+    "name": "Vaughan",
+    "province": "ON",
+    "source": "/vaughan/snow-removal",
+    "population": 323103,
+    "neighbourhoods": [
+      "Woodbridge",
+      "Maple",
+      "Concord",
+      "Kleinburg"
+    ],
+    "annualSnowfallCm": 125,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Vaughan's industrial north (Concord, CN intermodal) clears 24/7 — but its sprawling residential subdivisions wait at the back of the city's plow priority.",
+    "routeDetails": {
+      "Annual snowfall": "125 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "3 cm accumulation",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Maple depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Woodbridge, Maple, Concord, and Kleinburg",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Vaughan depot",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Vaughan Mills, Mackenzie Health on a separate route book — Maple and Concord contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Vaughan, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/vaughan"
+    }
+  },
+  "victoria": {
+    "slug": "victoria",
+    "name": "Victoria",
+    "province": "BC",
+    "source": "/victoria/snow-removal",
+    "population": 91867,
+    "neighbourhoods": [
+      "Oak Bay",
+      "James Bay",
+      "Fairfield",
+      "Saanich"
+    ],
+    "annualSnowfallCm": 25,
+    "winterTemperatureC": 5,
+    "trigger": "5 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Victoria averages just 25 cm a winter, so when an Arctic outflow drops 20 cm overnight the entire region grinds to a halt for days.",
+    "routeDetails": {
+      "Annual snowfall": "25 cm typical (mild-coastal band)",
+      "Winter temperature": "5 °C average (mild baseline)",
+      "Plowing trigger": "5 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Oak Bay, James Bay, Fairfield, and Saanich",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Victoria General Hospital, University of Victoria on a separate route book — James Bay and Fairfield contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Victoria, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/victoria"
+    }
+  },
+  "whitby": {
+    "slug": "whitby",
+    "name": "Whitby",
+    "province": "ON",
+    "source": "/whitby/snow-removal",
+    "population": 138501,
+    "neighbourhoods": [
+      "Downtown Whitby",
+      "Brooklin",
+      "Pringle Creek",
+      "Williamsburg"
+    ],
+    "annualSnowfallCm": 128,
+    "winterTemperatureC": -4,
+    "trigger": "3 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Whitby's northern subdivision Brooklin sits 12 km inland — it gets 30-50% more snow than the Whitby shore on any south-westerly band.",
+    "routeDetails": {
+      "Annual snowfall": "128 cm typical (standard-prairie band)",
+      "Winter temperature": "-4 °C average (cool baseline)",
+      "Plowing trigger": "3 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Brooklin depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown Whitby, Brooklin, Pringle Creek, and Williamsburg",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Whitby depot",
+      "Dispatch density": "satellite-city routing",
+      "Priority routes": "Whitby Mental Health, Town of Whitby on a separate route book — Brooklin and Pringle Creek contracts never wait behind residential queues",
+      "Unit replacement target": "< 30 minutes during storm events (tier-B priority)",
+      "Local depot crew": "lives in Whitby, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/whitby"
+    }
+  },
+  "whitehorse": {
+    "slug": "whitehorse",
+    "name": "Whitehorse",
+    "province": "YT",
+    "source": "/whitehorse/snow-removal",
+    "population": 28201,
+    "neighbourhoods": [
+      "Downtown",
+      "Riverdale",
+      "Porter Creek",
+      "Copper Ridge"
+    ],
+    "annualSnowfallCm": 145,
+    "winterTemperatureC": -14,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Whitehorse averages −14 °C and operates in 5-hour winter daylight — every route runs with high-beam light bars and pre-dawn warm-up cycles.",
+    "routeDetails": {
+      "Annual snowfall": "145 cm typical (standard-prairie band)",
+      "Winter temperature": "-14 °C average (cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 4 hours from trigger",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Riverdale depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Downtown, Riverdale, Porter Creek, and Copper Ridge",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Whitehorse depot",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Yukon University, Whitehorse General Hospital on a separate route book — Riverdale and Porter Creek contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Whitehorse, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/whitehorse"
+    }
+  },
+  "windsor": {
+    "slug": "windsor",
+    "name": "Windsor",
+    "province": "ON",
+    "source": "/windsor/snow-removal",
+    "population": 229660,
+    "neighbourhoods": [
+      "Walkerville",
+      "Riverside",
+      "South Windsor",
+      "Sandwich"
+    ],
+    "annualSnowfallCm": 115,
+    "winterTemperatureC": -3,
+    "trigger": "5 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Windsor is Canada's southernmost mainland city — its winter is closer to Detroit's than Toronto's, with more rain-snow mix events than pure snow.",
+    "routeDetails": {
+      "Annual snowfall": "115 cm typical (standard-prairie band)",
+      "De-icer cutoff": "rock salt above −12 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "5 cm accumulation",
+      "Winter temperature": "-3 °C average (cool baseline)",
+      "Coastal factor": "salt-spray corrosion drives equipment wash cycles and chloride-blend tuning",
+      "Neighbourhoods": "Walkerville, Riverside, South Windsor, and Sandwich",
+      "Coastal corridor": "salt-spray-rated equipment on routes within 2 km of the shoreline",
+      "Lake-effect zones": "pre-treatment ahead of forecast lake-effect bands",
+      "Dispatch density": "mid-tier metro coverage",
+      "Priority routes": "Ford Essex Engine, Windsor Regional Hospital on a separate route book — Riverside and South Windsor contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-C priority)",
+      "Local depot crew": "lives in Windsor, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/windsor"
+    }
+  },
+  "winnipeg": {
+    "slug": "winnipeg",
+    "name": "Winnipeg",
+    "province": "MB",
+    "source": "/winnipeg/snow-removal",
+    "population": 749607,
+    "neighbourhoods": [
+      "Exchange District",
+      "Osborne Village",
+      "St. Boniface",
+      "Tuxedo"
+    ],
+    "annualSnowfallCm": 114,
+    "winterTemperatureC": -16,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 3 hours from trigger",
+    "climateNote": "Winnipeg holds the coldest average winter temperature of any major Canadian city — blowing snow off the open prairie is the #1 callback driver.",
+    "routeDetails": {
+      "Annual snowfall": "114 cm typical (standard-prairie band)",
+      "Winter temperature": "-16 °C average (deep-cold baseline)",
+      "Plowing trigger": "2 cm accumulation",
+      "Response SLA": "≤ 3 hours from trigger",
+      "De-icer cutoff": "rock salt above −18 °C, calcium chloride below",
+      "Inland factor": "deep-cold reserve unit hot at the Osborne Village depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Exchange District, Osborne Village, St. Boniface, and Tuxedo",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 30 km of the Winnipeg depot",
+      "Dispatch density": "big-city dispatch density",
+      "Priority routes": "Great-West Lifeco, Boeing Canada Winnipeg, Winnipeg Health Sciences on a separate route book — Osborne Village and St. Boniface contracts never wait behind residential queues",
+      "Unit replacement target": "< 20 minutes during storm events (tier-A priority)",
+      "Local depot crew": "lives in Winnipeg, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/winnipeg"
+    }
+  },
+  "yellowknife": {
+    "slug": "yellowknife",
+    "name": "Yellowknife",
+    "province": "NT",
+    "source": "/yellowknife/snow-removal",
+    "population": 20340,
+    "neighbourhoods": [
+      "Old Town",
+      "Niven Lake",
+      "Range Lake",
+      "Frame Lake"
+    ],
+    "annualSnowfallCm": 155,
+    "winterTemperatureC": -22,
+    "trigger": "2 cm accumulation",
+    "response": "≤ 4 hours from trigger",
+    "climateNote": "Yellowknife operates at −40 °C for weeks — fuel additives, block heaters, and Arctic-spec hydraulic fluid are non-negotiable on every truck. Subarctic dry snow at –40 °C with annual winter darkness; snow removal runs October through May, longer than any major Canadian city.",
+    "routeDetails": {
+      "Annual snowfall": "155 cm typical (above-average band)",
+      "De-icer cutoff": "rock salt above −18 °C, calcium chloride below",
+      "Response SLA": "≤ 4 hours from trigger",
+      "Plowing trigger": "2 cm accumulation",
+      "Winter temperature": "-22 °C average (deep-cold baseline)",
+      "Inland factor": "deep-cold reserve unit hot at the Niven Lake depot, winterised diesel blend below −20 °C",
+      "Neighbourhoods": "Old Town, Niven Lake, Range Lake, and Frame Lake",
+      "Postal coverage": "every postal-code unit inside the city limits",
+      "Outlying districts": "same-day for accounts within 15 km of the Yellowknife depot",
+      "Dispatch density": "small-market direct dispatch",
+      "Priority routes": "Diavik Diamond Mine, Stanton Territorial Hospital on a separate route book — Niven Lake and Range Lake contracts never wait behind residential queues",
+      "Unit replacement target": "< 45 minutes during storm events (tier-D priority)",
+      "Local depot crew": "lives in Yellowknife, knows the streets, named in your dispatch record — not a national call centre"
+    },
+    "hubs": {
+      "en": "/cities/yellowknife"
+    }
+  }
+}

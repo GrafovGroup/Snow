@@ -1,0 +1,226 @@
+[
+  {
+    "code": "BC",
+    "name_en": "British Columbia",
+    "name_fr": "Colombie-Britannique",
+    "topSlug": "vancouver",
+    "topName_en": "Vancouver",
+    "topName_fr": "Vancouver",
+    "kind": "province",
+    "cityCount": 9,
+    "cities": [
+      "abbotsford",
+      "burnaby",
+      "chilliwack",
+      "kelowna",
+      "langley",
+      "prince-george",
+      "surrey",
+      "vancouver",
+      "victoria"
+    ]
+  },
+  {
+    "code": "AB",
+    "name_en": "Alberta",
+    "name_fr": "Alberta",
+    "topSlug": "edmonton",
+    "topName_en": "Edmonton",
+    "topName_fr": "Edmonton",
+    "kind": "province",
+    "cityCount": 12,
+    "cities": [
+      "airdrie",
+      "calgary",
+      "edmonton",
+      "fort-mcmurray",
+      "grande-prairie",
+      "leduc",
+      "lethbridge",
+      "medicine-hat",
+      "red-deer",
+      "sherwood-park",
+      "spruce-grove",
+      "st-albert"
+    ]
+  },
+  {
+    "code": "SK",
+    "name_en": "Saskatchewan",
+    "name_fr": "Saskatchewan",
+    "topSlug": "saskatoon",
+    "topName_en": "Saskatoon",
+    "topName_fr": "Saskatoon",
+    "kind": "province",
+    "cityCount": 3,
+    "cities": [
+      "prince-albert",
+      "regina",
+      "saskatoon"
+    ]
+  },
+  {
+    "code": "MB",
+    "name_en": "Manitoba",
+    "name_fr": "Manitoba",
+    "topSlug": "winnipeg",
+    "topName_en": "Winnipeg",
+    "topName_fr": "Winnipeg",
+    "kind": "province",
+    "cityCount": 2,
+    "cities": [
+      "brandon",
+      "winnipeg"
+    ]
+  },
+  {
+    "code": "ON",
+    "name_en": "Ontario",
+    "name_fr": "Ontario",
+    "topSlug": "toronto",
+    "topName_en": "Toronto",
+    "topName_fr": "Toronto",
+    "kind": "province",
+    "cityCount": 36,
+    "cities": [
+      "ajax",
+      "aurora",
+      "barrie",
+      "brampton",
+      "brantford",
+      "burlington",
+      "caledon",
+      "cornwall",
+      "guelph",
+      "hamilton",
+      "innisfil",
+      "kanata",
+      "kingston",
+      "kitchener",
+      "london",
+      "markham",
+      "milton",
+      "mississauga",
+      "newmarket",
+      "north-bay",
+      "oakville",
+      "orangeville",
+      "orillia",
+      "oshawa",
+      "ottawa",
+      "peterborough",
+      "pickering",
+      "richmond-hill",
+      "sarnia",
+      "sault-ste-marie",
+      "sudbury",
+      "thunder-bay",
+      "toronto",
+      "vaughan",
+      "whitby",
+      "windsor"
+    ]
+  },
+  {
+    "code": "QC",
+    "name_en": "Québec",
+    "name_fr": "Québec",
+    "topSlug": "montreal",
+    "topName_en": "Montréal",
+    "topName_fr": "Montréal",
+    "kind": "province",
+    "cityCount": 9,
+    "cities": [
+      "brossard",
+      "gatineau",
+      "laval",
+      "longueuil",
+      "montreal",
+      "quebec",
+      "sherbrooke",
+      "terrebonne",
+      "trois-rivieres"
+    ]
+  },
+  {
+    "code": "NB",
+    "name_en": "New Brunswick",
+    "name_fr": "Nouveau-Brunswick",
+    "topSlug": "moncton",
+    "topName_en": "Moncton",
+    "topName_fr": "Moncton",
+    "kind": "province",
+    "cityCount": 3,
+    "cities": [
+      "fredericton",
+      "moncton",
+      "saint-john"
+    ]
+  },
+  {
+    "code": "NS",
+    "name_en": "Nova Scotia",
+    "name_fr": "Nouvelle-Écosse",
+    "topSlug": "halifax",
+    "topName_en": "Halifax",
+    "topName_fr": "Halifax",
+    "kind": "province",
+    "cityCount": 2,
+    "cities": [
+      "halifax",
+      "sydney"
+    ]
+  },
+  {
+    "code": "PE",
+    "name_en": "P.E.I.",
+    "name_fr": "Î.-P.-É.",
+    "topSlug": "charlottetown",
+    "topName_en": "Charlottetown",
+    "topName_fr": "Charlottetown",
+    "kind": "province",
+    "cityCount": 1,
+    "cities": [
+      "charlottetown"
+    ]
+  },
+  {
+    "code": "NL",
+    "name_en": "Newfoundland",
+    "name_fr": "Terre-Neuve",
+    "topSlug": "st-johns",
+    "topName_en": "St. John’s",
+    "topName_fr": "St. John’s",
+    "kind": "province",
+    "cityCount": 1,
+    "cities": [
+      "st-johns"
+    ]
+  },
+  {
+    "code": "YT",
+    "name_en": "Yukon",
+    "name_fr": "Yukon",
+    "topSlug": "whitehorse",
+    "topName_en": "Whitehorse",
+    "topName_fr": "Whitehorse",
+    "kind": "territory",
+    "cityCount": 1,
+    "cities": [
+      "whitehorse"
+    ]
+  },
+  {
+    "code": "NT",
+    "name_en": "NWT",
+    "name_fr": "T.N.-O.",
+    "topSlug": "yellowknife",
+    "topName_en": "Yellowknife",
+    "topName_fr": "Yellowknife",
+    "kind": "territory",
+    "cityCount": 1,
+    "cities": [
+      "yellowknife"
+    ]
+  }
+]

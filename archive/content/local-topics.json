@@ -1,0 +1,156 @@
+{
+  "bobcat-rental": {
+    "en": "bobcat-rental",
+    "fr": "location-bobcat"
+  },
+  "brine-deicer": {
+    "en": "brine-deicer",
+    "fr": "saumure-de-deglacage"
+  },
+  "calcium-chloride": {
+    "en": "calcium-chloride",
+    "fr": "chlorure-de-calcium"
+  },
+  "commercial-snow-insurance": {
+    "en": "commercial-snow-insurance"
+  },
+  "commercial-snow-removal": {
+    "en": "commercial-snow-removal",
+    "fr": "deneigement-commercial"
+  },
+  "de-icing": {
+    "en": "de-icing",
+    "fr": "deglacage"
+  },
+  "deicer": {
+    "en": "deicer",
+    "fr": "deglacant"
+  },
+  "ice-control": {
+    "en": "ice-control",
+    "fr": "controle-de-glace"
+  },
+  "ice-melt": {
+    "en": "ice-melt",
+    "fr": "fondant-a-glace"
+  },
+  "loader-rental": {
+    "en": "loader-rental",
+    "fr": "location-chargeuse"
+  },
+  "magnesium-chloride": {
+    "en": "magnesium-chloride",
+    "fr": "chlorure-de-magnesium"
+  },
+  "mini-skid-steer-rental": {
+    "en": "mini-skid-steer-rental",
+    "fr": "location-mini-chargeuse-compacte"
+  },
+  "residential-snow-removal": {
+    "en": "residential-snow-removal",
+    "fr": "deneigement-residentiel"
+  },
+  "rock-salt": {
+    "en": "rock-salt",
+    "fr": "sel-de-deglacage"
+  },
+  "roof-snow-removal": {
+    "en": "roof-snow-removal",
+    "fr": "deneigement-de-toiture"
+  },
+  "salt-spreader-rental": {
+    "en": "salt-spreader-rental",
+    "fr": "location-epandeur-a-sel"
+  },
+  "salt-spreaders": {
+    "en": "salt-spreaders",
+    "fr": "epandeurs-a-sel"
+  },
+  "sidewalk-snow-removal": {
+    "en": "sidewalk-snow-removal",
+    "fr": "deneigement-trottoirs"
+  },
+  "skid-steer-rental": {
+    "en": "skid-steer-rental",
+    "fr": "location-mini-chargeuse"
+  },
+  "slip-and-fall-insurance": {
+    "en": "slip-and-fall-insurance"
+  },
+  "snow-alerts": {
+    "en": "snow-alerts"
+  },
+  "snow-blower-rental": {
+    "en": "snow-blower-rental",
+    "fr": "location-souffleuse"
+  },
+  "snow-blowers": {
+    "en": "snow-blowers",
+    "fr": "souffleuses-a-neige"
+  },
+  "snow-contractor-insurance": {
+    "en": "snow-contractor-insurance"
+  },
+  "snow-equipment-listings": {
+    "en": "snow-equipment-listings"
+  },
+  "snow-forecast": {
+    "en": "snow-forecast"
+  },
+  "snow-hauling": {
+    "en": "snow-hauling",
+    "fr": "transport-de-neige"
+  },
+  "snow-melters": {
+    "en": "snow-melters",
+    "fr": "fondeuses-a-neige"
+  },
+  "snow-plow-truck-rental": {
+    "en": "snow-plow-truck-rental",
+    "fr": "location-camion-chasse-neige"
+  },
+  "snow-plowing": {
+    "en": "snow-plowing",
+    "fr": "deblaiement-de-neige"
+  },
+  "snow-plows": {
+    "en": "snow-plows",
+    "fr": "chasse-neige"
+  },
+  "snow-pushers": {
+    "en": "snow-pushers",
+    "fr": "pousseurs-a-neige"
+  },
+  "snow-radar": {
+    "en": "snow-radar"
+  },
+  "snow-removal": {
+    "en": "snow-removal",
+    "fr": "deneigement"
+  },
+  "snow-shoveling": {
+    "en": "snow-shoveling",
+    "fr": "pelletage-de-neige"
+  },
+  "snow-shovels": {
+    "en": "snow-shovels",
+    "fr": "pelles-a-neige"
+  },
+  "snowfall-accumulation": {
+    "en": "snowfall-accumulation"
+  },
+  "sodium-chloride": {
+    "en": "sodium-chloride",
+    "fr": "chlorure-de-sodium"
+  },
+  "storm-tracker": {
+    "en": "storm-tracker"
+  },
+  "traction-grit": {
+    "en": "traction-grit",
+    "fr": "sable-de-traction"
+  },
+  "used-snow-equipment": {
+    "en": "used-snow-equipment"
+  }
+}

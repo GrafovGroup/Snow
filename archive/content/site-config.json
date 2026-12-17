@@ -1,0 +1,45 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://snow.ca/#organization",
+    "name": "snow.ca",
+    "legalName": "Snow.ca Operations Inc.",
+    "url": "https://snow.ca",
+    "logo": "https://snow.ca/og-default.webp",
+    "description": "Canada's national snow management service — snow removal, ice control, equipment, and supplies across 80+ cities.",
+    "foundingDate": "2024",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-888-471-7669",
+      "contactType": "customer service",
+      "areaServed": "CA",
+      "availableLanguage": [
+        "English",
+        "French"
+      ]
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/snow-ca",
+      "https://twitter.com/snow_ca"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://snow.ca/#website",
+    "url": "https://snow.ca",
+    "name": "snow.ca",
+    "publisher": {
+      "@id": "https://snow.ca/#organization"
+    },
+    "inLanguage": [
+      "en-CA",
+      "fr-CA"
+    ]
+  }
+]

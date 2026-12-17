@@ -1,0 +1,216 @@
+{
+  "endpoint": "/api/notify",
+  "method": "POST",
+  "encoding": "application/json",
+  "crewKeys": [
+    "email",
+    "feature",
+    "locale",
+    "source"
+  ],
+  "launchKeys": [
+    "email",
+    "feature",
+    "locale",
+    "source",
+    "ts"
+  ],
+  "en": {
+    "marketplace": {
+      "eyebrow": "Coming late 2026",
+      "title": "The snow.ca marketplace is coming late 2026.",
+      "lede": "Buy, rent, and sell snow equipment across Canada — dealer-direct new, photo-verified used, and seasonal rentals. We're building the infrastructure now. Drop your email and we'll tell you when it opens.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "cta": "Notify me when it launches",
+      "ctaLoading": "Submitting…",
+      "success": "You're on the list. We'll email you when the marketplace opens.",
+      "error": "Something went wrong. Please try again or email hello@snow.ca.",
+      "fallbackHeading": "Need snow services now?",
+      "fallbackBody": "Request a free quote for snow removal, salting, or equipment rental — we'll connect you with verified contractors in your area.",
+      "fallbackCta": "Request a free quote",
+      "fallbackHref": "/quote"
+    },
+    "accounts": {
+      "eyebrow": "Coming late 2026",
+      "title": "Your snow.ca account is coming late 2026.",
+      "lede": "Track service visits, manage seasonal contracts, view invoices, and reorder supplies — all in one dashboard. We're building it now. Drop your email and we'll tell you when it opens.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "cta": "Notify me when it launches",
+      "ctaLoading": "Submitting…",
+      "success": "You're on the list. We'll email you when accounts open.",
+      "error": "Something went wrong. Please try again or email hello@snow.ca.",
+      "fallbackHeading": "Need snow services now?",
+      "fallbackBody": "Request a free quote and we'll connect you with verified contractors in your area.",
+      "fallbackCta": "Request a free quote",
+      "fallbackHref": "/quote"
+    }
+  },
+  "fr": {
+    "marketplace": {
+      "eyebrow": "Arrive fin 2026",
+      "title": "Le marché snow.ca arrive fin 2026.",
+      "lede": "Acheter, louer et vendre de l'équipement de déneigement partout au Canada — neuf concessionnaire, usagé photo-vérifié et locations saisonnières. On construit l'infrastructure. Laissez votre courriel et on vous prévient à l'ouverture.",
+      "emailLabel": "Courriel",
+      "emailPlaceholder": "vous@exemple.com",
+      "cta": "Me prévenir au lancement",
+      "ctaLoading": "Envoi…",
+      "success": "Vous êtes sur la liste. On vous écrit dès l'ouverture du marché.",
+      "error": "Une erreur est survenue. Réessayez ou écrivez à hello@snow.ca.",
+      "fallbackHeading": "Besoin de services de déneigement maintenant?",
+      "fallbackBody": "Demandez une soumission gratuite — on vous met en contact avec des entrepreneurs vérifiés près de chez vous.",
+      "fallbackCta": "Demander une soumission",
+      "fallbackHref": "/fr/soumission"
+    },
+    "accounts": {
+      "eyebrow": "Arrive fin 2026",
+      "title": "Votre compte snow.ca arrive fin 2026.",
+      "lede": "Suivre les visites, gérer les contrats saisonniers, consulter les factures et recommander des fournitures — tout dans un seul tableau de bord. Laissez votre courriel et on vous prévient à l'ouverture.",
+      "emailLabel": "Courriel",
+      "emailPlaceholder": "vous@exemple.com",
+      "cta": "Me prévenir au lancement",
+      "ctaLoading": "Envoi…",
+      "success": "Vous êtes sur la liste. On vous écrit dès l'ouverture des comptes.",
+      "error": "Une erreur est survenue. Réessayez ou écrivez à hello@snow.ca.",
+      "fallbackHeading": "Besoin de services maintenant?",
+      "fallbackBody": "Demandez une soumission gratuite — on vous met en contact avec des entrepreneurs vérifiés.",
+      "fallbackCta": "Demander une soumission",
+      "fallbackHref": "/fr/soumission"
+    }
+  },
+  "forms": [
+    {
+      "path": "/cabinet",
+      "feature": "accounts",
+      "locale": "en",
+      "source": "/cabinet",
+      "fields": [
+        {
+          "id": "notify-email",
+          "type": "email",
+          "placeholder": "you@example.com",
+          "label": "Email",
+          "required": true
+        }
+      ],
+      "submit": "Notify me when it launches"
+    },
+    {
+      "path": "/crew",
+      "feature": "crew",
+      "locale": "en",
+      "source": "hero",
+      "fields": [
+        {
+          "id": "crew-email-hero",
+          "type": "email",
+          "placeholder": "you@property.ca",
+          "autoComplete": "email",
+          "label": "Join the Crew list",
+          "required": true
+        }
+      ],
+      "submit": "Join the Crew"
+    },
+    {
+      "path": "/crew",
+      "feature": "crew",
+      "locale": "en",
+      "source": "outro",
+      "fields": [
+        {
+          "id": "crew-email-outro",
+          "type": "email",
+          "placeholder": "you@property.ca",
+          "autoComplete": "email",
+          "label": "Join the Crew list",
+          "required": true
+        }
+      ],
+      "submit": "Join the Crew"
+    },
+    {
+      "path": "/fr/cabinet",
+      "feature": "accounts",
+      "locale": "fr",
+      "source": "/fr/cabinet",
+      "fields": [
+        {
+          "id": "notify-email",
+          "type": "email",
+          "placeholder": "vous@exemple.com",
+          "label": "Courriel",
+          "required": true
+        }
+      ],
+      "submit": "Me prévenir au lancement"
+    },
+    {
+      "path": "/fr/equipage",
+      "feature": "crew",
+      "locale": "fr",
+      "source": "hero",
+      "fields": [
+        {
+          "id": "crew-email-hero",
+          "type": "email",
+          "placeholder": "vous@immeuble.ca",
+          "autoComplete": "email",
+          "label": "Rejoindre la liste Équipage",
+          "required": true
+        }
+      ],
+      "submit": "Rejoindre l’équipage"
+    },
+    {
+      "path": "/fr/equipage",
+      "feature": "crew",
+      "locale": "fr",
+      "source": "outro",
+      "fields": [
+        {
+          "id": "crew-email-outro",
+          "type": "email",
+          "placeholder": "vous@immeuble.ca",
+          "autoComplete": "email",
+          "label": "Rejoindre la liste Équipage",
+          "required": true
+        }
+      ],
+      "submit": "Rejoindre l’équipage"
+    },
+    {
+      "path": "/fr/marche",
+      "feature": "marketplace",
+      "locale": "fr",
+      "source": "/fr/marche",
+      "fields": [
+        {
+          "id": "notify-email",
+          "type": "email",
+          "placeholder": "vous@exemple.com",
+          "label": "Courriel",
+          "required": true
+        }
+      ],
+      "submit": "Me prévenir au lancement"
+    },
+    {
+      "path": "/marketplace",
+      "feature": "marketplace",
+      "locale": "en",
+      "source": "/marketplace",
+      "fields": [
+        {
+          "id": "notify-email",
+          "type": "email",
+          "placeholder": "you@example.com",
+          "label": "Email",
+          "required": true
+        }
+      ],
+      "submit": "Notify me when it launches"
+    }
+  ]
+}
