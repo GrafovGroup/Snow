@@ -332,7 +332,7 @@ def parse(item):
     check(doc.title and meta.get('viewport') and meta.get('charset', '').lower() == 'utf-8', 'title, viewport or charset')
     if path != '/404.html':
         check(doc.canonicals == [ORIGIN + path], 'canonical ' + str(doc.canonicals))
-        for field in ('description', 'robots', 'google-site-verification', 'og:image', 'og:image:alt'):
+        for field in ('description', 'robots', 'og:image', 'og:image:alt'):
             check(meta.get(field, '').strip(), 'missing ' + field)
         check(meta.get('og:locale') == doc.lang.replace('-', '_'), 'Open Graph locale')
         check(meta.get('og:url') == ORIGIN + path, 'Open Graph URL')
@@ -475,9 +475,8 @@ def run(root, workers):
         check(path in files and not path.endswith(('.html', '.php')), src, 'missing or noncanonical target ' + path)
         referenced.add(path)
 
-    archived_home = (REBUILD.parent / 'site/index.html').read_text(encoding='utf-8')
-    verification = re.search(r'name="google-site-verification" content="([^"]+)"', archived_home)[1]
     for path, page in pages.items():
+        check('google-site-verification' not in page.meta, path, 'unexpected HTML ownership tag')
         for issue in page.issues:
             check(False, path, issue)
         for href in sorted(page.anchors):
@@ -492,7 +491,6 @@ def run(root, workers):
         row, meta = inventory[path], page.meta
         check('#main' in page.anchors, path, 'missing skip link')
         check(meta.get('robots') == row['robots'], path, 'robots directive changed')
-        check(meta.get('google-site-verification') == verification, path, 'verification tag changed')
         check(meta.get('og:type') == ('article' if row['section'] == 'Articles' else 'website'), path, 'Open Graph type')
         check(bool(page.stats['CollectionPage']) == (row['section'] in ('National equipment','National supplies')), path, 'collection schema')
         check(page.stats['Product'] == 0, path, 'unsupported product schema')

@@ -27,7 +27,7 @@ EMAIL = 'info@snow.ca'
 FORMSPREE = 'https://formspree.io/f/xqpbdvav'
 # Advance this timestamp for each release. Repeated builds of a given
 # release use identical ZIP file times and therefore identical bytes.
-RELEASE_TIME = (2026, 12, 19, 20, 30, 0)
+RELEASE_TIME = (2026, 12, 19, 20, 45, 0)
 # The English and French guides were rewritten for this edition.
 GUIDES_REVISED = '2026-12-19'
 
@@ -450,12 +450,6 @@ def _search_copy(path):
     return row['title'].replace('snow.ca', BRAND), row['description'].replace('snow.ca', BRAND)
 
 
-def _google_verification():
-    html = (HERE.parent / 'site/index.html').read_text(encoding='utf-8')
-    return re.search(r'name="google-site-verification" content="([^"]+)"', html)[1]
-
-
-_VERIFICATION = _google_verification()
 _IMAGES = _data('image-catalog')
 _ALT = {v['src']: v['alt'] for v in _IMAGES['images'].values()}
 _SIZES = {x['path']: (x['width'], x['height']) for x in _csv('images')}
@@ -588,7 +582,7 @@ def head(page):
     for lang, route in _alternates(path):
         tags.append(f'<link rel="alternate" hreflang="{lang}" href="{BASE + route}">')
     meta = {
-        'description': description, 'robots': row['robots'], 'google-site-verification': _VERIFICATION,
+        'description': description, 'robots': row['robots'],
         'og:type': 'article' if row['section'] == 'Articles' else 'website',
         'og:locale': row['lang'].replace('-', '_'), 'og:site_name': BRAND, 'og:url': url,
         'og:title': title, 'og:description': description, 'og:image': image,
@@ -606,6 +600,8 @@ def head(page):
     if path in GUIDES:
         meta['article:modified_time'] = GUIDES_REVISED
     for key, value in meta.items():
+        if key == 'og:type':
+            tags.append('')  # Separate search metadata from the social preview.
         attr = 'property' if key.startswith(('og:', 'article:')) else 'name'
         tags.append(f'<meta {attr}="{key}" content="{escape(str(value))}">')
     weather = path in ('/', '/fr', '/quote', '/fr/soumission', '/technology/weather-intelligence',
