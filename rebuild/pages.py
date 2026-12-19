@@ -7,6 +7,9 @@ import re
 from urllib.parse import urlencode, urlsplit
 
 import seo
+import planning
+import municipal
+import weather as forecasts
 
 HERE = Path(__file__).resolve().parent
 ARCHIVE = HERE.parent / 'archive' / 'content'
@@ -202,13 +205,13 @@ class Interior:
         # Every destination is a server-rendered link even with scripts disabled.
         content = city_links(self.fr, topic)
         prompt = self.t('Search by city or province', 'Rechercher une ville')
-        regions = [(code, seo.region_name(code, self.fr)) for code in sorted(AREAS)] if not self.fr else []
+        regions = [(code, seo.region_name(code, self.fr)) for code in sorted(AREAS)]
         return self.filter(prompt, content, regions, self.t('All regions', 'Toutes les régions'))
 
     def cities(self):
         title = self.t('Find your city', 'Trouvez votre ville')
         intro = self.t('Explore snow removal, equipment and winter supplies in 80 Canadian cities.',
-                       'Explorez les services de déneigement, l’équipement et les fournitures dans neuf villes du Québec.')
+                       'Demandez une soumission en français dans 80 villes. Neuf villes du Québec proposent aussi des guides locaux en français.')
         hero = self.hero(self.t('City directory', 'Répertoire des villes'), title, intro)
         return hero + '<section class="wrap ip-directory">' + self.city_directory() + '</section>' + self.cta()
 
@@ -233,7 +236,7 @@ class Interior:
         directory = self.filter(self.t('Search services and products', 'Rechercher un service ou un produit'),
                                 ''.join(groups))
         title = self.t(f'Explore {name}', f'Explorer les options à {name}')
-        return hero + shelf(title, directory) + self.local_info(slug) + self.cta(slug=slug)
+        return hero + forecasts.render(slug=slug, fr=self.fr, compact=True) + shelf(title, directory) + self.local_info(slug) + self.cta(slug=slug)
 
     def local_info(self, slug, family=''):
         city = CITIES[slug]
@@ -247,12 +250,9 @@ class Interior:
             body = f'Conditions can differ across {name}. Check observations near your site in {areas} before planning a visit.'
         elif family == 'marketplace':
             body = f'For a pickup or delivery in {areas}, confirm the nearest intersection and whether the site has space to load a trailer.'
-        stats = [(self.t('Annual snowfall', 'Neige par année'), str(city['annualSnowfallCm']) + ' cm'),
-                 (self.t('Winter average', 'Moyenne hivernale'), str(city['winterTemperatureC']) + ' °C')]
-        facts = ''.join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for label, value in stats)
-        desc = self.t('Approximate climate figures for planning.', 'Repères climatiques approximatifs pour la planification.')
+        note = municipal.note(slug, self.fr) if family in ('', 'services', 'weather') else ''
         return feature(self.t(f'Winter in {name}', f'L’hiver à {name}'),
-                       f'<p>{esc(body)}</p><dl class="ip-facts">{facts}</dl><p class="ip-caption">{desc}</p>',
+                       f'<p>{esc(body)}</p>' + note,
                        self.link(city['hubs'][self.lang], self.t('All local options', 'Toutes les options locales'),
                                  'ip-more', True) if self.path != city['hubs'][self.lang] else '', 'ip-tint')
 
@@ -319,15 +319,12 @@ class Interior:
         return self.examples(rows)
 
     def examples(self, rows):
-        price = '$' in str(rows)
-        if price:
-            heading = self.t('Sample pricing', 'Exemples de prix')
-            note = self.t('These 2026 Canadian dollar estimates are for budgeting. Ask for a written quote for current local pricing.',
-                          'Ces estimations de 2026 en dollars canadiens servent à établir un budget. Demandez une soumission écrite pour connaître le tarif local actuel.')
-        else:
-            heading = self.t('Compare options', 'Comparer les options')
-            note = self.t('Examples for planning. Confirm exact specifications with your supplier.',
-                          'Exemples pour la planification. Confirmez les caractéristiques du matériel avec votre fournisseur.')
+        # No market ranges without dated quotes for the same scope and location.
+        if '$' in str(rows) or 'CAD' in str(rows):
+            return ''
+        heading = self.t('Compare options', 'Comparer les options')
+        note = self.t('Examples for planning. Confirm exact specifications with your supplier.',
+                      'Exemples pour la planification. Confirmez les caractéristiques du matériel avec votre fournisseur.')
         return feature(heading, table(rows, heading), f'<p class="ip-note">{note}</p>')
 
     def forecast_url(self, slug=''):
@@ -365,6 +362,11 @@ class Interior:
             photo, alt = record['image'], title
         body = self.hero(label, title, copy['intro'], photo, buttons,
                          (self.t(' in ', ' à ') + place) if slug else '', alt)
+        if family == 'weather':
+            body += forecasts.render(slug, topic, self.fr)
+        if family == 'marketplace':
+            body += feature('Marketplace status', f'<p>There are no active listings on Snow.ca for {esc(place)}. Compare new equipment or check local rental options while the marketplace is in development.</p>',
+                            self.link(self.local_path(slug, 'snow-blower-rental'), 'Local snow blower rentals', 'ip-more', True))
         if informational:
             heading = self.t('What to check', 'Points à vérifier')
         else:
@@ -401,12 +403,14 @@ class Interior:
                 a = self.t('Choose your city below to start a local request. If you cannot find your town, include its name and postal code in the quote form so availability can be checked.',
                            'Choisissez votre ville ci-dessous pour une demande locale. Si votre municipalité ne figure pas dans la liste, indiquez son nom et son code postal dans le formulaire.')
             pairs.append((q, a))
+        body += planning.related(self, topic, family, slug)
         body += self.faq(pairs)
-        if not slug and (not self.fr or 'fr' in SLUGS[topic]):
+        if not slug and not informational:
             body += shelf(self.t('Find your city', 'Trouver votre ville'), self.city_directory(topic), 'locations')
         if slug:
             same = [t for t in COPY if t != topic and FAMILIES[t] == family and self.lang in SLUGS[t]]
-            same = same[:5] + (['snow-removal'] if family != 'services' else [])
+            peer = {'ice-control': 'de-icing', 'de-icing': 'ice-control'}.get(topic)
+            same = [t for t in same if t != peer][:5] + (['snow-removal'] if family != 'services' else [])
             links = [(self.local_path(slug, t), NAMES[t][self.fr]) for t in same]
             links.append((CITIES[slug]['hubs'][self.lang], self.t('All options in ', 'Toutes les options à ') + place))
             body += self.related(self.t(f'More in {place}', f'À découvrir à {place}'), links)
@@ -424,11 +428,11 @@ class Interior:
             return f'For pickup in {place}, agree on a location, loading arrangements and transport costs. The marketplace is in development. You can sign up to receive launch news.'
         snow, temp = city['annualSnowfallCm'], city['winterTemperatureC']
         if family == 'supplies':
-            return self.t(f'With an approximate winter average of {temp} °C in {place}, include both normal and colder conditions in your request. Confirm the intended use with the supplier.',
-                          f'La température hivernale moyenne à {place} est d’environ {temp} °C. Décrivez les périodes habituelles et les pointes de froid dans votre demande. Confirmez l’usage avec le fournisseur.')
+            return self.t(f'For delivery in {place}, give the access width, unloading method and storage capacity. Include the product concentration when comparing liquid treatments.',
+                          f'Pour une livraison à {place}, précisez la largeur de l’accès, le mode de déchargement et la capacité de stockage. Comparez aussi la concentration des produits liquides.')
         if family in ('rentals', 'equipment'):
-            return self.t(f'{place} sees roughly {snow} cm of snow in a year. For a better comparison, specify the amount you usually move in one pass and how often you expect to use the machine.',
-                          f'Il tombe environ {snow} cm de neige par année à {place}. Pour comparer les modèles, précisez la quantité à déplacer par passage et la fréquence d’utilisation.')
+            return self.t(f'For equipment in {place}, measure the narrowest gate, note the surface and specify the amount of snow you usually move in one pass.',
+                          f'Pour votre équipement à {place}, mesurez le passage le plus étroit, décrivez la surface et précisez la quantité de neige à déplacer par passage.')
         if snow >= 200:
             return self.t(f'With about {snow} cm of snow per year in {place}, space for piles can shrink over the season. Identify a second storage area or ask about off-site hauling.',
                           f'Avec environ {snow} cm de neige par année à {place}, les zones de dépôt peuvent se remplir. Prévoyez un deuxième emplacement ou demandez le transport de la neige.')
@@ -476,6 +480,7 @@ class Interior:
             if buyers:
                 body += feature(self.t('Public buyers to look for', 'Organismes à rechercher'), text_list(buyers),
                                 classes='ip-tint')
+        body += planning.tracker(self)
         body += feature(self.t('Before submitting a bid', 'Avant de soumissionner'), text_list([
             self.t('Read the full scope and mark the route boundaries, priority sites and hours of operation.',
                    'Lisez le devis et repérez les limites des circuits, les sites prioritaires et les heures de service.'),
@@ -529,6 +534,11 @@ class Interior:
             contact = self.link(self.localize('/contact'), self.t('Ask a privacy question', 'Poser une question sur la confidentialité'), 'ip-more', True)
             body += feature(self.t('How we use your information', 'Utilisation de vos renseignements'),
                             f'<p>{esc(purpose)}</p><p>{esc(processing)}</p><p>{policy}</p>', contact)
+            body += feature(self.t('Tools and usage counts', 'Outils et statistiques'),
+                '<p>' + self.t('Calculations and postal prefix matching run in your browser. Tender reminders stay in browser storage. Alert selections last for the current page. The weather service requests a city forecast. Maps and backup forecasts may connect directly to Environment and Climate Change Canada.',
+                              'Les calculs et la recherche par préfixe postal se font dans votre navigateur. Le suivi des appels d’offres reste dans le navigateur. Les avis météo restent actifs sur la page ouverte. La météo utilise une ville. Les cartes et les prévisions de secours peuvent se connecter directement à Environnement et Changement climatique Canada.') + '</p><p>' +
+                self.t('Snow.ca counts page views, search referrals, tool use, phone taps and form steps by page, language, device class and topic. These counters use no tracking cookies and exclude form answers, contact details and IP addresses. Normal server logs are separate. Browser Do Not Track and Global Privacy Control signals disable these counters.',
+                       'Snow.ca compte les visites, les arrivées de moteurs de recherche, les calculs, les clics téléphoniques et les étapes des formulaires par page, langue, type d’appareil et sujet. Ces compteurs sans témoins excluent vos réponses, vos coordonnées et votre adresse IP. Les journaux du serveur sont distincts. Les signaux Do Not Track et Global Privacy Control désactivent ces compteurs.') + '</p>')
         else:
             legacy = self.t('The text below dates from May 2026. References to earlier hosting providers, platforms and account features describe the previous website. Confirm current availability and service details in your written quote or agreement.',
                             'Le texte ci-dessous date de mai 2026. Les références aux anciens hébergeurs, aux plateformes et aux fonctions de compte décrivent le site précédent. Confirmez les services et les disponibilités dans votre soumission ou votre entente écrite.')
@@ -571,6 +581,9 @@ class Interior:
                          self.t('Snow.ca helps homeowners, property teams and contractors plan snow clearing, compare equipment and request supplies in English or French.',
                                 'Snow.ca aide les propriétaires, les gestionnaires et les entrepreneurs à planifier le déneigement, à comparer l’équipement et à demander des fournitures en français ou en anglais.'),
                          'about-snow-ca-fleet', self.button(self.localize('/contact'), self.t('Contact us', 'Nous joindre')))
+        body += feature(self.t('What happens after you ask?', 'Que se passe-t-il après votre demande?'),
+           '<p>' + self.t('Your request goes to Snow.ca at info@snow.ca. Include your city, dates and the work or equipment you need. A city guide gives you planning information. Service area, availability, price and the provider must be confirmed before you book.',
+                          'Snow.ca reçoit votre demande à info@snow.ca. Précisez la ville, les dates et les travaux ou le matériel recherchés. Les guides locaux servent à planifier. Confirmez le secteur desservi, la disponibilité, le prix et le fournisseur avant de réserver.') + '</p>')
         body += shelf(self.t('How can we help?', 'Comment pouvons-nous vous aider?'), grid([
             self.card(self.localize(HUBS[k]), VERTICALS[k][self.fr], desc, img)
             for k, desc, img in (
@@ -614,9 +627,10 @@ class Interior:
             buttons = self.button(self.localize('/technology/weather-intelligence'), self.t('Weather resources', 'Ressources météo'))
         body = self.hero(self.t('Technology', 'Technologie'), title, intro, photo, buttons)
         if weather:
+            body += forecasts.render(fr=self.fr)
             entries = []
             for city in CITIES_BY_NAME:
-                if city not in WEATHER or self.lang not in CITIES[city]['hubs']:
+                if city not in WEATHER:
                     continue
                 entries.append(self.link(self.forecast_url(city), self.city(city), 'ip-row', True))
             if entries:
@@ -638,19 +652,8 @@ class Interior:
 
     def resources(self):
         if self.path in GUIDES:
-            data = GUIDES[self.path]
-            topic = data['topics'][0]
-            body = self.hero(seo.breadcrumbs(self.path)[-2][1], data['title'], data['intro'], data['image'])
-            article = ''
-            for i, (heading, text) in enumerate(data['sections']):
-                article += feature(heading, f'<p>{esc(text)}</p>')
-                if i < len(data['tables']):
-                    article += self.examples(tables(self.path)[data['tables'][i]])
-            body += f'<article>{article}</article>'
-            q = COPY[topic][self.lang]
-            body += self.faq([(q['question'], q['answer'])])
-            return body + self.related(self.t('Related options', 'À découvrir'),
-                                       [(seo.NATIONAL[t][self.fr], NAMES[t][self.fr]) for t in data['topics']])
+            from editorial import render
+            return render(self, GUIDES[self.path])
         intros = {
             '/resources': ('Explore practical guides to winter equipment, clearing costs and ice control.',
                            'Explorez les guides de déneigement, les comparatifs de prix et les options de déglaçage.'),
@@ -689,6 +692,8 @@ class Interior:
             return self.location(self.page['city'])
         if self.path in NATIONAL:
             return self.detail(NATIONAL[self.path])
+        if self.en == '/tools':
+            return planning.hub(self)
         if self.en == '/cities':
             return self.cities()
         if self.en in ('/privacy', '/terms'):
@@ -733,11 +738,17 @@ def city_links(fr, topic):
     rows = []
     for slug in CITIES_BY_NAME:
         city = CITIES[slug]
-        if lang not in city['hubs']:
-            continue
-        url = city['hubs'][lang] if not topic else ('/fr/' if fr else '/') + slug + '/' + SLUGS[topic][lang]
         name, code = seo.city(slug, fr), city['province']
+        quote_only = lang not in city['hubs'] or (topic and lang not in SLUGS[topic])
+        caption = ' · Soumission' if quote_only else ''
+        if quote_only:
+            params = {'city': name}
+            if topic:
+                params.update(topic=topic, product=seo.TOPICS[topic][fr])
+            url = '/fr/soumission?' + urlencode(params)
+        else:
+            url = city['hubs'][lang] if not topic else ('/fr/' if fr else '/') + slug + '/' + SLUGS[topic][lang]
         terms = esc(' '.join([name, code, seo.region_name(code, fr), slug]))
         rows.append(f'<a href="{esc(seo.fix(url, fr))}" data-item="{code}" data-search="{terms}" '
-                    f'class="ip-row"><span>{esc(name)} <small>{code}</small></span>{ARROW}</a>')
+                    f'class="ip-row"><span>{esc(name)} <small>{code}{caption}</small></span>{ARROW}</a>')
     return '<div class="ip-links ip-locations">' + ''.join(rows) + '</div>'

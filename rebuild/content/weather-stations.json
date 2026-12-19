@@ -1,0 +1,482 @@
+{
+  "abbotsford": {
+    "id": "bc-81",
+    "en": "Abbotsford",
+    "fr": "Abbotsford",
+    "nearby": false
+  },
+  "airdrie": {
+    "id": "ab-12",
+    "en": "Airdrie",
+    "fr": "Airdrie",
+    "nearby": false
+  },
+  "ajax": {
+    "id": "on-54",
+    "en": "Pickering",
+    "fr": "Pickering",
+    "nearby": true
+  },
+  "aurora": {
+    "id": "on-25",
+    "en": "Newmarket (York)",
+    "fr": "Newmarket (York)",
+    "nearby": true
+  },
+  "barrie": {
+    "id": "on-151",
+    "en": "Barrie (Simcoe)",
+    "fr": "Barrie (Simcoe)",
+    "nearby": false
+  },
+  "brampton": {
+    "id": "on-4",
+    "en": "Brampton",
+    "fr": "Brampton",
+    "nearby": false
+  },
+  "brandon": {
+    "id": "mb-52",
+    "en": "Brandon",
+    "fr": "Brandon",
+    "nearby": false
+  },
+  "brantford": {
+    "id": "on-86",
+    "en": "Brantford",
+    "fr": "Brantford",
+    "nearby": false
+  },
+  "brossard": {
+    "id": "qc-71",
+    "en": "La Prairie (Roussillon)",
+    "fr": "La Prairie (Roussillon)",
+    "nearby": true
+  },
+  "burlington": {
+    "id": "on-95",
+    "en": "Burlington",
+    "fr": "Burlington",
+    "nearby": false
+  },
+  "burnaby": {
+    "id": "bc-74",
+    "en": "Vancouver",
+    "fr": "Vancouver",
+    "nearby": true
+  },
+  "caledon": {
+    "id": "on-32",
+    "en": "Caledon",
+    "fr": "Caledon",
+    "nearby": false
+  },
+  "calgary": {
+    "id": "ab-52",
+    "en": "Calgary",
+    "fr": "Calgary",
+    "nearby": false
+  },
+  "charlottetown": {
+    "id": "pe-5",
+    "en": "Charlottetown",
+    "fr": "Charlottetown",
+    "nearby": false
+  },
+  "chilliwack": {
+    "id": "bc-24",
+    "en": "Chilliwack",
+    "fr": "Chilliwack",
+    "nearby": false
+  },
+  "cornwall": {
+    "id": "on-152",
+    "en": "Cornwall",
+    "fr": "Cornwall",
+    "nearby": false
+  },
+  "edmonton": {
+    "id": "ab-50",
+    "en": "Edmonton",
+    "fr": "Edmonton",
+    "nearby": false
+  },
+  "fort-mcmurray": {
+    "id": "ab-20",
+    "en": "Fort McMurray",
+    "fr": "Fort McMurray",
+    "nearby": false
+  },
+  "fredericton": {
+    "id": "nb-29",
+    "en": "Fredericton",
+    "fr": "Fredericton",
+    "nearby": false
+  },
+  "gatineau": {
+    "id": "qc-126",
+    "en": "Gatineau",
+    "fr": "Gatineau",
+    "nearby": false
+  },
+  "grande-prairie": {
+    "id": "ab-31",
+    "en": "Grande Prairie",
+    "fr": "Grande Prairie",
+    "nearby": false
+  },
+  "guelph": {
+    "id": "on-5",
+    "en": "Guelph",
+    "fr": "Guelph",
+    "nearby": false
+  },
+  "halifax": {
+    "id": "ns-19",
+    "en": "Halifax",
+    "fr": "Halifax",
+    "nearby": false
+  },
+  "hamilton": {
+    "id": "on-77",
+    "en": "Hamilton",
+    "fr": "Hamilton",
+    "nearby": false
+  },
+  "innisfil": {
+    "id": "on-151",
+    "en": "Barrie (Simcoe)",
+    "fr": "Barrie (Simcoe)",
+    "nearby": true
+  },
+  "kanata": {
+    "id": "on-118",
+    "en": "Ottawa",
+    "fr": "Ottawa",
+    "nearby": true
+  },
+  "kelowna": {
+    "id": "bc-48",
+    "en": "Kelowna",
+    "fr": "Kelowna",
+    "nearby": false
+  },
+  "kingston": {
+    "id": "on-69",
+    "en": "Kingston",
+    "fr": "Kingston",
+    "nearby": false
+  },
+  "kitchener": {
+    "id": "on-82",
+    "en": "Kitchener (Waterloo)",
+    "fr": "Kitchener (Waterloo)",
+    "nearby": false
+  },
+  "langley": {
+    "id": "bc-100",
+    "en": "Langley",
+    "fr": "Langley",
+    "nearby": false
+  },
+  "laval": {
+    "id": "qc-76",
+    "en": "Laval (Laval)",
+    "fr": "Laval (Laval)",
+    "nearby": false
+  },
+  "leduc": {
+    "id": "ab-71",
+    "en": "Leduc",
+    "fr": "Leduc",
+    "nearby": false
+  },
+  "lethbridge": {
+    "id": "ab-30",
+    "en": "Lethbridge",
+    "fr": "Lethbridge",
+    "nearby": false
+  },
+  "london": {
+    "id": "on-137",
+    "en": "London",
+    "fr": "London",
+    "nearby": false
+  },
+  "longueuil": {
+    "id": "qc-109",
+    "en": "Longueuil",
+    "fr": "Longueuil",
+    "nearby": false
+  },
+  "markham": {
+    "id": "on-85",
+    "en": "Markham",
+    "fr": "Markham",
+    "nearby": false
+  },
+  "medicine-hat": {
+    "id": "ab-51",
+    "en": "Medicine Hat",
+    "fr": "Medicine Hat",
+    "nearby": false
+  },
+  "milton": {
+    "id": "on-68",
+    "en": "Halton Hills",
+    "fr": "Halton Hills",
+    "nearby": true
+  },
+  "mississauga": {
+    "id": "on-24",
+    "en": "Mississauga (Peel)",
+    "fr": "Mississauga (Peel)",
+    "nearby": false
+  },
+  "moncton": {
+    "id": "nb-36",
+    "en": "Moncton",
+    "fr": "Moncton",
+    "nearby": false
+  },
+  "montreal": {
+    "id": "qc-147",
+    "en": "Montréal",
+    "fr": "Montréal",
+    "nearby": false
+  },
+  "newmarket": {
+    "id": "on-25",
+    "en": "Newmarket (York)",
+    "fr": "Newmarket (York)",
+    "nearby": false
+  },
+  "north-bay": {
+    "id": "on-139",
+    "en": "North Bay",
+    "fr": "North Bay",
+    "nearby": false
+  },
+  "oakville": {
+    "id": "on-79",
+    "en": "Oakville",
+    "fr": "Oakville",
+    "nearby": false
+  },
+  "orangeville": {
+    "id": "on-140",
+    "en": "Orangeville",
+    "fr": "Orangeville",
+    "nearby": false
+  },
+  "orillia": {
+    "id": "on-13",
+    "en": "Orillia",
+    "fr": "Orillia",
+    "nearby": false
+  },
+  "oshawa": {
+    "id": "on-117",
+    "en": "Oshawa",
+    "fr": "Oshawa",
+    "nearby": false
+  },
+  "ottawa": {
+    "id": "on-118",
+    "en": "Ottawa",
+    "fr": "Ottawa",
+    "nearby": false
+  },
+  "peterborough": {
+    "id": "on-121",
+    "en": "Peterborough",
+    "fr": "Peterborough",
+    "nearby": false
+  },
+  "pickering": {
+    "id": "on-54",
+    "en": "Pickering",
+    "fr": "Pickering",
+    "nearby": false
+  },
+  "prince-albert": {
+    "id": "sk-27",
+    "en": "Prince Albert",
+    "fr": "Prince Albert",
+    "nearby": false
+  },
+  "prince-george": {
+    "id": "bc-79",
+    "en": "Prince George",
+    "fr": "Prince George",
+    "nearby": false
+  },
+  "quebec": {
+    "id": "qc-133",
+    "en": "Québec",
+    "fr": "Québec",
+    "nearby": false
+  },
+  "red-deer": {
+    "id": "ab-29",
+    "en": "Red Deer",
+    "fr": "Red Deer",
+    "nearby": false
+  },
+  "regina": {
+    "id": "sk-32",
+    "en": "Regina",
+    "fr": "Regina",
+    "nearby": false
+  },
+  "richmond-hill": {
+    "id": "on-59",
+    "en": "Richmond Hill",
+    "fr": "Richmond Hill",
+    "nearby": false
+  },
+  "saint-john": {
+    "id": "nb-23",
+    "en": "Saint John",
+    "fr": "Saint John",
+    "nearby": false
+  },
+  "sarnia": {
+    "id": "on-147",
+    "en": "Sarnia",
+    "fr": "Sarnia",
+    "nearby": false
+  },
+  "saskatoon": {
+    "id": "sk-40",
+    "en": "Saskatoon",
+    "fr": "Saskatoon",
+    "nearby": false
+  },
+  "sault-ste-marie": {
+    "id": "on-162",
+    "en": "Sault Ste. Marie",
+    "fr": "Sault Ste. Marie",
+    "nearby": false
+  },
+  "sherbrooke": {
+    "id": "qc-136",
+    "en": "Sherbrooke",
+    "fr": "Sherbrooke",
+    "nearby": false
+  },
+  "sherwood-park": {
+    "id": "ab-50",
+    "en": "Edmonton",
+    "fr": "Edmonton",
+    "nearby": true
+  },
+  "spruce-grove": {
+    "id": "ab-22",
+    "en": "Stony Plain",
+    "fr": "Stony Plain",
+    "nearby": true
+  },
+  "st-albert": {
+    "id": "ab-50",
+    "en": "Edmonton",
+    "fr": "Edmonton",
+    "nearby": true
+  },
+  "st-johns": {
+    "id": "nl-24",
+    "en": "St. John's",
+    "fr": "St. John's",
+    "nearby": false
+  },
+  "sudbury": {
+    "id": "on-40",
+    "en": "Greater Sudbury",
+    "fr": "Grand Sudbury",
+    "nearby": false
+  },
+  "surrey": {
+    "id": "bc-35",
+    "en": "Pitt Meadows",
+    "fr": "Pitt Meadows",
+    "nearby": true
+  },
+  "sydney": {
+    "id": "ns-31",
+    "en": "Sydney",
+    "fr": "Sydney",
+    "nearby": false
+  },
+  "terrebonne": {
+    "id": "qc-c7",
+    "en": "Terrebonne",
+    "fr": "Terrebonne",
+    "nearby": false
+  },
+  "thunder-bay": {
+    "id": "on-100",
+    "en": "Thunder Bay (Thunder Bay)",
+    "fr": "Thunder Bay (Thunder Bay)",
+    "nearby": false
+  },
+  "toronto": {
+    "id": "on-143",
+    "en": "Toronto",
+    "fr": "Toronto",
+    "nearby": false
+  },
+  "trois-rivieres": {
+    "id": "qc-130",
+    "en": "Trois-Rivières",
+    "fr": "Trois-Rivières",
+    "nearby": false
+  },
+  "vancouver": {
+    "id": "bc-74",
+    "en": "Vancouver",
+    "fr": "Vancouver",
+    "nearby": false
+  },
+  "vaughan": {
+    "id": "on-64",
+    "en": "Vaughan",
+    "fr": "Vaughan",
+    "nearby": false
+  },
+  "victoria": {
+    "id": "bc-85",
+    "en": "Victoria",
+    "fr": "Victoria",
+    "nearby": false
+  },
+  "whitby": {
+    "id": "on-119",
+    "en": "Whitby",
+    "fr": "Whitby",
+    "nearby": false
+  },
+  "whitehorse": {
+    "id": "yt-16",
+    "en": "Whitehorse",
+    "fr": "Whitehorse",
+    "nearby": false
+  },
+  "windsor": {
+    "id": "on-94",
+    "en": "Windsor",
+    "fr": "Windsor",
+    "nearby": false
+  },
+  "winnipeg": {
+    "id": "mb-38",
+    "en": "Winnipeg",
+    "fr": "Winnipeg",
+    "nearby": false
+  },
+  "yellowknife": {
+    "id": "nt-24",
+    "en": "Yellowknife",
+    "fr": "Yellowknife",
+    "nearby": false
+  }
+}

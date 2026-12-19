@@ -1,0 +1,110 @@
+[
+  {
+    "make": "Toro",
+    "name": "Power Clear e21",
+    "code": "39901",
+    "width": 21,
+    "stages": 1,
+    "source": "e21",
+    "en": [
+      "One 7.5 Ah battery and one charger",
+      "Short, smooth paved driveways with a tight storage space.",
+      "Ask for a demonstration if the plow leaves a dense ridge across the full entrance."
+    ],
+    "fr": [
+      "Une batterie de 7,5 Ah et un chargeur",
+      "Entrée asphaltée courte et espace de rangement restreint.",
+      "Demandez un essai si la charrue laisse un banc compact sur toute la largeur de l’entrée."
+    ]
+  },
+  {
+    "make": "Toro",
+    "name": "Power Max e26",
+    "code": "39926",
+    "width": 26,
+    "stages": 2,
+    "source": "e26",
+    "en": [
+      "Two 7.5 Ah batteries and two chargers",
+      "A longer driveway where you want a separate impeller and battery power.",
+      "Allow room for both chargers. Time a full route including the sidewalk before budgeting for spare batteries."
+    ],
+    "fr": [
+      "Deux batteries de 7,5 Ah et deux chargeurs",
+      "Entrée plus longue où une turbine distincte et une alimentation à batterie sont souhaitées.",
+      "Prévoyez de la place pour les deux chargeurs. Chronométrez le parcours complet, trottoir compris, avant d’acheter des batteries de réserve."
+    ]
+  },
+  {
+    "make": "EGO",
+    "name": "POWER+",
+    "code": "SNT2807",
+    "width": 28,
+    "stages": 2,
+    "source": "ego",
+    "en": [
+      "Two 12 Ah batteries and a dual-port charger",
+      "Broad, open passes where you want to stay on a battery platform.",
+      "Price a replacement pair of packs and check the kit code. The bare machine has a different cost."
+    ],
+    "fr": [
+      "Deux batteries de 12 Ah et un chargeur à deux ports",
+      "Longues bandes dégagées, pour qui souhaite un modèle à batterie.",
+      "Vérifiez le code de l’ensemble et le prix de deux batteries de rechange. Distinguez l’ensemble de la machine seule."
+    ]
+  },
+  {
+    "make": "Ariens",
+    "name": "Deluxe 28 SHO",
+    "code": "921072",
+    "width": 28,
+    "stages": 2,
+    "source": "ariens",
+    "en": [
+      "301 cc gas engine",
+      "A wide driveway with repeated passes after heavier snowfall.",
+      "Check the turning room beside a parked vehicle and get a seasonal service estimate."
+    ],
+    "fr": [
+      "Moteur à essence de 301 cm³",
+      "Grande entrée à dégager en plusieurs passages après une forte chute.",
+      "Vérifiez le rayon de braquage près d’un véhicule stationné et demandez une estimation des frais d’entretien."
+    ]
+  },
+  {
+    "make": "Cub Cadet",
+    "name": "3X 30 HD IntelliPOWER",
+    "code": "31AH5LVZB10",
+    "width": 30,
+    "stages": 3,
+    "source": "cub",
+    "en": [
+      "Gas engine and an induction accelerator",
+      "An entrance that regularly fills with packed snow from the street plow.",
+      "Compare it against a two-stage machine on a similar bank. Ask the shop which accelerator parts it stocks."
+    ],
+    "fr": [
+      "Moteur à essence et accélérateur à induction",
+      "Entrée souvent obstruée par un banc de neige compactée après le passage de la charrue.",
+      "Comparez-la à une machine à deux phases sur un banc semblable. Vérifiez la disponibilité des pièces de l’accélérateur."
+    ]
+  },
+  {
+    "make": "Honda",
+    "name": "Track Drive ES",
+    "code": "HSS1332CTDQ",
+    "width": 32,
+    "stages": 2,
+    "source": "honda",
+    "en": [
+      "Gas engine, tracks and electric start",
+      "Long, open runs where a tracked machine is worth trying.",
+      "Check the full width at the garage door and practise a turn before choosing the largest intake."
+    ],
+    "fr": [
+      "Moteur à essence, chenilles et démarrage électrique",
+      "Longs parcours dégagés où une machine à chenilles mérite un essai.",
+      "Mesurez la largeur hors tout à la porte du garage et essayez un virage avant de retenir la plus grande largeur."
+    ]
+  }
+]

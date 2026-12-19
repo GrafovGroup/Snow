@@ -16,7 +16,7 @@ AddCharset UTF-8 .html .xml .txt .webmanifest
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'__FORMS__; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'__FORMS__"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://geo.weather.gc.ca; connect-src 'self'__FORMS__ https://api.weather.gc.ca https://geo.weather.gc.ca; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'__FORMS__"
   __STAGE__
   <FilesMatch "\.(?:woff2|avif|webp|png|jpe?g|ico|svg|css|js)$">
     Header set Cache-Control "public, max-age=86400"

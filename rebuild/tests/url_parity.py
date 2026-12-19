@@ -41,10 +41,10 @@ def metadata(public, pages):
     assert 'X-Robots-Tag' not in seo.htaccess()
     installed = {'/' + f.parent.relative_to(public).as_posix() if f.parent != public else '/'
                  for f in public.rglob('index.html')}
-    assert installed == set(pages) and len(pages) == 3809, installed ^ set(pages)
+    assert installed == set(pages) | {'/tools','/fr/outils'} and len(pages) == 3809, installed ^ set(pages)
     excluded = {path for path, row in pages.items() if row['noindex'] == 'True'}
     assert excluded == {'/cabinet', '/fr/cabinet', '/marketplace', '/fr/marche'}
-    assert new == Counter(APEX + path for path in pages if path not in excluded)
+    assert new == Counter(APEX + path for path in installed if path not in excluded)
     assert old.keys() <= new.keys()
     assert {APEX + p for p, row in pages.items() if row['in_sitemap'] == 'True'} == old.keys()
     reciprocal = 0

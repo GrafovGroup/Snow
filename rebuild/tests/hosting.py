@@ -41,6 +41,8 @@ def check(path,code=200,to=None,host='snow.ca',plain=False):
                 assert 'frame-ancestors' in csp,(path,'CSP')
                 for directive in ('form-action','connect-src'):
                     sources = "'self'" if args.staging else "'self' https://formspree.io"
+                    if directive == 'connect-src':
+                        sources += ' https://api.weather.gc.ca https://geo.weather.gc.ca'
                     assert directive+' '+sources in [d.strip() for d in csp.split(';')],(path,directive,csp)
     finally:
         c.close()
@@ -50,7 +52,9 @@ if __name__=='__main__':
     paths=['/','/fr','/services','/cities','/fr/villes','/cities/toronto','/montreal/snow-removal','/fr/montreal/deneigement',
            '/fr/equipement/location/bobcat','/tenders/on','/toronto/snow-forecast','/supplies','/insurance','/equipment/rentals',
            '/resources/guides/roof-snow-load','/crew','/marketplace','/fr/cabinet','/contact','/fr/contact','/quote?product=Plow',
-           '/fr/soumission','/privacy','/terms','/robots.txt','/llms.txt','/fr/llms.txt','/sitemap.xml','/assets/logo.svg',
+           '/fr/soumission','/tools','/fr/outils','/assets/tools.js','/assets/tools.css','/assets/editorial.css',
+           '/assets/weather-data.js','/assets/weather.js','/assets/weather.css','/assets/weather-map.svg','/assets/polar-640.webp','/assets/polar-1024.webp',
+           '/weather-stations.json','/resources/guides/best-snow-blower','/resources/guides/best-snow-blower-2026','/privacy','/terms','/robots.txt','/llms.txt','/fr/llms.txt','/sitemap.xml','/assets/logo.svg',
            '/assets/mark.svg','/assets/reverse.svg','/assets/site.css','/assets/site.js','/assets/interior.js','/assets/interior.css',
            '/assets/geist.woff2','/assets/polar.webp','/favicon.ico','/apple-touch-icon.png','/manifest.webmanifest',
            '/images/hero/service-commercial.webp']

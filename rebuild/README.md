@@ -19,11 +19,21 @@ Open the [English homepage](http://127.0.0.1:8798/), [French homepage](http://12
 
 ## Editing
 
-- [Templates](templates.py) handle home, site navigation, contact and quote requests. [Interior pages](pages.py) render the other 3,803 pages from the [archive](../archive/content/README.md), [topic copy](content/topics.json), [guide copy](content/guides.json) and [local forecasts](content/weather-links.json).
+- [Templates](templates.py) handle home, site navigation, contact and quote requests. [Interior pages](pages.py) render the other 3,805 pages from the [archive](../archive/content/README.md), [topic copy](content/topics.json), [guide copy](content/guides.json) and [local forecasts](content/weather-links.json).
 - [Polar](ice-crystal/01-polar/) is the chosen logo. Its outlined SVGs work without a font installation. The [hero](assets/polar.webp) is an AI-generated illustration of a plow working at dusk. It does not document an operator or an actual vehicle in the fleet. The remaining photos come from the prior website.
 - [Search and release logic](seo.py) generates canonical links, bilingual alternates, social previews, breadcrumbs, structured answers, sitemaps and [routing](server/htaccess). Advance `RELEASE_TIME` for each new deployment to avoid stale compressed files.
-- All 3,809 paths are retained. Each of the 365 verified language pairs links both ways. For content available in one language, the switch leads to an appropriate directory. The sitemap contains 3,805 pages. Account and marketplace entrances in both languages remain excluded.
+- All 3,809 paths are retained. The two new pages are [Tools](https://snow.ca/tools) and [Outils](https://snow.ca/fr/outils). Each of the 366 verified language pairs links both ways. For content available in one language, the switch leads to an appropriate directory. The sitemap contains 3,807 pages. Account and marketplace entrances in both languages remain excluded.
 - Weather links open the [English](https://weather.gc.ca/canada_e.html) and [French](https://meteo.gc.ca/canada_f.html) Environment Canada forecasts. Regional tender directories point to purchasing portals. Verify current offers, prices and deadlines at the source. No snapshots are presented as live feeds. The account, apparel and marketplace pages take expressions of interest. The earlier dated legal text is identified separately from the current data handling notice and needs owner review.
+
+## Content and tools
+
+The [guide renderer](editorial.py) uses [dated source records](content/editorial-sources.json) and [Canadian model specifications](content/snow-blowers.json). Check equipment configurations before changing model codes, kit contents or dates. The comparison distinguishes manufacturer information from firsthand testing. Informational categories use CollectionPage. The 18 guides link to published sources and applicable services. The [city references](municipal.py) and [station normals](content/snowfall.json) cover ten markets. The observation periods vary by station.
+
+[Planning tools](planning.py) use customer-supplied figures. The seasonal comparison assumes the same scope and no cap on visits. Packaged quantities round up. The cost per tonne uses actual delivered weight. The selector gives a machine class. Bid references, dates and optional links stay in the browser until removed. The calendar export marks a date with a one-day reminder. Confirm deadlines and addenda at the portal.
+
+[Weather](weather.py) matches postal prefixes locally using a [GeoNames Canada extract](https://download.geonames.org/export/zip/CA.zip) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Eleven city pages identify a nearby forecast area. Data Source: Environment and Climate Change Canada, [MSC open data licence](https://eccc-msc.github.io/open-data/en/licence/). The public-domain [Natural Earth](https://www.naturalearthdata.com/) basemap supplies regional outlines. Weather requires PHP with HTTPS for the five-minute server cache. The browser can also request GeoMet data directly. Notifications check for warnings only while the tab runs. WeatherCAN is linked for ongoing coverage.
+
+Two PHP endpoints are included. Enable PHP for this host before deployment. Use a supported PHP version with cURL and writable private storage. The weather endpoint accepts an allowlisted city. The counter endpoint accepts only enumerated labels and canonical paths. The static preview intentionally disables both endpoints.
 
 ## Quote requests, messages and signups
 
@@ -35,6 +45,12 @@ All ten English and French forms use the [Snow.ca Formspree workflow](https://fo
 
 Production allows Formspree in both the form and connection policies. The legacy POST paths `/api/quote`, `/api/contact` and `/api/notify` issue a 307 to the same endpoint, dropping URL parameters. The old PHP receiver is retired. New submissions go directly to Formspree. Keep customer data, credentials, private keys and hosting backups out of Git and release archives.
 
+## Measurement
+
+The site counts page views, search referrals, tool use, phone and email taps and form events. The daily UTC files in the private account folder `snow-counts` group data by path, language, viewport class, topic and event. Search referrals are a subset of views stored separately. Add the search and view counts for the total. Exclude test leads. Track qualification, quotations, closed sales and revenue against each actual request offline. A phone tap does not establish a connected call. These aggregates do not identify people or infer sales.
+
+Review Google and Bing coverage, guide queries and AI citations separately every week. Compare similar storm periods. A successful sitemap submission confirms receipt only.
+
 ## Additional checks
 
 ```sh
@@ -42,13 +58,16 @@ python3 tools/verify.py
 python3 rebuild/tests/routes.py --apache
 python3 rebuild/tests/url_parity.py --apache
 node rebuild/tests/interactions.cjs --proofs
+node rebuild/tests/planning.cjs
+python3 rebuild/tests/weather_checks.py --php php
+python3 rebuild/tests/metrics.py --php php
 ```
 
 The route fixture needs Apache 2.4 and OpenSSL. Browser tests use Node, Playwright and Chrome. Use `CHROME_PATH` to specify an executable. All form submissions in the test suite are intercepted locally. The `--proofs` switch refreshes the preview images. Use `--forms-only` to skip the layout checks. A live submission creates a real Formspree record and email.
 
 ## Search continuity
 
-The [URL comparison](tests/url_parity.py) checks all 10,710 original requests against the release. It verifies page canonicals, language and crawler directives, quote parameters, redirects and media. Run it without `--apache` for the inventory check alone. The [sitemap](https://snow.ca/sitemap.xml) retains the original 2,972 distinct addresses, lists 833 additional indexable pages and omits the four existing noindex entrances. The duplicate French homepage listing has been removed.
+The [URL comparison](tests/url_parity.py) checks all 10,710 original requests against the release. It verifies page canonicals, language and crawler directives, quote parameters, redirects and media. Run it without `--apache` for the inventory check alone. The [sitemap](https://snow.ca/sitemap.xml) retains the original 2,972 distinct addresses, lists 835 additional indexable pages and omits the four existing noindex entrances. The duplicate French homepage listing has been removed.
 
 Use the HTTPS property `https://snow.ca/` in [Google Search Console](https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fsnow.ca%2F) and [Bing Webmaster Tools](https://www.bing.com/webmasters/sitemaps?siteUrl=https://snow.ca/). Preserve both the Google HTML verification file and `BingSiteAuth.xml` in the WHC document root. They are separate from the release ZIP. On a new host restore them from the deployment backup or obtain them from the corresponding account. Leave earlier verification tags and DNS records in place.
 

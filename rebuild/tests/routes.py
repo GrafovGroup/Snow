@@ -21,7 +21,7 @@ import seo
 def check_pages(public=None):
     """Check against metadata defaults or read-only HTML from a completed build."""
     titles, descriptions, images = set(), set(), set()
-    assert len(seo.PAGES) == 3809 and len(seo.INDEXABLE) == 3805
+    assert len(seo.PAGES) == 3811 and len(seo.INDEXABLE) == 3807
     assert set(seo.TOPICS) == set(seo.TOPIC_SLUGS)
     for path in seo.PAGES:
         if public:
@@ -47,7 +47,7 @@ def check_pages(public=None):
         assert image.netloc == 'snow.ca' and image.scheme == 'https'
         images.add(image.path)
         graph = json.loads(re.search(r'<script type="application/ld\+json">(.+?)</script>', head)[1])['@graph']
-        web = next(n for n in graph if n['@type'] == 'WebPage')
+        web = next(n for n in graph if n['@type'] in ('WebPage', 'CollectionPage'))
         assert web['url'] == seo.BASE + path and web['image'] == image.geturl()
         org = next(n for n in graph if n['@type'] == 'Organization')
         assert org['email'] == org['contactPoint']['email'] == 'info@snow.ca'
@@ -70,7 +70,9 @@ def fixture(public):
     resources = ['apple-touch-icon.png', 'icon.svg', 'favicon.ico', 'og-default.webp',
                  'assets/site.css', 'assets/site.js', 'assets/logo.svg', 'assets/interior.css',
                  'assets/interior.js', 'assets/mark.svg', 'assets/reverse.svg', 'assets/geist.woff2',
-                 'assets/mono.woff2']
+                 'assets/mono.woff2', 'metrics.php', 'weather.php', 'weather-stations.json',
+                 'assets/weather.js', 'assets/weather.css', 'assets/weather-map.svg', 'assets/weather-data.js','assets/editorial.css',
+                 'assets/tools.js','assets/tools.css','assets/polar-640.webp','assets/polar-1024.webp']
     resources.extend(p[1:] for p in seo._SIZES if p.startswith('/images/'))
     resources.extend(p[1:] for p in seo.MEDIA_ALIASES.values())
     for name in resources:
@@ -102,7 +104,7 @@ def check_release(public):
         assert a.namelist() == b.namelist()
         assert [k for k in a.namelist() if a.getinfo(k).CRC != b.getinfo(k).CRC] == ['.htaccess']
         assert not any(k.startswith(('/', '_next/')) for k in b.namelist())
-        assert not any(k.endswith(('.ini', '.php')) for k in b.namelist())
+        assert {k for k in b.namelist() if k.endswith(('.ini', '.php'))} == {'metrics.php', 'weather.php'}
         assert b'formspree.io' not in a.read('.htaccess')
         assert b'https://formspree.io/f/xqpbdvav' in b.read('.htaccess')
     print('Sitemap, discovery guides and all three WHC archive formats passed')
@@ -172,6 +174,8 @@ def check_apache(public):
             csp = reply.getheader('Content-Security-Policy', '')
             allowed = "'self'" if staging else "'self' https://formspree.io"
             for directive in ('form-action', 'connect-src'):
+                if directive == 'connect-src':
+                    allowed += ' https://api.weather.gc.ca https://geo.weather.gc.ca'
                 assert directive + ' ' + allowed in [d.strip() for d in csp.split(';')], (path, csp)
             if location:
                 origin = f'http://127.0.0.1:{conn.port}' if staging else seo.BASE

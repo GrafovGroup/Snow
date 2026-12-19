@@ -1,0 +1,100 @@
+{
+  "e21": {
+    "url": "https://www.toro.com/en-ca/product/39901",
+    "checked": "2026-12-19",
+    "title": "Toro Canada · Power Clear e21 39901"
+  },
+  "e26": {
+    "url": "https://www.toro.com/en-CA/product/39926",
+    "checked": "2026-12-19",
+    "title": "Toro Canada · Power Max e26 39926"
+  },
+  "ego": {
+    "url": "https://egopowerplus.com/two-stage-28-inch-deluxe-snow-blower-snt2807/",
+    "checked": "2026-12-19",
+    "title": "EGO · POWER+ SNT2807"
+  },
+  "honda": {
+    "url": "https://powerequipment.honda.ca/en/snowblowers/dual-stage-snowblowers/models?trim=hss1332tcd_10139",
+    "checked": "2026-12-19",
+    "title": "Honda Canada · HSS1332CTDQ"
+  },
+  "ariens": {
+    "url": "https://arns.ca/products/ariens-921072-deluxe-28-sho",
+    "checked": "2026-12-19",
+    "title": "ARNS Equipment · Ariens 921072"
+  },
+  "cub": {
+    "url": "https://www.cubcadet.ca/en/all-snow-blowers/3x-30-hd-intellipower-snow-blower/31AH5LVZB10.html",
+    "checked": "2026-12-19",
+    "title": "Cub Cadet Canada · 3X 30 HD 31AH5LVZB10"
+  },
+  "toroparts": {
+    "url": "https://www.toro.com/en-ca/parts/partdetails?id=54362",
+    "checked": "2026-12-19",
+    "title": "Toro Canada · e26 serial ranges and parts",
+    "fr": "Toro Canada · Pièces de la e26 selon le numéro de série"
+  },
+  "egowarranty": {
+    "url": "https://egopowerplus.com/warranty-policy",
+    "checked": "2026-12-19",
+    "title": "EGO · Warranty policy for Canada and the US",
+    "fr": "EGO · Garantie pour le Canada et les États-Unis"
+  },
+  "stages": {
+    "url": "https://www.cubcadet.ca/en/knowledge-the-ultimate-snow-blower-buying-guide.html",
+    "checked": "2026-12-19",
+    "title": "Cub Cadet Canada · Snow blower stages and surfaces",
+    "fr": "Cub Cadet Canada · Phases et types de surfaces"
+  },
+  "salt": {
+    "url": "https://www.canada.ca/en/environment-climate-change/services/pollutants/road-salts/overview.html",
+    "checked": "2026-12-19",
+    "title": "Environment and Climate Change Canada · Road salts"
+  },
+  "contract": {
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/housing-renovation/landscaping-exterior/tips/snow-removal",
+    "checked": "2026-12-19",
+    "title": "Office de la protection du consommateur du Québec · Hiring a snow removal company"
+  },
+  "scoop": {
+    "url": "https://www.ccohs.ca/oshanswers/ergonomics/snow_shovelling.html",
+    "checked": "2026-12-19",
+    "title": "Canadian Centre for Occupational Health and Safety · Shovel selection"
+  },
+  "plow": {
+    "url": "https://westernplows.com/frequently-asked-questions/",
+    "checked": "2026-12-19",
+    "title": "Western · Matching a plow to a vehicle"
+  },
+  "roof": {
+    "url": "https://www.gov.nl.ca/gs/ohs/safety-info/si-snow-removal/",
+    "checked": "2026-12-19",
+    "title": "Newfoundland and Labrador · Roof snow removal"
+  },
+  "recall": {
+    "url": "https://recalls-rappels.canada.ca/en",
+    "checked": "2026-12-19",
+    "title": "Government of Canada · Search recalls and safety alerts"
+  },
+  "frrecall": {
+    "url": "https://recalls-rappels.canada.ca/fr",
+    "checked": "2026-12-19",
+    "title": "Gouvernement du Canada · Rappels et avis de sécurité"
+  },
+  "frsalt": {
+    "url": "https://www.canada.ca/fr/environnement-changement-climatique/services/polluants/sels-voirie/apercu.html",
+    "checked": "2026-12-19",
+    "title": "Environnement et Changement climatique Canada · Sels de voirie"
+  },
+  "frcontract": {
+    "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/habitation-renovation/amenagement-exterieur/conseils/deneigeur",
+    "checked": "2026-12-19",
+    "title": "Office de la protection du consommateur du Québec · Avant d’engager un déneigeur"
+  },
+  "frscoop": {
+    "url": "https://www.cchst.ca/oshanswers/ergonomics/snow_shovelling.html",
+    "checked": "2026-12-19",
+    "title": "Centre canadien d’hygiène et de sécurité au travail · Pelletage"
+  }
+}

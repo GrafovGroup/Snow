@@ -27,7 +27,7 @@ EMAIL = 'info@snow.ca'
 FORMSPREE = 'https://formspree.io/f/xqpbdvav'
 # Advance this timestamp for each release. Repeated builds of a given
 # release use identical ZIP file times and therefore identical bytes.
-RELEASE_TIME = (2026, 12, 19, 18, 10, 0)
+RELEASE_TIME = (2026, 12, 19, 20, 30, 0)
 # The English and French guides were rewritten for this edition.
 GUIDES_REVISED = '2026-12-19'
 
@@ -46,6 +46,16 @@ def _fr(path):
 
 
 PAGES = {r['path']: r for r in _csv('pages')}
+NEW_PAGES = {
+    '/tools': ('Snow removal calculators and equipment selector', 'Compare seasonal snow removal quotes, choose a snow blower, calculate salt delivery costs and check contractor directories.'),
+    '/fr/outils': ('Calculateurs de déneigement et choix de souffleuse', 'Comparez les contrats de déneigement, choisissez une souffleuse, calculez le prix du sel livré et consultez les répertoires municipaux.'),
+}
+for path, (title, summary) in NEW_PAGES.items():
+    PAGES[path] = dict(path=path, title=title+' | Snow.ca', description=summary, h1=title,
+                       section='Planning tools', lang='fr-CA' if _fr(path) else 'en-CA',
+                       en_ca=BASE+'/tools', fr_ca=BASE+'/fr/outils', noindex='False',
+                       robots=PAGES['/resources']['robots'], post_date='',
+                       og_image=BASE+'/images/hero/cost-hub.webp')
 INDEXABLE = frozenset(p for p, r in PAGES.items() if r['noindex'] == 'False')
 GUIDES = json.loads((HERE / 'content/guides.json').read_text(encoding='utf-8'))
 CITIES = _data('cities')
@@ -307,6 +317,7 @@ _LABELS = {
     '/technology/dispatch': ('Dispatch planning', 'Planification des opérations'),
     '/technology/cabinet': ('Operator accounts', 'Comptes des opérateurs'),
     '/technology/weather-intelligence': ('Weather', 'Météo'),
+    '/tools': ('Planning tools', 'Outils de planification'),
     '/tenders': ('Tenders', 'Appels d’offres'),
 }
 
@@ -543,7 +554,7 @@ def _graph(page, title, description, image):
     elif section in ('National equipment', 'National supplies'):
         # The old AggregateOffers disagreed with displayed prices on six
         # product pages. No current offer is inferred from informational copy.
-        entity = {'@type': 'Product', 'category': trail[-2][1]}
+        web['@type'] = 'CollectionPage'
     if entity:
         web['mainEntity'] = {'@id': url + '#' + entity['@type'].lower()}
         graph.append({**entity, **web['mainEntity'], 'name': title.removesuffix(' | Snow.ca'),
@@ -597,18 +608,31 @@ def head(page):
     for key, value in meta.items():
         attr = 'property' if key.startswith(('og:', 'article:')) else 'name'
         tags.append(f'<meta {attr}="{key}" content="{escape(str(value))}">')
+    weather = path in ('/', '/fr', '/quote', '/fr/soumission', '/technology/weather-intelligence',
+                       '/fr/technologie/intelligence-meteo') or row['section'] in ('City weather', 'City hubs')
     tags.extend([
         '<link rel="icon" type="image/svg+xml" href="/icon.svg">',
         '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">',
         '<link rel="manifest" href="/manifest.webmanifest">',
         '<link rel="stylesheet" href="/assets/site.css">',
         '<link rel="stylesheet" href="/assets/interior.css">',
+        '<link rel="stylesheet" href="/assets/tools.css">',
+    ])
+    if path in GUIDES:
+        tags.append('<link rel="stylesheet" href="/assets/editorial.css">')
+    if weather:
+        tags.extend(['<link rel="stylesheet" href="/assets/weather.css">',
+                     '<script defer src="/assets/weather-data.js"></script>',
+                     '<script defer src="/assets/weather.js"></script>'])
+    tags.extend([
+        '<script defer src="/assets/tools.js"></script>',
         '<script defer src="/assets/site.js"></script>',
         '<script defer src="/assets/interior.js"></script>',
     ])
     data = json.dumps(_graph(page, title, description, image), ensure_ascii=False, separators=(',', ':'))
     tags.append('<script type="application/ld+json">' + data.replace('<', '\\u003c') + '</script>')
-    return '\n'.join(tags)
+    # Version client assets together to avoid a stale script controlling a new form.
+    return re.sub(r'(/assets/[a-z.-]+\.(?:css|js))"', r'\1?v=261219c"', '\n'.join(tags))
 
 
 def _repair_rules():
@@ -675,13 +699,17 @@ def _guide(fr=False):
               'Confirm pricing and availability before booking.'),
              '', '## Répertoires' if fr else '## Directories', '']
     for path in ['/', '/services', '/cities', '/equipment', '/equipment/rentals', '/supplies', '/insurance',
-                 '/technology/weather-intelligence', '/tenders', '/resources', '/about', '/contact', '/quote']:
+                 '/technology/weather-intelligence', '/tenders', '/tools', '/resources', '/about', '/contact', '/quote']:
         target = PAIRS[path] if fr else path
         lines.append(f'- [{_label(target)}]({BASE}{target})')
     lines.extend(['', '## Services', ''])
     for topic, routes in NATIONAL.items():
         if routes[0].startswith('/services/'):
             lines.append(f'- [{TOPICS[topic][fr]}]({BASE}{routes[fr]})')
+    lines.extend(['', '## Guides', ''])
+    for path in sorted(GUIDES):
+        if fr == _fr(path):
+            lines.append(f'- [{_label(path)}]({BASE}{path})')
     lines.extend(['', '## Contact', '', '- ' + PHONE_DISPLAY, '- ' + EMAIL, '',
                   f'- [English]({BASE}/llms.txt)', f'- [Français]({BASE}/fr/llms.txt)',
                   f'- [Sitemap]({BASE}/sitemap.xml)', ''])
@@ -716,6 +744,9 @@ def package(out):
                 'og-default.webp', '.htaccess', 'assets/site.css', 'assets/site.js',
                 'assets/logo.svg', 'assets/interior.css', 'assets/interior.js', 'assets/mark.svg',
                 'assets/reverse.svg', 'assets/geist.woff2', 'assets/mono.woff2'}
+    required.update({'metrics.php', 'weather.php', 'weather-stations.json', 'assets/tools.js', 'assets/tools.css',
+                     'assets/editorial.css', 'assets/weather-data.js', 'assets/weather.js', 'assets/weather.css', 'assets/weather-map.svg',
+                     'assets/polar-640.webp', 'assets/polar-1024.webp'})
     required.update((p[1:] + '/' if p != '/' else '') + 'index.html' for p in PAGES)
     required.update(p[1:] for p in _SIZES if p.startswith('/images/'))
     required.update(dest[1:] for dest in MEDIA_ALIASES.values())

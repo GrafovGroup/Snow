@@ -63,6 +63,9 @@ def original_inventory():
             raise ValueError(f'Ambiguous translation in archived inventory: {en} and {path}')
         pairs[path] = en
         pairs[en] = path
+    for path, other in [('/tools', '/fr/outils'), ('/fr/outils', '/tools')]:
+        records[path] = dict(records['/fr/ressources' if french(path) else '/resources'], path=path)
+        pairs[path] = other
     return records, pairs
 
 
@@ -161,7 +164,9 @@ class Document(HTMLParser):
         if self.in_form and tag in ('input', 'select', 'textarea', 'button') and a.get('name'):
             self.forms[-1][1][a['name']] = a
         if tag == 'details' and self.in_main:
-            self.details.append([[], [], False, False])
+            # Optional quote fields are a separate disclosure, outside the Q&A.
+            optional = self.in_form and 'quote-more' in a.get('class', '').split()
+            self.details.append([[], [], False, optional])
         # The disclosure on each privacy page contains an entire archived
         # policy article. It is separate from the question/answer sections.
         if tag == 'article' and self.details and self.path in ('/privacy', '/fr/confidentialite'):
@@ -234,8 +239,9 @@ def audit_graph(doc):
     nodes = {n['@type']: n for n in doc.nodes}
     doc.stats.update(nodes.keys())
     check(len(nodes) == len(doc.nodes), 'duplicate top-level schema type')
-    check({'WebSite', 'WebPage', 'Organization'} <= nodes.keys(), 'incomplete page graph')
-    page = nodes.get('WebPage', {})
+    page_type = 'CollectionPage' if 'CollectionPage' in nodes else 'WebPage'
+    check({'WebSite', page_type, 'Organization'} <= nodes.keys(), 'incomplete page graph')
+    page = nodes.get(page_type, {})
     check(page.get('inLanguage') == doc.lang and page.get('url') == ORIGIN + path, 'WebPage language or URL')
     check(page.get('name') == doc.title and page.get('description') == doc.meta.get('description'), 'WebPage text vs head')
     check(page.get('image') == doc.meta.get('og:image'), 'WebPage image vs social image')
@@ -279,6 +285,9 @@ def audit_forms(doc):
     for attrs, controls in doc.forms:
         method = attrs.get('method', 'get').lower()
         action = attrs.get('action', '')
+        if attrs.get('data-local') in ('cost', 'blower', 'salt', 'tender'):
+            doc.check(not controls and not action and method == 'get' and 'hidden' in attrs, 'local tool can leak inputs')
+            continue
         if method == 'get':
             doc.check(action == ('/fr/villes' if french(doc.path) else '/cities'), 'incorrect search action')
             doc.references.add(action)
@@ -414,7 +423,7 @@ def run(root, workers):
         if not file.is_file():
             continue
         check(file.stat().st_size > 0, name, 'empty file')
-        check(file.suffix.lower() not in ('.php', '.ini'), name, 'unexpected local server code or configuration')
+        check(name in ('/metrics.php', '/weather.php') or file.suffix.lower() not in ('.php', '.ini'), name, 'unexpected local server code or configuration')
         files.add(name)
         if file.name == 'index.html' or name == '/404.html':
             entries[name.removesuffix('/index.html') or '/'] = file
@@ -485,6 +494,8 @@ def run(root, workers):
         check(meta.get('robots') == row['robots'], path, 'robots directive changed')
         check(meta.get('google-site-verification') == verification, path, 'verification tag changed')
         check(meta.get('og:type') == ('article' if row['section'] == 'Articles' else 'website'), path, 'Open Graph type')
+        check(bool(page.stats['CollectionPage']) == (row['section'] in ('National equipment','National supplies')), path, 'collection schema')
+        check(page.stats['Product'] == 0, path, 'unsupported product schema')
         check(bool(page.stats['Article']) == (row['section'] == 'Articles'), path, 'Article schema coverage')
         check(page.alts == alternates(path, pairs), path, 'missing or wrong hreflang')
         if path in pairs:
@@ -535,7 +546,7 @@ def run(root, workers):
     print(f'{len(distances):,} pages reached via HTML links, {len(mono):,} in their own language. '
           f'English and French maximum depths: ' + ', '.join(str(max(crawl([p], links, True).values())) for p in HOMES) + '.')
     print(f'{totals["answers"]:,} FAQ pairs on {totals["FAQPage"]:,} pages. '
-          f'{totals["Article"]:,} articles, {totals["Service"]:,} services, {totals["Product"]:,} products.')
+          f'{totals["Article"]:,} articles, {totals["Service"]:,} services, {totals["Product"]:,} products, {totals["CollectionPage"]:,} collections.')
     print(f'{totals["quote_forms"]} quote, {totals["contact_forms"]} contact, {totals["notify_forms"]} signup forms.')
     for (key, _), paths in duplicates.items():
         if len(paths) > 1:

@@ -7,6 +7,8 @@ from pathlib import Path
 from functools import lru_cache
 import seo
 import templates
+import planning
+import weather
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE/'out'/'public'
@@ -20,6 +22,10 @@ def load(name):
 
 
 def assets():
+    OUT.mkdir(parents=True, exist_ok=True)
+    weather.build(OUT)
+    metrics = (HERE/'server/metrics.php').read_text(encoding='utf-8')
+    (OUT/'metrics.php').write_text(metrics.replace('__TOPICS__', ','.join(seo.TOPICS)), encoding='utf-8')
     dst = OUT/'assets'
     dst.mkdir(parents=True, exist_ok=True)
     for asset in (HERE/'assets').iterdir():
@@ -39,7 +45,7 @@ def assets():
 
 def build(args):
     index = load('page-index.json')
-    assert set(index) == set(seo.PAGES)
+    assert set(index) == set(seo.PAGES) - set(seo.NEW_PAGES)
     if not (args.assets or args.sample) and OUT.exists():
         if OUT.is_symlink() or OUT.resolve() != OUT:
             sys.exit("Unexpected output path")
@@ -47,10 +53,13 @@ def build(args):
     assets()
     if args.assets:
         return
-    requested = args.sample or index
+    requested = args.sample or seo.PAGES
     for path in requested:
-        ref = index[path]
-        page = dict(load(ref['file'])[ref['index']])
+        if path in seo.NEW_PAGES:
+            page = {'path': path, 'language': 'fr' if seo._fr(path) else 'en'}
+        else:
+            ref = index[path]
+            page = dict(load(ref['file'])[ref['index']])
         assert page['path'] == path
         if path in templates.CUSTOM:
             body = templates.CUSTOM[path](page)
@@ -59,7 +68,7 @@ def build(args):
             body = pages.render(page)
         if '<notify-form></notify-form>' in body:
             body = body.replace('<notify-form></notify-form>',templates.notify(page))
-        doc = templates.shell(page, body)
+        doc = templates.shell(page, planning.fill(page, body))
         dest = OUT/path.lstrip('/')/'index.html'
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(doc, encoding='utf-8')

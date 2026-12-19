@@ -1,0 +1,62 @@
+{
+  "toronto": {
+    "station": "Toronto",
+    "period": "1981–2010",
+    "cm": 121.5,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?climate_id=6158350&dispBack=0&searchMethod=contains&searchType=stnName&txtStationName=toronto"
+  },
+  "montreal": {
+    "station": "Montréal Trudeau (Airport)",
+    "period": "1991–2020",
+    "cm": 216.6,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=7025251&dispBack=0&searchMethod=contains&searchType=stnName_1991&txtStationName_1991=montreal"
+  },
+  "quebec": {
+    "station": "Québec/Jean Lesage Intl A",
+    "period": "1981–2010",
+    "cm": 303.4,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?climate_id=7016294&dispBack=0&searchMethod=contains&searchType=stnName&txtStationName=quebec"
+  },
+  "calgary": {
+    "station": "Calgary (Airport)",
+    "period": "1991–2020",
+    "cm": 138.7,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=3031092&dispBack=0&searchMethod=contains&searchType=stnName_1991&txtStationName_1991=calgary"
+  },
+  "edmonton": {
+    "station": "Edmonton (City)",
+    "period": "1991–2020",
+    "cm": 123.9,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=3012209&dispBack=0&searchMethod=contains&searchType=stnName_1991&txtStationName_1991=edmonton"
+  },
+  "ottawa": {
+    "station": "Ottawa (City)",
+    "period": "1991–2020",
+    "cm": 184.5,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=6105976&dispBack=0&searchMethod=contains&searchType=stnName_1991&txtStationName_1991=ottawa"
+  },
+  "mississauga": {
+    "station": "Toronto Pearson (Airport)",
+    "period": "1991–2020",
+    "cm": 114.5,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=6158733&dispBack=0&searchMethod=contains&searchType=stnName_1991&txtStationName_1991=toronto"
+  },
+  "winnipeg": {
+    "station": "Winnipeg Richardson (Airport)",
+    "period": "1991–2020",
+    "cm": 126.2,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=502S001&dispBack=0&searchMethod=contains&searchType=stnName_1991&txtStationName_1991=winnipeg"
+  },
+  "hamilton": {
+    "station": "Hamilton A",
+    "period": "1981–2010",
+    "cm": 156.5,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?climate_id=6153194&dispBack=0&searchMethod=contains&searchType=stnName&txtStationName=hamilton"
+  },
+  "surrey": {
+    "station": "Surrey Kwantlen Park",
+    "period": "1981–2010",
+    "cm": 40.8,
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?climate_id=1107873&dispBack=0&searchMethod=contains&searchType=stnName&txtStationName=surrey"
+  }
+}
