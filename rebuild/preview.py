@@ -1,4 +1,4 @@
-"""Loopback-only static preview. Never serve PHP, dotfiles, directory listings or leads."""
+"""Loopback-only static preview. Never serve executables, dotfiles, directory listings or leads."""
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit, unquote
 from pathlib import Path
@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent/'out'/'public'
 class Preview(SimpleHTTPRequestHandler):
     def end_headers(self):
         self.send_header('Cache-Control', 'no-store')
+        self.send_header('Content-Security-Policy', "form-action 'self'; connect-src 'self'")
         self.send_header('X-Robots-Tag','noindex, nofollow')
         super().end_headers()
 

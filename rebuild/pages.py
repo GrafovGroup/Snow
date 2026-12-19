@@ -504,12 +504,23 @@ class Interior:
         # between the original platform and the new site's actual form handling.
         privacy = self.en == '/privacy'
         original = self.page['sections']
-        headline = self.t('Earlier privacy policy', 'Politique de confidentialité antérieure')
-        notice = self.t('Snow.ca stores quote requests, contact messages, launch signups and any photos you attach privately in its Canadian WHC hosting account. This website uses no external analytics.',
-                        'Snow.ca conserve les demandes de soumission, les messages, les inscriptions et les photos jointes dans un espace privé de son compte d’hébergement canadien chez WHC. Ce site n’utilise aucun service externe d’analyse d’audience.')
-        legacy = self.t('The text below dates from May 2026. References to earlier hosting providers, platforms and account features describe the previous website. Confirm current availability and service details in your written quote or agreement.',
-                        'Le texte ci-dessous date de mai 2026. Les références aux anciens hébergeurs, aux plateformes et aux fonctions de compte décrivent le site précédent. Confirmez les services et les disponibilités dans votre soumission ou votre entente écrite.')
-        body = self.hero(self.t('Snow.ca', 'Snow.ca'), self.page['heading'], notice if privacy else legacy)
+        if privacy:
+            notice = self.t('Snow.ca uses Formspree to receive quote requests, contact messages and signups for launch notifications.',
+                            'Snow.ca utilise Formspree pour recevoir vos demandes de soumission, vos messages et vos inscriptions aux avis de lancement.')
+            body = self.hero('Snow.ca', self.page['heading'], notice)
+            purpose = self.t('When you submit a form, Formspree receives your contact details and the information you include. Snow.ca uses these details to respond to your request or send the update you asked for.',
+                             'Lorsque vous envoyez un formulaire, Formspree reçoit vos coordonnées et les renseignements que vous fournissez. Snow.ca les utilise pour répondre à votre demande ou vous transmettre l’avis demandé.')
+            processing = self.t('Formspree may process and store this information outside Canada, including in the United States. Please leave out sensitive information such as payment details or access codes.',
+                                'Formspree peut traiter et conserver ces renseignements à l’extérieur du Canada, notamment aux États-Unis. Évitez de fournir des renseignements sensibles comme des données de paiement ou des codes d’accès.')
+            policy = self.link('https://formspree.io/legal/privacy-policy/',
+                               self.t('Read Formspree’s privacy policy', 'Lire la politique de confidentialité de Formspree (en anglais)'))
+            contact = self.link(self.localize('/contact'), self.t('Ask a privacy question', 'Poser une question sur la confidentialité'), 'ip-more', True)
+            body += feature(self.t('How we use your information', 'Utilisation de vos renseignements'),
+                            f'<p>{esc(purpose)}</p><p>{esc(processing)}</p><p>{policy}</p>', contact)
+        else:
+            legacy = self.t('The text below dates from May 2026. References to earlier hosting providers, platforms and account features describe the previous website. Confirm current availability and service details in your written quote or agreement.',
+                            'Le texte ci-dessous date de mai 2026. Les références aux anciens hébergeurs, aux plateformes et aux fonctions de compte décrivent le site précédent. Confirmez les services et les disponibilités dans votre soumission ou votre entente écrite.')
+            body = self.hero('Snow.ca', self.page['heading'], legacy)
         sections = []
         for block in original[1]['blocks']:
             if isinstance(block, dict) and 'h3' in block:
@@ -519,8 +530,7 @@ class Interior:
         jump = ''.join(self.link(f'#clause-{i}', title, 'ip-index-link') for i, (title, _) in enumerate(sections, 1))
         nav = f'<nav aria-label="{self.t("Contents", "Sommaire")}">{jump}</nav>'
         intro = next(b['p'] for b in original[0]['blocks'] if isinstance(b, dict) and 'p' in b)
-        article = (f'<div class="ip-notice"><strong>{headline}</strong><p>{esc(legacy)}</p></div>' if privacy else '')
-        article += f'<p>{esc(intro)}</p>'
+        article = f'<p>{esc(intro)}</p>'
         for i, (title, items) in enumerate(sections, 1):
             article += f'<h2 id="clause-{i}">{esc(title)}</h2>'
             for block in items:
@@ -534,6 +544,13 @@ class Interior:
                         article += f'<p>{esc(copy)}</p>'
         article = article.replace('</ul><ul>', '')
         article = re.sub(r'([a-z]+@snow\.ca)', r'<a href="mailto:\1">\1</a>', article)
+        if privacy:
+            headline = self.t('Archived privacy policy · May 22, 2026', 'Politique de confidentialité archivée · 22 mai 2026')
+            legacy = self.t('This earlier policy describes the previous website. Its providers, storage locations and retention periods do not describe how the current forms work.',
+                            'Cette politique décrit l’ancien site. Les fournisseurs, les lieux de stockage et les durées de conservation qui y figurent ne décrivent pas le fonctionnement des formulaires actuels.')
+            return (body + f'<div class="wrap ip-faq ip-directory"><details><summary>{headline}</summary>'
+                    f'<p>{esc(legacy)}</p><div class="ip-policy">{nav}<article class="ip-prose">{article}</article>'
+                    '</div></details></div>')
         return body + f'<div class="wrap ip-policy">{nav}<article class="ip-prose">{article}</article></div>'
 
     def about(self):

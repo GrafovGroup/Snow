@@ -16,7 +16,7 @@ AddCharset UTF-8 .html .xml .txt .webmanifest
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'__FORMS__; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'__FORMS__"
   __STAGE__
   <FilesMatch "\.(?:woff2|avif|webp|png|jpe?g|ico|svg|css|js)$">
     Header set Cache-Control "public, max-age=86400"
@@ -42,6 +42,12 @@ RewriteCond %{ENV:REDIRECT_STATUS} =404
 RewriteRule ^404\.html$ - [L]
 RewriteRule ^404(?:/index\.html|\.html|/+)?$ - [R=404,L]
 
+# Disable the old local receiver even if a previous release left it on disk.
+# Only production forwards the three legacy POST endpoints to Formspree.
+RewriteRule ^submit\.php(?:/|$) - [R=404,L,NC]
+__LEGACY__
+RewriteRule ^api(?:/|$) - [R=404,L]
+
 # Older links can include the locale and a preselected product or property.
 RewriteCond %{QUERY_STRING} ^lang=fr$ [NC]
 RewriteRule ^quote(?:/index\.html|\.html|/+)?$ __BASE__/fr/soumission [R=308,L,QSD]
@@ -66,10 +72,6 @@ RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
 RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*?)(?:/index\.html|\.html|/+)$ __BASE__/$1 [R=308,L]
 
 __HOST__
-
-# Retain the previous form paths and request bodies. No tracking endpoints.
-RewriteRule ^api/(?:quote|notify|contact)/?$ submit.php [END]
-RewriteRule ^api(?:/|$) - [R=404,L]
 
 # Resolve slashless paths to their static index files, including nested pages.
 RewriteRule ^$ index.html [END]

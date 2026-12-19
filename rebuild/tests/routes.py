@@ -49,6 +49,8 @@ def check_pages(public=None):
         graph = json.loads(re.search(r'<script type="application/ld\+json">(.+?)</script>', head)[1])['@graph']
         web = next(n for n in graph if n['@type'] == 'WebPage')
         assert web['url'] == seo.BASE + path and web['image'] == image.geturl()
+        org = next(n for n in graph if n['@type'] == 'Organization')
+        assert org['email'] == org['contactPoint']['email'] == 'info@snow.ca'
     for image in images:
         if public:
             assert (public / image[1:]).is_file(), image
@@ -63,9 +65,9 @@ def check_pages(public=None):
 
 
 def fixture(public):
-    """Generate dummy pages only. This fixture never executes or exposes PHP."""
+    """Generate temporary static pages for packaging and rewrite tests."""
     seo.finalize(public)
-    resources = ['submit.php', 'apple-touch-icon.png', 'icon.svg', 'favicon.ico', 'og-default.webp',
+    resources = ['apple-touch-icon.png', 'icon.svg', 'favicon.ico', 'og-default.webp',
                  'assets/site.css', 'assets/site.js', 'assets/logo.svg', 'assets/interior.css',
                  'assets/interior.js', 'assets/mark.svg', 'assets/reverse.svg', 'assets/geist.woff2',
                  'assets/mono.woff2']
@@ -87,6 +89,7 @@ def check_release(public):
     for link in xml.findall('.//{*}link'):
         assert urlsplit(link.attrib['href']).path in seo.INDEXABLE
     for guide in ['llms.txt', 'llms-fr.txt', 'fr/llms.txt']:
+        assert 'info@snow.ca' in (public / guide).read_text()
         for path in re.findall(r'\(https://snow\.ca([^)]+)\)', (public / guide).read_text()):
             assert (public / path[1:]).is_file() or path in seo.PAGES
     stage, prod, rules = seo.package(public)
@@ -98,6 +101,9 @@ def check_release(public):
         assert a.namelist() == b.namelist()
         assert [k for k in a.namelist() if a.getinfo(k).CRC != b.getinfo(k).CRC] == ['.htaccess']
         assert not any(k.startswith(('/', '_next/')) for k in b.namelist())
+        assert not any(k.endswith(('.ini', '.php')) for k in b.namelist())
+        assert b'formspree.io' not in a.read('.htaccess')
+        assert b'https://formspree.io/f/xqpbdvav' in b.read('.htaccess')
     print('Sitemap, discovery guides and all three WHC archive formats passed')
 
 
@@ -143,6 +149,10 @@ def local_httpd(public):
 
 
 def check_apache(public):
+    # Simulate overwriting a previously staged release. The old handler must
+    # stay unreachable even if the hosting panel leaves a stale file in place.
+    (public / 'submit.php').write_text('retired handler')
+    (public / '.user.ini').write_text('retired configuration')
     for name in ['.well-known/acme-challenge/check', '.well-known/pki-validation/check.txt', '.well-known/status.json']:
         file = public / name
         file.parent.mkdir(exist_ok=True, parents=True)
@@ -151,15 +161,21 @@ def check_apache(public):
     rules.write_text(seo.htaccess(True))
     staging = True
     with local_httpd(public) as conn:
-        def check(path, status=200, location=None, content=None, host=None):
-            conn.request('GET', path, headers={'Host': host} if host else {})
+        def check(path, status=200, location=None, content=None, host=None, method='GET'):
+            # The client stays on 127.0.0.1 and never follows Location headers.
+            conn.request(method, path, headers={'Host': host} if host else {})
             reply = conn.getresponse()
             body = reply.read()
             assert reply.status == status, (path, status, reply.status, reply.getheader('Location'), body[:240])
             assert ('noindex' in reply.getheader('X-Robots-Tag', '')) == staging, path
+            csp = reply.getheader('Content-Security-Policy', '')
+            allowed = "'self'" if staging else "'self' https://formspree.io"
+            for directive in ('form-action', 'connect-src'):
+                assert directive + ' ' + allowed in [d.strip() for d in csp.split(';')], (path, csp)
             if location:
                 origin = f'http://127.0.0.1:{conn.port}' if staging else seo.BASE
-                assert reply.getheader('Location') == origin + location, (path, reply.getheader('Location'), location)
+                expected = origin + location if location.startswith('/') else location
+                assert reply.getheader('Location') == expected, (path, reply.getheader('Location'), expected)
             if content is not None:
                 assert body == content.encode(), (path, body[:100])
             if status == 404:
@@ -185,8 +201,9 @@ def check_apache(public):
             check(path, 404)
         check('/.user.ini', 403)
         check('/.htaccess', 403)
-        for endpoint in ['submit.php', 'api/quote', 'api/notify', 'api/contact']:
-            check('/' + endpoint, content='submit.php')
+        for endpoint in ['/submit.php', '/api/quote', '/api/notify', '/api/contact']:
+            check(endpoint, 404)
+            check(endpoint, 404, method='POST')
         for path in seo.PAGES:
             check(path, content=path)
             if path != '/':
@@ -195,6 +212,12 @@ def check_apache(public):
             check(source + '?src=test', 301, dest + '?src=test')
         staging = False
         rules.write_text(seo.htaccess())
+        for endpoint in ['/submit.php', '/submit.php/test', '/SUBMIT.PHP', '/api/other']:
+            check(endpoint, 404)
+            check(endpoint, 404, method='POST')
+        for endpoint in ['/api/quote', '/api/notify', '/api/contact']:
+            check(endpoint, 404)
+            check(endpoint + '?test=offline', 307, seo.FORMSPREE, method='POST')
         for host in ['snow.ca', 'www.snow.ca']:
             check('/fr?src=test', 301, '/fr?src=test', host=host)
             check('/fr/', 308, '/fr', host=host)

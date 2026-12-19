@@ -1,4 +1,4 @@
-"""Compile Snow.ca on a workstation. The server needs only Apache-compatible rewrites and PHP."""
+"""Compile Snow.ca on a workstation. WHC serves static files with Apache-compatible rewrites."""
 import argparse
 import json
 import shutil

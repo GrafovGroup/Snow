@@ -21,9 +21,11 @@ CONTENT = HERE.parent / 'archive/content'
 BASE = 'https://snow.ca'
 BRAND = 'Snow.ca'
 PHONE = '+1-888-471-7669'
+EMAIL = 'info@snow.ca'
+FORMSPREE = 'https://formspree.io/f/xqpbdvav'
 # Advance this timestamp for each release. Repeated builds of a given
 # release use identical ZIP file times and therefore identical bytes.
-RELEASE_TIME = (2026, 12, 19, 6, 30, 0)
+RELEASE_TIME = (2026, 12, 19, 17, 0, 0)
 # The English and French guides were rewritten for this edition.
 GUIDES_REVISED = '2026-12-19'
 
@@ -303,8 +305,8 @@ _INTRO = {
             'Explorez les services de déneigement et de déglaçage, la location et les fournitures d’hiver au Canada. Demandez une soumission en français.'),
     '/about': ('About Snow.ca', 'Learn how Snow.ca helps Canadians compare snow removal, ice control, equipment and supplies for winter maintenance.'),
     '/fr/a-propos': ('À propos de Snow.ca', 'Découvrez comment Snow.ca aide les Canadiens à comparer les services de déneigement, les équipements et les fournitures d’hiver.'),
-    '/contact': ('Contact Snow.ca', 'Call Snow.ca at 1-888-471-7669 or send a message about snow removal, equipment, supplies or a quote request.'),
-    '/fr/contact': ('Joindre Snow.ca', 'Appelez Snow.ca au 1-888-471-7669 ou envoyez un message au sujet du déneigement, de l’équipement ou d’une soumission.'),
+    '/contact': ('Contact Snow.ca', f'Call 1-888-471-7669 or email {EMAIL} about snow removal, equipment, supplies or a quote request.'),
+    '/fr/contact': ('Joindre Snow.ca', f'Appelez au 1-888-471-7669 ou écrivez à {EMAIL} au sujet du déneigement, de l’équipement ou d’une soumission.'),
     '/privacy': ('Privacy policy', 'Learn what information Snow.ca collects through this website, how it is used and how to ask a privacy question.'),
     '/fr/confidentialite': ('Politique de confidentialité', 'Découvrez quels renseignements Snow.ca recueille sur son site, leur utilisation et comment poser une question sur la confidentialité.'),
     '/terms': ('Terms of use', 'Read the terms for using Snow.ca, reviewing site information and submitting a request for a quote.'),
@@ -438,9 +440,9 @@ def _graph(page, title, description, image):
     lang, section = row['lang'], row['section']
     publisher = {'@id': BASE + '/#organization'}
     org = {'@type': 'Organization', **publisher, 'name': BRAND, 'url': BASE + '/',
-           'logo': BASE + '/assets/logo.svg', 'telephone': PHONE,
+           'logo': BASE + '/assets/logo.svg', 'telephone': PHONE, 'email': EMAIL,
            'contactPoint': {'@type': 'ContactPoint', 'contactType': 'customer service',
-                            'telephone': PHONE, 'availableLanguage': ['en-CA', 'fr-CA'], 'areaServed': 'CA'}}
+                            'telephone': PHONE, 'email': EMAIL, 'availableLanguage': ['en-CA', 'fr-CA'], 'areaServed': 'CA'}}
     site = {'@type': 'WebSite', '@id': BASE + '/#website', 'name': BRAND, 'url': BASE + '/',
             'publisher': publisher, 'inLanguage': ['en-CA', 'fr-CA']}
     web = {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': title,
@@ -561,11 +563,18 @@ def htaccess(staging=False):
         r'RewriteCond %{HTTP_HOST} !^snow\.ca$ [NC]' + '\n'
         'RewriteRule ^ https://snow.ca%{REQUEST_URI} [R=301,L,NE]')
     stage = 'Header always set X-Robots-Tag "noindex, nofollow"' if staging else ''
+    forms = '' if staging else ' https://formspree.io'
+    # A 307 retains the original POST body. Do not forward query parameters
+    # or allow the staging vhost to relay requests to the production form.
+    legacy = '' if staging else (
+        'RewriteCond %{REQUEST_METHOD} =POST\n'
+        f'RewriteRule ^api/(?:quote|notify|contact)/?$ {FORMSPREE} [R=307,L,QSD]')
     repairs = '\n'.join(
         f'RewriteRule ^{src}(?:/index\\.html|\\.html|/+)?$ __BASE__{dest} [R=301,L]'
         for src, dest in _repair_rules())
     template = (SERVER / 'htaccess').read_text(encoding='utf-8')
     return (template.replace('__HOST__', host).replace('__STAGE__', stage)
+            .replace('__FORMS__', forms).replace('__LEGACY__', legacy)
             .replace('__REPAIRS__', repairs).replace('__BASE__', '' if staging else BASE))
 
 
@@ -598,22 +607,18 @@ def _guide(fr=False):
     for topic, routes in NATIONAL.items():
         if routes[0].startswith('/services/'):
             lines.append(f'- [{TOPICS[topic][fr]}]({BASE}{routes[fr]})')
-    lines.extend(['', '## Contact', '', PHONE, '',
+    lines.extend(['', '## Contact', '', '- ' + PHONE, '- ' + EMAIL, '',
                   f'- [English]({BASE}/llms.txt)', f'- [Français]({BASE}/fr/llms.txt)',
                   f'- [Sitemap]({BASE}/sitemap.xml)', ''])
     return '\n'.join(lines)
 
 
 def finalize(out):
-    """Add routing, same-origin PHP receiver, crawler files and app icons."""
+    """Add static routing, crawler files and app icons."""
     out = Path(out)
     (out / 'fr').mkdir(parents=True, exist_ok=True)
     (out / '.htaccess').write_text(htaccess(), encoding='utf-8')
-    (out / '.user.ini').write_text(
-        'upload_max_filesize=5M\npost_max_size=28M\nmax_file_uploads=6\n'
-        'display_errors=Off\nlog_errors=On\n', encoding='utf-8')
-    for name in ('404.html', 'submit.php'):
-        shutil.copyfile(SERVER / name, out / name)
+    shutil.copyfile(SERVER / '404.html', out / '404.html')
     (out / 'sitemap.xml').write_bytes(_sitemap())
     # Preserve each crawler's public access rules, including the distinction
     # between a section landing page and the child pages below it.
@@ -631,9 +636,9 @@ def package(out):
     """Build reproducible, root-level WHC ZIPs. No source tree or local settings."""
     out = Path(out)
     paths = {}
-    required = {'404.html', 'submit.php', 'robots.txt', 'sitemap.xml', 'llms.txt', 'fr/llms.txt',
+    required = {'404.html', 'robots.txt', 'sitemap.xml', 'llms.txt', 'fr/llms.txt',
                 'llms-fr.txt', 'manifest.webmanifest', 'apple-touch-icon.png', 'favicon.ico', 'icon.svg',
-                'og-default.webp', '.user.ini', '.htaccess', 'assets/site.css', 'assets/site.js',
+                'og-default.webp', '.htaccess', 'assets/site.css', 'assets/site.js',
                 'assets/logo.svg', 'assets/interior.css', 'assets/interior.js', 'assets/mark.svg',
                 'assets/reverse.svg', 'assets/geist.woff2', 'assets/mono.woff2'}
     required.update((p[1:] + '/' if p != '/' else '') + 'index.html' for p in PAGES)

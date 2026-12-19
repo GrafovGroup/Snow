@@ -16,12 +16,13 @@ from xml.etree import ElementTree as ET
 
 REBUILD = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://snow.ca'
+FORMSPREE = 'https://formspree.io/f/xqpbdvav'
 HOMES = ('/', '/fr')
 CSS_URL = re.compile(r'''url\(\s*['"]?([^'")]+?)['"]?\s*\)''', re.I)
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 LANGS = ['en-CA', 'fr-CA']
 QUOTE_FIELDS = {'property_type', 'address', 'postal', 'city', 'scope', 'frequency', 'notes',
-                'name', 'email', 'phone', 'images[]', 'website'}
+                'name', 'email', 'phone', 'product', 'images[]'}
 
 
 def compact(text):
@@ -160,7 +161,11 @@ class Document(HTMLParser):
         if self.in_form and tag in ('input', 'select', 'textarea', 'button') and a.get('name'):
             self.forms[-1][1][a['name']] = a
         if tag == 'details' and self.in_main:
-            self.details.append([[], [], False])
+            self.details.append([[], [], False, False])
+        # The disclosure on each privacy page contains an entire archived
+        # policy article. It is separate from the question/answer sections.
+        if tag == 'article' and self.details and self.path in ('/privacy', '/fr/confidentialite'):
+            self.details[-1][3] = True
         if tag == 'summary' and self.details:
             self.details[-1][2] = True
         if tag in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'title', 'script', 'style'):
@@ -200,8 +205,9 @@ class Document(HTMLParser):
         if tag == 'summary' and self.details:
             self.details[-1][2] = False
         if tag == 'details' and self.details:
-            q, a, _ = self.details.pop()
-            self.questions.append((compact(''.join(q)), compact(''.join(a))))
+            q, a, _, policy = self.details.pop()
+            if not policy:
+                self.questions.append((compact(''.join(q)), compact(''.join(a))))
         if tag == 'script' and self.mode == 'ld':
             try:
                 data = json.loads(''.join(self.text))
@@ -234,6 +240,7 @@ def audit_graph(doc):
     check(page.get('name') == doc.title and page.get('description') == doc.meta.get('description'), 'WebPage text vs head')
     check(page.get('image') == doc.meta.get('og:image'), 'WebPage image vs social image')
     check(nodes.get('Organization', {}).get('url') == ORIGIN + '/', 'Organization URL')
+    check(nodes.get('Organization', {}).get('email') == 'info@snow.ca', 'Organization email')
     ids = [n.get('@id') for n in doc.nodes]
     check(None not in ids and len(set(ids)) == len(ids), 'duplicate or missing schema @id')
     for node in doc.nodes:
@@ -276,17 +283,21 @@ def audit_forms(doc):
             doc.check(action == ('/fr/villes' if french(doc.path) else '/cities'), 'incorrect search action')
             doc.references.add(action)
             continue
-        doc.check(method == 'post' and action in ('/submit.php', '/api/quote', '/api/contact', '/api/notify'),
+        doc.check(method == 'post' and action == FORMSPREE,
                   f'invalid form action {method} {action}')
-        kind = controls.get('kind', {}).get('value') or action.removeprefix('/api/')
+        doc.check(attrs.get('enctype') == 'multipart/form-data', 'form encoding')
+        kind = controls.get('kind', {}).get('value', '')
         kinds.append(kind)
         doc.check(kind in ('quote', 'contact', 'notify'), 'unknown form kind ' + kind)
+        doc.check(attrs.get('data-kind') == kind, 'form kind differs from browser hook')
         doc.check(controls.get('locale', {}).get('value') == doc.lang[:2], 'form locale')
         doc.check(controls.get('page', {}).get('value') == doc.path, 'incorrect form source page')
-        doc.check('email' in controls and 'website' in controls, 'missing email or spam trap')
+        doc.check('email' in controls and '_gotcha' in controls, 'missing email or Formspree spam trap')
+        doc.check(bool(controls.get('_subject', {}).get('value', '').strip()), 'missing subject')
         if kind == 'quote':
-            doc.check(attrs.get('enctype') == 'multipart/form-data', 'quote encoding')
             doc.check(QUOTE_FIELDS <= controls.keys(), f'missing quote fields {sorted(QUOTE_FIELDS - controls.keys())}')
+            photos = controls.get('images[]', {})
+            doc.check(photos.get('type') == 'file' and 'multiple' in photos, 'missing multiple image input')
         if kind == 'notify':
             feature = controls.get('feature', {}).get('value')
             doc.check(feature in ('marketplace', 'crew', 'accounts'), 'unknown signup feature')
@@ -403,6 +414,7 @@ def run(root, workers):
         if not file.is_file():
             continue
         check(file.stat().st_size > 0, name, 'empty file')
+        check(file.suffix.lower() not in ('.php', '.ini'), name, 'unexpected local server code or configuration')
         files.add(name)
         if file.name == 'index.html' or name == '/404.html':
             entries[name.removesuffix('/index.html') or '/'] = file
@@ -418,7 +430,7 @@ def run(root, workers):
         check(False, path, 'missing HTML file')
     for path in sorted(entries.keys() - expected):
         check(False, path, 'unexpected page')
-    for asset in ('/submit.php', '/.htaccess', '/robots.txt', '/manifest.webmanifest', '/favicon.ico'):
+    for asset in ('/.htaccess', '/robots.txt', '/manifest.webmanifest', '/favicon.ico'):
         check(asset in files, asset, 'missing deployment file')
 
     with ProcessPoolExecutor(max_workers=workers) as pool:

@@ -4,7 +4,6 @@ from http.client import HTTPSConnection, HTTPConnection
 from pathlib import Path
 from urllib.parse import urlsplit
 from concurrent.futures import ThreadPoolExecutor
-import json
 import socket
 import time
 import ssl
@@ -38,9 +37,11 @@ def check(path,code=200,to=None,host='snow.ca',plain=False):
             assert data==file.read_bytes(),(path,'differs from release',len(data),file.stat().st_size)
             if file.suffix=='.html':
                 assert bool('noindex' in (r.getheader('X-Robots-Tag') or '')) == bool(args.staging),(path,'indexing')
-                assert 'frame-ancestors' in (r.getheader('Content-Security-Policy') or ''),(path,'CSP')
-        if code==405:
-            assert json.loads(data)['ok'] is False and 'no-store' in r.getheader('Cache-Control')
+                csp = r.getheader('Content-Security-Policy') or ''
+                assert 'frame-ancestors' in csp,(path,'CSP')
+                for directive in ('form-action','connect-src'):
+                    sources = "'self'" if args.staging else "'self' https://formspree.io"
+                    assert directive+' '+sources in [d.strip() for d in csp.split(';')],(path,directive,csp)
     finally:
         c.close()
 
@@ -56,9 +57,8 @@ if __name__=='__main__':
     for p in paths:
         check(p)
     check('/not-a-snow-page',404)
-    check('/submit.php',405)
-    check('/api/notify',405)
-    check('/api/quote',405)
+    for endpoint in ('/submit.php','/api/notify','/api/quote','/api/contact'):
+        check(endpoint,404)
     base = '' if args.staging else 'https://snow.ca'
     check('/services/',308,base+'/services')
     check('/quote?lang=fr',308,base+'/fr/soumission')
@@ -69,7 +69,7 @@ if __name__=='__main__':
         for variant in [False,True]:
             check('/services?from=www',301,base+'/services?from=www',host='www.snow.ca',plain=variant)
         check('/',301,base+'/',plain=True)
-    print(len(paths),'release files verified. Redirects, PHP method checks and 404 passed.')
+    print(len(paths),'release files verified. Redirects, Formspree policy, retired endpoints and 404 passed.')
     if args.all:
         items=['/'+f.parent.relative_to(root).as_posix() for f in root.rglob('index.html') if f.parent!=root]
         def verify(path):

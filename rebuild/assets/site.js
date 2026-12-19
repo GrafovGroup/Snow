@@ -135,55 +135,131 @@
         locale.href = next.href;
       }
     }
-    form.addEventListener('input', e => {
-      e.target.removeAttribute('aria-invalid');
-      if(e.target.setCustomValidity) e.target.setCustomValidity('');
+    const controls = all('input:not([type=hidden]):not([name=_gotcha]),select,textarea', form);
+    const report = (message, target = status) => {
+      status.textContent = message;
+      target.focus();
+    };
+    const validate = input => {
+      const value = input.value.trim();
+      if (!value && input.required) return text('This field is required.', 'Ce champ est obligatoire.');
+      if (!value) return '';
+      if (input.type === 'email' && (!input.validity.valid || !/@[^@]+\.[^@]+$/.test(value)))
+        return text('Enter a valid email address.', 'Entrez une adresse courriel valide.');
+      if (input.name === 'postal' && !/^[ABCEGHJKLMNPRSTVXY]\d[ABCEGHJKLMNPRSTVWXYZ] ?\d[ABCEGHJKLMNPRSTVWXYZ]\d$/i.test(value))
+        return text('Enter a Canadian postal code, such as M5V 2T6.', 'Entrez un code postal canadien, par exemple H2X 1Y4.');
+      if (input.type === 'tel') {
+        const number = value.replace(/\s*(?:ext\.?|x|poste)\s*\d{1,8}$/i,'').replace(/[\s().-]/g,'');
+        if (!/^\+?\d{7,15}$/.test(number))
+          return text('Enter a valid phone number.', 'Entrez un numéro de téléphone valide.');
+      }
+      if (input.name === 'notes' && value.length < input.minLength)
+        return text('Please add at least 10 characters.', 'Veuillez saisir au moins 10 caractères.');
+      if (input.type === 'file') {
+        const files = Array.from(input.files);
+        if (files.length > 5 || files.some(f => !['image/jpeg','image/png','image/webp'].includes(f.type) || f.size > 5242880 || !f.size))
+          return text('Choose up to five JPEG, PNG or WebP photos, 5 MB each or less.', 'Joignez au plus cinq photos JPEG, PNG ou WebP de 5 Mo maximum chacune.');
+      }
+      return input.validity.valid ? '' : text('Check this entry.', 'Vérifiez ce champ.');
+    };
+    const clear = input => {
+      input.removeAttribute('aria-invalid');
+      input.removeAttribute('aria-describedby');
+      $('.field-error',input.parentElement)?.remove();
+    };
+    const invalid = (input,message) => {
+      const hint = document.createElement('span');
+      hint.className = 'field-error';
+      hint.id = kind+'-error-'+controls.indexOf(input);
+      hint.textContent = message;
+      input.parentElement.append(hint);
+      input.setAttribute('aria-describedby',hint.id);
+      input.setAttribute('aria-invalid','true');
+    };
+    const review = () => {
+      const first = $('[aria-invalid=true]', form);
+      if (!first) return false;
+      report(text('Check the highlighted fields and try again.', 'Vérifiez les champs indiqués et réessayez.'), first);
+      return true;
+    };
+    form.addEventListener('input', event => {
+      if (!controls.includes(event.target)) return;
+      clear(event.target);
+      if (!send.disabled && !$('[aria-invalid=true]', form)) status.textContent = '';
     });
     form.addEventListener('submit', async event => {
       event.preventDefault();
-      if (send.disabled) return;
-      const data = new FormData(form);
-      const report = message => {status.textContent = message;status.focus();};
-      if (kind === 'quote') {
-        const photos = field('images[]');
-        const files = Array.from(photos.files);
-        if (files.length>5 || files.some(f=>!['image/jpeg','image/png','image/webp'].includes(f.type) || f.size>5242880)){
-          photos.setCustomValidity(text('Choose up to five JPEG, PNG or WebP photos, 5 MB each or less.','Joignez au plus cinq photos JPEG, PNG ou WebP de 5 Mo maximum chacune.'));
-          photos.reportValidity();
-          return;
-        }
-        data.set('image_count',String(files.length));
-        const attrs = Object.fromEntries([...params].filter(([key])=>/^utm_(source|medium|campaign|content|term)$/.test(key)));
-        data.set('attribution',JSON.stringify(attrs).slice(0,4096));
+      if (send.disabled || form.classList.contains('done')) return;
+      for (const input of controls) {
+        clear(input);
+        const message = validate(input);
+        if (message) invalid(input,message);
       }
+      if (review()) return;
       if (!['https://snow.ca','https://www.snow.ca'].includes(location.origin)) {
-        report(text('Preview only. Your information was not sent.','Aperçu seulement. Vos renseignements n’ont pas été envoyés.'));
+        report(text('Preview only. Your information was not sent.', 'Aperçu seulement. Vos renseignements n’ont pas été envoyés.'));
         return;
+      }
+      if (field('_gotcha').value) {
+        report(text('Unable to send. Please contact info@snow.ca.', 'Envoi impossible. Écrivez à info@snow.ca.'));
+        return;
+      }
+      const data = new FormData(form);
+      for (const input of controls) {
+        if (input.type !== 'file') data.set(input.name,input.value.trim());
+        else if (!input.files.length) data.delete(input.name);
+      }
+      if (kind === 'quote') {
+        const attrs = Object.fromEntries([...params].filter(([key])=>/^utm_(source|medium|campaign|content|term)$/.test(key)));
+        if (Object.keys(attrs).length) data.set('attribution',JSON.stringify(attrs).slice(0,4096));
       }
       status.textContent = text('Sending…','Envoi en cours…');
       send.disabled = true;
+      form.setAttribute('aria-busy','true');
       const controller = new AbortController();
       const timer = setTimeout(()=>controller.abort(),65000);
       try {
-        const response = await fetch(form.action,{method:'POST',body:data,headers:{Accept:'application/json'},redirect:'error',signal:controller.signal});
-        const result = await response.json();
-        if (response.ok && result.ok === true) {
-          form.reset();
-          form.classList.add('done');
-          report(kind==='notify' ? text('Thanks. You’re on the list.','Merci. Vous êtes sur la liste.') : text('Thank you. We received your request.','Merci. Nous avons reçu votre demande.'));
+        const response = await fetch(form.action,{
+          method:'POST', body:data, headers:{Accept:'application/json'},
+          credentials:'omit', redirect:'error', signal:controller.signal
+        });
+        if (response.status === 429) {
+          report(text('Too many requests. Please wait a few minutes and try again.', 'Trop de demandes. Patientez quelques minutes et réessayez.'));
           return;
         }
-        if(!result.message) throw new Error('No confirmation');
-        status.textContent = result.message;
-        const inputs = (result.fields || []).map(key=>field(key==='images'?'images[]':key)).filter(Boolean);
-        inputs.forEach(el=>el.setAttribute('aria-invalid','true'));
-        (inputs[0] || status).focus();
+        if (response.status === 413) {
+          report(text('Please reduce the size of your submission and try again.', 'Réduisez la taille de votre envoi et réessayez.'));
+          return;
+        }
+        const result = await response.json();
+        if (response.ok && !result.error && !result.errors?.length && (result.ok === true || (result.ok !== false && result.next))) {
+          const thanks = {
+            quote: text('Thank you. We received your quote request.', 'Merci. Nous avons reçu votre demande de soumission.'),
+            contact: text('Thank you. We received your message.', 'Merci. Nous avons reçu votre message.'),
+            notify: text('Thank you. We received your signup request.', 'Merci. Nous avons reçu votre demande d’inscription.')
+          };
+          form.reset();
+          form.classList.add('done');
+          report(thanks[kind]);
+          return;
+        }
+        for (const error of result.errors || []) {
+          const input = field(error.field);
+          if (!controls.includes(input) || input.hasAttribute('aria-invalid')) continue;
+          invalid(input,input.type === 'email'
+            ? text('Check your email address.', 'Vérifiez votre adresse courriel.')
+            : text('Check this entry.', 'Vérifiez ce champ.'));
+        }
+        if (!review()) report(text('Your message wasn’t accepted. Please try again or email info@snow.ca.', 'Envoi refusé. Réessayez ou écrivez à info@snow.ca.'));
       } catch {
-        report(text('We couldn’t confirm delivery. Please contact hello@snow.ca or call 1-888-471-7669.','Envoi non confirmé. Écrivez à hello@snow.ca ou appelez le 1-888-471-7669.'));
+        report(text('We couldn’t confirm delivery. Please contact info@snow.ca or call 1-888-471-7669.', 'Envoi non confirmé. Écrivez à info@snow.ca ou appelez le 1-888-471-7669.'));
       } finally {
         clearTimeout(timer);
-        if(!form.classList.contains('done')) send.disabled = false;
+        form.removeAttribute('aria-busy');
+        if (!form.classList.contains('done')) send.disabled = false;
       }
     });
+    // Keep native validation available until the localized submit listener is installed.
+    form.noValidate = true;
   }
 })();

@@ -94,7 +94,7 @@ def footer(fr):
     return f"""<footer class="sitefoot"><div class="wrap">
     <div class="footgrid"><div><a href="{local('/',fr)}"><img src="/assets/reverse.svg" width="170" height="35" alt="Snow.ca"></a>
     <a href="tel:+18884717669">{icon('phone')}1-888-471-7669</a>
-    <a href="mailto:hello@snow.ca">{icon('mail')}hello@snow.ca</a>
+    <a href="mailto:info@snow.ca">{icon('mail')}info@snow.ca</a>
     {link('/quote',t('Get a quote','Soumission'),fr,'footquote',ARR)}</div>{groups}</div>
     <div class="footline"><span>{LEAF} © 2026 Snow.ca</span>{link('/privacy',t('Privacy','Confidentialité'),fr)}{link('/terms',t('Terms','Conditions'),fr)}</div>
     </div></footer>"""
@@ -194,17 +194,22 @@ def home(page):
 
 
 def form_start(page, kind):
-    return f"""<form class="request {kind}" data-kind="{kind}" method="post" action="/submit.php" enctype="multipart/form-data">
+    t = lang(page['language']=='fr')
+    subject = {'quote': t('Quote request','Demande de soumission'),
+               'contact': t('Contact message','Message de contact'),
+               'notify': t('Notification signup','Inscription aux avis')}[kind]
+    return f"""<form class="request {kind}" data-kind="{kind}" method="post" action="{seo.FORMSPREE}" enctype="multipart/form-data">
+    <input type="hidden" name="_subject" value="Snow.ca | {subject}">
     <input type="hidden" name="kind" value="{kind}"><input type="hidden" name="locale" value="{page['language']}">
     <input type="hidden" name="page" value="{page['path']}">
-    <label class="trap" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>"""
+    <label class="trap" aria-hidden="true">{t('Leave this blank','Laissez ce champ vide')}<input name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label>"""
 
 
 def form_end(fr, label):
     t = lang(fr)
     return f"""<div class="submitrow"><button class="btn primary" type="submit">{label}{ARR}</button>
     {link('/privacy',t('Privacy policy','Confidentialité'),fr)}</div>
-    <div role="status" aria-live="polite" tabindex="-1"></div></form>"""
+    <div role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></div></form>"""
 
 
 def notify(page):
@@ -269,8 +274,8 @@ def lead(page):
     page['image'] = '/images/hero/'+('service-commercial' if quote else 'city-canada-winter')+'.webp'
     if quote:
         options = list(data['scope']['options'])
-        for label in [t('Equipment purchase or rental','Achat ou location d’équipement'),t('Salt and supplies','Sel et fournitures'),t('Other service','Autre service')]:
-            options.append({'value':label,'label':label})
+        for option in [t('Equipment purchase or rental','Achat ou location d’équipement'),t('Salt and supplies','Sel et fournitures'),t('Other service','Autre service')]:
+            options.append({'value':option,'label':option})
         data['scope'] = dict(data['scope'], options=options)
         data['frequency'] = dict(data['frequency'],label=t('Frequency','Fréquence'))
     content = form_start(page,'quote' if quote else 'contact')
@@ -285,7 +290,7 @@ def lead(page):
     <h1>{title}<span>.</span></h1><p>{intro}</p>
     <aside class="helpline"><a href="tel:+18884717669">{icon('phone')}1-888-471-7669</a>
     <small>{t('Daily in winter, 7 a.m. to 11 p.m. ET','Tous les jours en hiver, de 7 h à 23 h HE')}</small>
-    <a href="mailto:hello@snow.ca">{icon('mail')}hello@snow.ca</a>{next_link}</aside></div>
+    <a href="mailto:info@snow.ca">{icon('mail')}info@snow.ca</a>{next_link}</aside></div>
     {content}</div></main>"""
 
 
