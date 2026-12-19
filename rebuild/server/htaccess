@@ -1,0 +1,79 @@
+# Snow.ca • WHC Apache / LiteSpeed. Install in the site's document root.
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+DirectorySlash Off
+AcceptPathInfo Off
+ErrorDocument 404 /404.html
+AddType image/webp .webp
+AddType image/avif .avif
+AddType image/svg+xml .svg
+AddType application/manifest+json .webmanifest
+AddType font/woff2 .woff2
+AddType application/javascript .js
+AddCharset UTF-8 .html .xml .txt .webmanifest
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'"
+  __STAGE__
+  <FilesMatch "\.(?:woff2|avif|webp|png|jpe?g|ico|svg|css|js)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/xml image/svg+xml
+</IfModule>
+
+RewriteEngine On
+<IfModule !LiteSpeed>
+  RewriteOptions AllowNoSlash
+</IfModule>
+
+# Keep certificate validation off the canonical-host redirect path.
+RewriteRule ^\.well-known/(?:acme-challenge|pki-validation)/[A-Za-z0-9_-][A-Za-z0-9_.-]*$ - [L]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^\.well-known/(?:[A-Za-z0-9_-][A-Za-z0-9_.-]*/)*[A-Za-z0-9_-][A-Za-z0-9_.-]*$ - [L]
+RewriteRule (^|/)\.|(^|/)(?:error_log|php\.ini|.*\.(?:zip|bak|log|sql|old))$ - [F,L,NC]
+
+# Serve the bilingual error document with its original error status.
+RewriteCond %{ENV:REDIRECT_STATUS} =404
+RewriteRule ^404\.html$ - [L]
+RewriteRule ^404(?:/index\.html|\.html|/+)?$ - [R=404,L]
+
+# Older links can include the locale and a preselected product or property.
+RewriteCond %{QUERY_STRING} ^lang=fr$ [NC]
+RewriteRule ^quote(?:/index\.html|\.html|/+)?$ __BASE__/fr/soumission [R=308,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)lang=fr(&|$) [NC]
+RewriteRule ^quote(?:/index\.html|\.html|/+)?$ __BASE__/fr/soumission [R=308,L]
+
+# Restore old image links only for known folders and files on this host.
+RewriteCond %{QUERY_STRING} (?:^|&)url=(?:%2F|/)images(?:%2F|/)(cities|cities-snow|hero|crew)(?:%2F|/)([a-z0-9-]+\.webp)(?:&|$) [NC]
+RewriteCond %{DOCUMENT_ROOT}/images/%1/%2 -f
+RewriteRule ^_next/image$ __BASE__/images/%1/%2 [R=301,L,QSD]
+RewriteRule ^_next(?:/|$) - [R=404,L]
+
+# Repair archived anchor, metadata and language destinations in one hop.
+__REPAIRS__
+
+# Only redirect external requests for index files. Internal page resolution
+# must never redirect a visitor back to the same canonical URL.
+RewriteCond %{THE_REQUEST} \s/+index(?:\.html|/)?[?\s] [NC]
+RewriteRule ^index(?:\.html|/)?$ __BASE__/ [R=308,L]
+RewriteCond %{THE_REQUEST} \s/+[^?\s]+(?:\.html|/)[?\s] [NC]
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*?)(?:/index\.html|\.html|/+)$ __BASE__/$1 [R=308,L]
+
+__HOST__
+
+# Retain the previous form paths and request bodies. No tracking endpoints.
+RewriteRule ^api/(?:quote|notify|contact)/?$ submit.php [END]
+RewriteRule ^api(?:/|$) - [R=404,L]
+
+# Resolve slashless paths to their static index files, including nested pages.
+RewriteRule ^$ index.html [END]
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*)$ $1/index.html [END]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ - [R=404,L]

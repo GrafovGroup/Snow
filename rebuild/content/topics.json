@@ -1,0 +1,575 @@
+{
+  "snow-removal": {
+    "image": "service-snow-removal",
+    "en": {
+      "intro": "Plan how to clear driveways, parking areas and walkways after each snowfall. Choose a single visit or ask about seasonal service.",
+      "details": "Mark the surfaces to clear on a photo or site plan. Include your preferred first visit, the times vehicles can move and where the snow can stay. If the street plow often blocks your entrance again, ask about a return visit.",
+      "question": "Does snow removal include hauling the snow away?",
+      "answer": "A clearing crew can move snow to a designated area on the property. If you need it taken off site, include the size of the pile and truck access in your request so hauling can be priced separately."
+    },
+    "fr": {
+      "intro": "Planifiez le déneigement des entrées, des stationnements et des allées après chaque chute de neige. Demandez un prix par passage ou pour la saison.",
+      "details": "Indiquez les surfaces à dégager sur une photo ou un plan. Précisez l’heure souhaitée du premier passage, les heures où les voitures peuvent être déplacées et le lieu où déposer la neige. Si la charrue municipale bloque souvent votre entrée, demandez un second passage.",
+      "question": "Le déneigement comprend-il le transport de la neige?",
+      "answer": "L’équipe peut déplacer la neige vers un endroit désigné sur le terrain. Pour la faire transporter ailleurs, précisez la taille du banc de neige et les accès pour les camions afin d’obtenir un prix distinct."
+    }
+  },
+  "commercial-snow-removal": {
+    "image": "service-commercial",
+    "en": {
+      "intro": "Build a winter plan around opening hours, loading bays, staff parking and the paths customers use to reach the door.",
+      "details": "Separate the areas that need attention before opening from those that can wait for a break in traffic. List delivery windows, overnight vehicles and the person who can authorize an extra visit.",
+      "question": "Can I request a price for several properties?",
+      "answer": "Yes. Include the number of sites and a contact for each. Ask for individual site prices alongside the portfolio total so you can compare the scope line by line."
+    },
+    "fr": {
+      "intro": "Planifiez les travaux en fonction des heures d’ouverture, des quais de chargement, du stationnement et du trajet entre la rue et les entrées.",
+      "details": "Distinguez les zones à dégager avant l’ouverture de celles qui peuvent attendre une accalmie. Notez les heures de livraison, les véhicules stationnés la nuit et la personne qui peut autoriser un passage supplémentaire.",
+      "question": "Puis-je demander un prix pour plusieurs immeubles?",
+      "answer": "Oui. Indiquez le nombre de sites et une personne-ressource pour chacun. Demandez un prix par site et un prix global pour comparer les travaux prévus."
+    }
+  },
+  "residential-snow-removal": {
+    "image": "service-residential-snow-removal",
+    "en": {
+      "intro": "Get a price for your driveway, front walk and steps. Include the ridge of snow left by the street plow if you want it cleared too.",
+      "details": "Count how many cars fit side by side and end to end. Note any shared boundaries, decorative paving or low walls, then show where vehicles will be parked during a visit.",
+      "question": "What is the difference between a seasonal plan and a single visit?",
+      "answer": "A visit covers an agreed clearing job. A seasonal plan sets the dates, snowfall threshold and return visits in advance. Compare those terms and any limits on the number of visits."
+    },
+    "fr": {
+      "intro": "Demandez un prix pour votre entrée, votre allée et vos marches. Précisez si vous voulez aussi faire enlever le banc de neige laissé par la charrue.",
+      "details": "Indiquez le nombre de voitures qui entrent de front et en longueur. Signalez les limites communes, le pavé décoratif et les murets, puis précisez où se trouveront les véhicules lors du passage.",
+      "question": "Quelle est la différence entre un forfait saisonnier et une visite?",
+      "answer": "Une visite couvre un travail précis. Un forfait établit à l’avance les dates, le seuil de neige et les retours prévus. Comparez ces modalités et les limites du nombre de passages."
+    }
+  },
+  "snow-plowing": {
+    "image": "equipment-snow-plows",
+    "en": {
+      "intro": "Plan a plow route for a driveway, private road or parking lot, including turns, access points and space for snow piles.",
+      "details": "Give the length and narrowest width of the route. A map that shows gates, curbs, speed bumps and turning space helps a contractor choose a truck, compact machine or loader.",
+      "question": "Who decides where to push the snow?",
+      "answer": "Agree on the pile locations with the contractor before the first storm. Identify spaces that need to stay clear for deliveries, parking and sightlines, plus a backup location for later in the season."
+    },
+    "fr": {
+      "intro": "Préparez un trajet de déblaiement pour une entrée, un chemin privé ou un stationnement en tenant compte des virages, des accès et des zones de dépôt.",
+      "details": "Précisez la longueur du trajet et sa largeur au point le plus étroit. Un plan des barrières, bordures, dos d’âne et aires de virage facilite le choix du camion ou de la chargeuse.",
+      "question": "Qui choisit où déposer la neige?",
+      "answer": "Convenez des zones de dépôt avec l’entrepreneur avant la première tempête. Identifiez les espaces à garder libres pour les livraisons, le stationnement et la visibilité ainsi qu’un lieu de rechange pour la fin de saison."
+    }
+  },
+  "snow-shoveling": {
+    "image": "equipment-snow-shovels",
+    "en": {
+      "intro": "Request hand clearing for places a truck cannot reach, from porch steps and side gates to narrow paths and decks.",
+      "details": "List the number of steps and entrances, the length of each path and the surface material. Note which doors open outwards and which walkways lead to parking or the sidewalk.",
+      "question": "Can shovelling be combined with driveway plowing?",
+      "answer": "Yes. List each hand-cleared area in the same request. Ask whether the plow and sidewalk crews visit together or on separate schedules."
+    },
+    "fr": {
+      "intro": "Demandez un déneigement manuel des endroits inaccessibles au camion, comme les marches, les passages latéraux et les terrasses.",
+      "details": "Précisez le nombre de marches et d’entrées, la longueur de chaque sentier et le revêtement. Indiquez les portes qui s’ouvrent vers l’extérieur et les allées menant au stationnement ou au trottoir.",
+      "question": "Peut-on ajouter le pelletage au déblaiement de l’entrée?",
+      "answer": "Oui. Énumérez les endroits à pelleter dans la même demande. Vérifiez si le passage de la charrue et le pelletage ont lieu en même temps ou selon des horaires distincts."
+    }
+  },
+  "sidewalk-snow-removal": {
+    "image": "service-sidewalk-snow-removal",
+    "en": {
+      "intro": "Map a continuous route from the street and parking areas to entrances, ramps and connecting paths.",
+      "details": "Identify each section by length and width. Note bus stops, curb cuts and crossings where snow can build up again. Specify which segments lie on private land and which border a public sidewalk.",
+      "question": "What should a sidewalk quote cover?",
+      "answer": "Ask for a cleared width, a target time, a return plan during long storms and separate prices for clearing and de-icing. The route map should show both ends of each segment."
+    },
+    "fr": {
+      "intro": "Tracez un parcours continu entre la rue, le stationnement, les portes, les rampes d’accès et les allées de liaison.",
+      "details": "Indiquez la longueur et la largeur de chaque tronçon. Repérez les arrêts d’autobus, les bateaux de trottoir et les passages où la neige revient. Distinguez les allées privées des trottoirs en bordure de rue.",
+      "question": "Que devrait comprendre une soumission pour les trottoirs?",
+      "answer": "Demandez une largeur de passage, une heure cible, un plan de retour pendant les longues tempêtes et des prix distincts pour le déneigement et le déglaçage. Le plan devrait montrer les deux extrémités de chaque tronçon."
+    }
+  },
+  "de-icing": {
+    "image": "service-salting",
+    "en": {
+      "intro": "Arrange treatment for icy parking areas, entrances, steps and walkways. Identify the surfaces involved and the areas where water collects.",
+      "details": "Note whether ice follows freezing rain, a thaw or water flowing across the route. Include any restrictions on materials and ask for a record of which areas receive treatment.",
+      "question": "Can I request de-icing without plowing?",
+      "answer": "You can request treatment on its own. Describe how much snow or compacted ice remains and whether another crew already takes care of clearing."
+    },
+    "fr": {
+      "intro": "Prévoyez le déglaçage des stationnements, des entrées, des marches et des allées. Précisez les revêtements et les endroits où l’eau s’accumule.",
+      "details": "Précisez si la glace apparaît après du verglas, un dégel ou un écoulement d’eau sur le trajet. Signalez toute restriction sur les produits et demandez un relevé des zones traitées.",
+      "question": "Puis-je demander un déglaçage sans déneigement?",
+      "answer": "Vous pouvez demander ce service seul. Décrivez la neige ou la glace compactée qui reste et précisez si une autre équipe s’occupe déjà du déneigement."
+    }
+  },
+  "ice-control": {
+    "image": "service-ice-control",
+    "en": {
+      "intro": "Plan repeat visits for entrances, walkways and lots where ice returns after melting snow or freezing rain.",
+      "details": "A useful plan identifies priority areas, who checks conditions between storms, how to request follow-up and what each visit record will include. Mark downspouts and shaded corners on the site map.",
+      "question": "How does an ice control plan differ from one treatment?",
+      "answer": "A one-time treatment addresses current conditions. A plan can also cover checks before an event, follow-up after a thaw and repeat treatment where a surface freezes again."
+    },
+    "fr": {
+      "intro": "Planifiez des passages réguliers aux entrées, sur les allées et dans les stationnements où la glace revient après la fonte ou la pluie verglaçante.",
+      "details": "Un plan utile précise les zones prioritaires, la personne qui vérifie les lieux entre les tempêtes, les modalités de rappel et le contenu du rapport de visite. Repérez les descentes pluviales et les coins à l’ombre.",
+      "question": "Qu’est-ce qui distingue un plan de contrôle de la glace d’un seul traitement?",
+      "answer": "Un traitement ponctuel répond à la situation du moment. Un plan peut aussi prévoir des vérifications avant les précipitations, un suivi après un dégel et un nouveau traitement en cas de regel."
+    }
+  },
+  "roof-snow-removal": {
+    "image": "service-roof",
+    "en": {
+      "intro": "Request a professional assessment of snow or ice on a pitched roof, flat roof, canopy or commercial building.",
+      "details": "Describe the building height, roof shape, covering and any visible drifts. Include an existing roof plan if available and identify where removed snow can land or be collected.",
+      "question": "What photos are useful for a roof quote?",
+      "answer": "Ground-level views of the building, nearby entrances and available work area help with planning. A roof plan or previous inspection report can supply details that are hard to see from below."
+    },
+    "fr": {
+      "intro": "Demandez une évaluation professionnelle de la neige ou de la glace sur une toiture en pente, un toit plat, un auvent ou un immeuble commercial.",
+      "details": "Décrivez la hauteur du bâtiment, la forme et le revêtement du toit ainsi que les accumulations visibles. Joignez un plan existant si possible et indiquez où la neige retirée pourra être déposée ou ramassée.",
+      "question": "Quelles photos sont utiles pour une soumission de toiture?",
+      "answer": "Des photos prises au sol qui montrent le bâtiment, les entrées et l’aire de travail facilitent la planification. Un plan de toiture ou un rapport d’inspection antérieur peut compléter les détails invisibles du sol."
+    }
+  },
+  "snow-hauling": {
+    "image": "service-snow-hauling",
+    "en": {
+      "intro": "Move accumulated snow off site to recover parking stalls, loading space and sightlines at busy entrances.",
+      "details": "Send the approximate length, width and height of each pile. Show truck access, overhead clearance and available loading hours. Ask how loading, travel and disposal will appear on the invoice.",
+      "question": "How do I compare hauling prices?",
+      "answer": "Confirm whether the price is per hour, load or project. A price per load is easier to compare when the quote also states truck capacity, loading charges and disposal fees."
+    },
+    "fr": {
+      "intro": "Faites transporter les accumulations de neige pour récupérer des places de stationnement, libérer les quais et dégager la vue aux entrées.",
+      "details": "Indiquez la longueur, la largeur et la hauteur approximatives de chaque amas. Précisez les accès, le dégagement en hauteur et les heures de chargement. Vérifiez comment le chargement, le transport et le dépôt seront facturés.",
+      "question": "Comment comparer les prix du transport de neige?",
+      "answer": "Vérifiez si le prix est à l’heure, au voyage ou pour le projet. Un tarif par voyage se compare mieux quand la capacité du camion, le chargement et les frais de dépôt sont précisés."
+    }
+  },
+  "snow-blowers": {
+    "image": "equipment-snow-blowers",
+    "en": {
+      "intro": "Compare clearing width, power source and snow discharge for the paths and driveway you use most.",
+      "details": "Measure the narrowest gate and storage opening before comparing machines. Describe the ridge the street plow leaves behind and the space available to throw snow beside the driveway.",
+      "question": "How do I compare battery and gas models?",
+      "answer": "Compare the time needed for a complete pass, charging or refuelling options and maintenance. For battery units, check whether the quoted price includes batteries and a charger."
+    },
+    "fr": {
+      "intro": "Comparez la largeur de travail, la source d’énergie et la projection de la neige selon vos allées et votre entrée.",
+      "details": "Mesurez le passage le plus étroit et la porte de rangement. Décrivez le banc de neige laissé par la charrue et l’espace disponible pour projeter la neige en bordure de l’entrée.",
+      "question": "Comment comparer les modèles à batterie et à essence?",
+      "answer": "Comparez la durée d’un passage complet, les possibilités de recharge ou de ravitaillement et l’entretien. Vérifiez si le prix comprend les batteries et le chargeur."
+    }
+  },
+  "snow-plows": {
+    "image": "equipment-snow-plows",
+    "en": {
+      "intro": "Compare straight blades, V-plows and expanding wings for the vehicle and route you already have.",
+      "details": "Provide the year, make, model and configuration of the truck or carrier. Ask for an itemized price covering the mount, controls, wiring and installation.",
+      "question": "How do I choose a blade shape?",
+      "answer": "A straight blade angles snow to one side. A V-plow can open a path or scoop a pile, while expanding wings let the operator vary the working width. Confirm fit with the installer."
+    },
+    "fr": {
+      "intro": "Comparez les lames droites, en V ou à ailes extensibles selon votre véhicule et votre circuit.",
+      "details": "Fournissez l’année, la marque, le modèle et la configuration du véhicule porteur. Demandez un prix détaillé pour le support, les commandes, le câblage et la pose.",
+      "question": "Comment choisir la forme de la lame?",
+      "answer": "Une lame droite pousse la neige sur le côté. Une lame en V peut ouvrir un passage ou ramasser un amas. Les ailes extensibles permettent de varier la largeur. Confirmez la compatibilité avec l’installateur."
+    }
+  },
+  "snow-shovels": {
+    "image": "equipment-snow-shovels",
+    "en": {
+      "intro": "Choose a shovel for steps, tight walkways or wide, open stretches of pavement.",
+      "details": "Compare the blade shape with the movements the job requires. A narrow scoop fits stairs and corners. A broad pusher clears a lane when there is room to move snow to the side.",
+      "question": "What should I compare beyond width?",
+      "answer": "Check the handle length, grip shape, weight and whether the wear strip can be replaced. For a shared building, ask about spare parts and storing multiple tools."
+    },
+    "fr": {
+      "intro": "Choisissez une pelle adaptée aux marches, aux passages étroits ou aux grandes surfaces pavées.",
+      "details": "Comparez la forme de la lame aux gestes requis. Une pelle étroite convient aux marches et aux coins. Un poussoir large dégage une allée qui offre assez d’espace sur le côté.",
+      "question": "Quels autres critères faut-il comparer?",
+      "answer": "Vérifiez la longueur du manche, la prise, le poids et la possibilité de remplacer la bande d’usure. Pour un immeuble, pensez aussi aux pièces de rechange et au rangement."
+    }
+  },
+  "salt-spreaders": {
+    "image": "equipment-salt-spreaders",
+    "en": {
+      "intro": "Match a walk-behind, tailgate or hopper spreader to the material, route length and equipment on hand.",
+      "details": "Note the size of the narrowest path, where the spreader can be refilled and whether the material is dry, treated or blended. Include the vehicle details for a mounted unit.",
+      "question": "Can the same spreader handle different materials?",
+      "answer": "Check the approved material list for that model. Salt, sand and blends flow differently, so ask the supplier about feed controls, adjustment and calibration for each."
+    },
+    "fr": {
+      "intro": "Choisissez un épandeur à pousser, sur hayon ou à trémie selon le produit, la longueur du trajet et le matériel disponible.",
+      "details": "Précisez la largeur du passage le plus étroit, les points de remplissage et la nature du produit, sec, traité ou mélangé. Ajoutez les détails du véhicule pour un modèle porté.",
+      "question": "Un seul épandeur peut-il distribuer plusieurs produits?",
+      "answer": "Consultez la liste des produits prévus pour le modèle. Le sel, le sable et les mélanges s’écoulent différemment. Vérifiez les réglages et l’étalonnage avec le fournisseur."
+    }
+  },
+  "snow-melters": {
+    "image": "equipment-snow-melters",
+    "en": {
+      "intro": "Compare on-site melting with truck hauling when snow storage takes up valuable paved space.",
+      "details": "Estimate the volume accumulated after a busy week. Include the loading area, available fuel, site access and proposed drainage. Ask the supplier to price setup and removal as separate items.",
+      "question": "How should I compare melting with hauling?",
+      "answer": "Use the same volume and time window for both estimates. Include loaders, fuel, staffing and setup on the melting side, and trucks, travel time and disposal on the hauling side."
+    },
+    "fr": {
+      "intro": "Comparez la fonte sur place au transport par camion lorsque les amas de neige occupent un espace précieux.",
+      "details": "Estimez le volume accumulé pendant une semaine chargée. Précisez l’aire de chargement, le combustible disponible, les accès et le drainage prévu. Demandez le prix de l’installation et du retrait.",
+      "question": "Comment comparer la fonte et le transport?",
+      "answer": "Utilisez un volume et une période identiques. Pour la fonte, comptez la chargeuse, le combustible, la main-d’œuvre et l’installation. Pour le transport, comptez les camions, le trajet et le dépôt."
+    }
+  },
+  "snow-pushers": {
+    "image": "equipment-snow-pushers",
+    "en": {
+      "intro": "Compare box pushers, sectional edges and attachment options for clearing a large paved surface.",
+      "details": "Measure the longest straight run and the tightest turn. Give the carrier model, mounting system and surface type, especially where expansion joints or uneven pavement cross the route.",
+      "question": "Is a wider pusher always quicker?",
+      "answer": "A wide tool covers more ground in a straight pass. In a lot with islands or narrow lanes, turning room and the distance to the snow pile can matter more than width."
+    },
+    "fr": {
+      "intro": "Comparez les lames à caisson, les bords sectionnels et les systèmes d’attache pour les grandes surfaces pavées.",
+      "details": "Mesurez le plus long parcours en ligne droite et le virage le plus serré. Indiquez le modèle du porteur, le système d’attache et le revêtement, surtout aux joints de dilatation.",
+      "question": "Un pousse-neige plus large est-il toujours plus rapide?",
+      "answer": "Une lame large couvre plus de terrain en ligne droite. Dans un stationnement avec des îlots ou des voies étroites, l’espace de manœuvre et la distance jusqu’au dépôt peuvent compter davantage."
+    }
+  },
+  "rock-salt": {
+    "image": "supply-rock-salt",
+    "en": {
+      "intro": "Compare bags, pallets and bulk deliveries of rock salt for winter maintenance.",
+      "details": "Specify bag weight or total tonnage, grain size and the location of covered storage. Separate the amount needed for the first delivery from your estimated seasonal volume.",
+      "question": "How do I compare bulk and bagged salt prices?",
+      "answer": "Convert both quotes to a delivered price per tonne. Include pallet fees, unloading, storage and any minimum order. A small site may value the convenience of bags."
+    },
+    "fr": {
+      "intro": "Comparez le sel de déglaçage en sacs, sur palette ou livré en vrac pour l’entretien hivernal.",
+      "details": "Précisez le poids des sacs ou le tonnage, la granulométrie et le lieu d’entreposage couvert. Distinguez la première livraison du volume estimé pour la saison.",
+      "question": "Comment comparer le prix du sel en vrac et en sacs?",
+      "answer": "Ramenez chaque prix à une tonne livrée. Incluez les palettes, le déchargement, l’entreposage et toute commande minimale. Pour un petit site, les sacs facilitent la manutention."
+    }
+  },
+  "ice-melt": {
+    "image": "supply-ice-melt",
+    "en": {
+      "intro": "Compare blended ice melt products by ingredients, surface compatibility and package size.",
+      "details": "List the surfaces on site and the areas used by pedestrians or pets. Request the ingredient list and product sheet so you can compare the intended use of each blend.",
+      "question": "What is the difference between ice melt and rock salt?",
+      "answer": "Rock salt is primarily sodium chloride. Ice melt is a broad product name that can refer to a single ingredient or a blend. Check the label to identify what is in the bag."
+    },
+    "fr": {
+      "intro": "Comparez les fondants à glace selon leurs ingrédients, les surfaces prévues et le format.",
+      "details": "Énumérez les revêtements et les zones fréquentées par les piétons ou les animaux. Demandez la liste des ingrédients et la fiche technique pour comparer les usages prévus.",
+      "question": "Quelle est la différence entre le fondant et le sel de roche?",
+      "answer": "Le sel de roche est principalement du chlorure de sodium. Le terme « fondant » peut désigner un ingrédient seul ou un mélange. L’étiquette permet d’en connaître la composition."
+    }
+  },
+  "calcium-chloride": {
+    "image": "supply-calcium-chloride",
+    "en": {
+      "intro": "Request prices for calcium chloride pellets, flakes or liquid with the concentration and pack size specified.",
+      "details": "Give the exact grade or product name already used on site. Include the desired quantity, delivery method and any requirements for a compatible spreader or tank.",
+      "question": "Why do two calcium chloride quotes look so different?",
+      "answer": "Compare concentration, format, total product weight and freight. A bag of pellets and a drum of solution have different units and handling costs."
+    },
+    "fr": {
+      "intro": "Demandez le prix du chlorure de calcium en granules, en flocons ou en solution selon la concentration et le format.",
+      "details": "Indiquez la qualité ou le nom du produit déjà utilisé. Précisez la quantité, le mode de livraison et les exigences de compatibilité avec l’épandeur ou le réservoir.",
+      "question": "Pourquoi deux offres de chlorure de calcium diffèrent-elles autant?",
+      "answer": "Comparez la concentration, le format, le poids total et le transport. Un sac de granules et un baril de solution ont des unités et des frais de manutention différents."
+    }
+  },
+  "magnesium-chloride": {
+    "image": "supply-magnesium-chloride",
+    "en": {
+      "intro": "Source magnesium chloride in flakes or liquid for a specified winter maintenance program.",
+      "details": "Quote the material specification from your maintenance plan and indicate whether the request covers a trial order or regular deliveries. Include your container and unloading requirements.",
+      "question": "What information should a product sheet include?",
+      "answer": "Look for the active ingredient, concentration, intended uses and compatibility notes. Compare the same grade and format before comparing the delivered price."
+    },
+    "fr": {
+      "intro": "Demandez du chlorure de magnésium en flocons ou en solution pour votre programme d’entretien hivernal.",
+      "details": "Reprenez la spécification de votre plan d’entretien et indiquez s’il s’agit d’un essai ou de livraisons régulières. Décrivez le contenant et les besoins au déchargement.",
+      "question": "Que devrait indiquer la fiche technique?",
+      "answer": "Repérez la matière active, la concentration, les usages prévus et les indications de compatibilité. Comparez la même qualité et le même format avant le prix livré."
+    }
+  },
+  "sodium-chloride": {
+    "image": "supply-sodium-chloride",
+    "en": {
+      "intro": "Specify sodium chloride by grade, grain size and delivery quantity for a salt supply order.",
+      "details": "If your contract names a product specification, include it with the request. Give the total volume, delivery windows, storage capacity and any need for a product analysis.",
+      "question": "Is all sodium chloride sold as road salt?",
+      "answer": "Sodium chloride describes the main ingredient. A road salt specification can also cover grain size, moisture and additives. Ask for the grade that matches the intended use."
+    },
+    "fr": {
+      "intro": "Précisez la qualité, la granulométrie et le volume de chlorure de sodium nécessaires à votre commande.",
+      "details": "Si votre contrat prévoit une spécification, joignez-la à la demande. Indiquez le volume, les plages de livraison, la capacité d’entreposage et tout besoin de certificat d’analyse.",
+      "question": "Le chlorure de sodium est-il toujours vendu comme sel de voirie?",
+      "answer": "Le chlorure de sodium désigne la matière principale. Une spécification de sel de voirie peut aussi viser la granulométrie, l’humidité et les additifs. Demandez la qualité adaptée à l’usage prévu."
+    }
+  },
+  "brine-deicer": {
+    "image": "supply-brine-deicer",
+    "en": {
+      "intro": "Price liquid brine by volume, concentration and delivery format for a winter treatment route.",
+      "details": "Identify the liquid used by your spray system, available tank capacity and connection type. Include whether the supplier will fill a fixed tank or deliver portable containers.",
+      "question": "What should I include in a repeat delivery request?",
+      "answer": "Include the volume per delivery, how much notice you can give and who can receive a shipment. Ask about minimum volumes and container returns."
+    },
+    "fr": {
+      "intro": "Obtenez un prix pour la saumure selon le volume, la concentration et le mode de livraison.",
+      "details": "Identifiez le liquide utilisé par votre système de pulvérisation, la capacité du réservoir et le raccord. Précisez si le fournisseur doit remplir une cuve fixe ou livrer des contenants mobiles.",
+      "question": "Que préciser pour des livraisons régulières?",
+      "answer": "Précisez le volume par livraison, le préavis possible et la personne qui peut recevoir le produit. Vérifiez les volumes minimaux et le retour des contenants."
+    }
+  },
+  "deicer": {
+    "image": "supply-deicer",
+    "en": {
+      "intro": "Compare solid and liquid de-icers for parking areas, walkways and building entrances.",
+      "details": "List the surface materials and how the product will be distributed. Ask suppliers to identify the ingredients, package sizes and intended applications in each proposal.",
+      "question": "Which details make two products comparable?",
+      "answer": "Compare the labelled use, concentration and coverage for the same conditions. Include equipment and delivery in the total cost for your site."
+    },
+    "fr": {
+      "intro": "Comparez les déglaçants solides et liquides pour les stationnements, les allées et les entrées.",
+      "details": "Précisez les revêtements et le mode de distribution. Demandez aux fournisseurs d’indiquer les ingrédients, les formats et les applications prévues dans chaque offre.",
+      "question": "Quels détails permettent de comparer deux produits?",
+      "answer": "Comparez l’usage indiqué, la concentration et la superficie couverte dans les mêmes conditions. Incluez le matériel et la livraison dans le coût total."
+    }
+  },
+  "traction-grit": {
+    "image": "supply-traction-grit",
+    "en": {
+      "intro": "Choose sand or graded grit for a traction program and plan for collection after the thaw.",
+      "details": "Give the requested grain size, quantity and format. If you plan to use a mechanical spreader, include its model and ask about acceptable material sizes.",
+      "question": "Does grit melt ice?",
+      "answer": "Grit adds texture to the surface. It does not melt the underlying ice. Ask for separate pricing if you also need a melting product or spring sweeping."
+    },
+    "fr": {
+      "intro": "Choisissez du sable ou un abrasif calibré pour améliorer l’adhérence et prévoyez le ramassage au dégel.",
+      "details": "Indiquez la granulométrie, la quantité et le format. Pour un épandeur mécanique, précisez le modèle et vérifiez la taille des grains acceptée.",
+      "question": "Le sable fait-il fondre la glace?",
+      "answer": "Le sable donne de la texture à la surface sans faire fondre la glace. Demandez un prix distinct pour un fondant ou pour le balayage au printemps."
+    }
+  },
+  "snow-blower-rental": {
+    "image": "equipment-snow-blowers",
+    "en": {
+      "intro": "Rent a snow blower for a single cleanup, a busy week or a longer stretch of winter.",
+      "details": "Specify the area, narrowest passage and surface type. Include the dates, pickup or delivery preference and whether you need accessories for transport.",
+      "question": "How do I compare a daily and weekly rental?",
+      "answer": "Check when the rental clock starts, how late returns are billed and whether another storm would require a new delivery. Include fuel or charging equipment in both estimates."
+    },
+    "fr": {
+      "intro": "Louez une souffleuse pour un nettoyage ponctuel, une semaine chargée ou une partie de l’hiver.",
+      "details": "Précisez la superficie, le passage le plus étroit et le revêtement. Ajoutez les dates, la préférence de ramassage ou de livraison et les accessoires de transport requis.",
+      "question": "Comment comparer une location à la journée et à la semaine?",
+      "answer": "Vérifiez le début de la location, les frais de retard et la nécessité d’une autre livraison en cas de nouvelle tempête. Incluez le carburant ou le matériel de recharge dans chaque prix."
+    }
+  },
+  "skid-steer-rental": {
+    "image": "equipment-yard",
+    "en": {
+      "intro": "Compare skid steer rentals for parking aisles, loading areas and snow piles, with the attachment priced separately.",
+      "details": "List the working area, access width, turning space and distance to the pile. Ask about a bucket, pusher or blade, the delivery window and an operator if needed.",
+      "question": "Does the rental price include a snow pusher?",
+      "answer": "The machine, attachment and delivery may be separate items. Ask for the exact attachment model and an all-in price for the dates you need."
+    },
+    "fr": {
+      "intro": "Comparez les locations de mini-chargeuses pour les voies de stationnement, les quais et les amas de neige. Faites chiffrer les accessoires séparément.",
+      "details": "Décrivez la zone de travail, la largeur des accès, l’espace de virage et la distance jusqu’au dépôt. Précisez le godet, le pousse-neige ou la lame et le besoin d’un opérateur.",
+      "question": "Le prix comprend-il un pousse-neige?",
+      "answer": "La machine, l’accessoire et la livraison peuvent être facturés séparément. Demandez le modèle précis de l’accessoire et le prix total pour les dates voulues."
+    }
+  },
+  "mini-skid-steer-rental": {
+    "image": "article-bobcat-ops",
+    "en": {
+      "intro": "Look for a compact machine that can reach courtyard paths, narrow gates and small snow storage areas.",
+      "details": "Measure gates, corners and overhead openings. Include the narrowest dimension with your request and ask for the machine width with the proposed attachment fitted.",
+      "question": "What is the difference between a mini and a full-size skid steer?",
+      "answer": "A compact model prioritizes access in tight spaces. Compare the overall width, turning space and rated capacity for the task with the larger machine."
+    },
+    "fr": {
+      "intro": "Trouvez une machine compacte pour les cours intérieures, les passages étroits et les petites zones de dépôt.",
+      "details": "Mesurez les portails, les virages et les ouvertures en hauteur. Précisez la dimension minimale et demandez la largeur de la machine avec l’accessoire installé.",
+      "question": "Qu’est-ce qui distingue le modèle compact du modèle standard?",
+      "answer": "Le modèle compact facilite l’accès aux endroits exigus. Comparez sa largeur totale, l’espace de virage et la capacité nominale à ceux de la machine standard."
+    }
+  },
+  "bobcat-rental": {
+    "image": "article-bobcat-ops",
+    "en": {
+      "intro": "Request a Bobcat loader for snow work by model, work area and preferred attachment.",
+      "details": "Tell the supplier whether you are moving piles, pushing long lanes or loading trucks. If you need a particular model, list its number and any attachments you already have.",
+      "question": "Is Bobcat a machine type or a brand?",
+      "answer": "Bobcat is a brand. A request for a compact loader can specify wheels or tracks and a preferred model, or invite comparable alternatives."
+    },
+    "fr": {
+      "intro": "Demandez une chargeuse Bobcat pour le déneigement selon le modèle, la zone de travail et l’accessoire souhaité.",
+      "details": "Précisez s’il faut déplacer des amas, dégager de longues voies ou charger des camions. Indiquez le numéro du modèle voulu et les accessoires dont vous disposez déjà.",
+      "question": "Bobcat désigne-t-il un type de machine ou une marque?",
+      "answer": "Bobcat est une marque. Une demande de chargeuse compacte peut préciser le modèle et le type de roulement, sur roues ou sur chenilles, ou accepter des équivalents."
+    }
+  },
+  "loader-rental": {
+    "image": "marketplace-used-equipment-yard",
+    "en": {
+      "intro": "Compare loader rentals for stacking snow, filling trucks and clearing wide commercial lots.",
+      "details": "Provide the number of piles, truck sizes and available space for loading. Include shift hours and the length of the rental so the supplier can quote delivery and pickup.",
+      "question": "When should I request a bucket or a pusher?",
+      "answer": "Describe both tasks if the machine will push snow across a lot and load it into trucks. A supplier can price a pusher for long passes and a bucket for loading."
+    },
+    "fr": {
+      "intro": "Comparez les chargeuses pour l’empilage, le chargement des camions et le déneigement de grandes surfaces commerciales.",
+      "details": "Indiquez le nombre d’amas, la taille des camions et l’espace de chargement. Précisez les heures de travail et la durée de location afin de chiffrer le transport.",
+      "question": "Quand faut-il demander un godet ou un pousse-neige?",
+      "answer": "Décrivez les deux tâches si la machine doit déplacer la neige puis remplir des camions. Le fournisseur pourra chiffrer un pousse-neige pour les longs passages et un godet pour le chargement."
+    }
+  },
+  "snow-plow-truck-rental": {
+    "image": "equipment-snow-plows",
+    "en": {
+      "intro": "Price a truck and plow together for a winter route or temporary fleet replacement.",
+      "details": "Include the route length, shift schedule, preferred blade and any need for a spreader. Ask what happens if the vehicle needs service during the rental.",
+      "question": "What extra charges should I check?",
+      "answer": "Ask about mileage, fuel, attachment wear, delivery and extra drivers. Confirm whether commercial snow work is included in the proposed rental."
+    },
+    "fr": {
+      "intro": "Obtenez un prix pour un camion avec lame de déneigement en vue d’une tournée ou du remplacement temporaire d’un véhicule.",
+      "details": "Indiquez la longueur du circuit, les quarts de travail, la lame souhaitée et le besoin d’un épandeur. Vérifiez les modalités de remplacement en cas de panne.",
+      "question": "Quels frais supplémentaires dois-je vérifier?",
+      "answer": "Vérifiez le kilométrage, le carburant, l’usure des accessoires, la livraison et les conducteurs supplémentaires. Confirmez que la location prévoit le déneigement commercial."
+    }
+  },
+  "salt-spreader-rental": {
+    "image": "equipment-salt-spreaders",
+    "en": {
+      "intro": "Rent a walk-behind or vehicle-mounted spreader for a short route, a storm or the winter season.",
+      "details": "Indicate the product, surface area and refill points. For a mounted spreader, provide the vehicle configuration and specify whether the rental should include fitting and removal.",
+      "question": "Is material included in a spreader rental?",
+      "answer": "Ask for separate lines for equipment, installation and materials. If you already have salt or grit, confirm that the unit can handle its grain size."
+    },
+    "fr": {
+      "intro": "Louez un épandeur à pousser ou monté sur véhicule pour un petit circuit, une tempête ou la saison.",
+      "details": "Précisez le produit, la surface et les points de remplissage. Pour un épandeur porté, indiquez la configuration du véhicule et si la location doit comprendre la pose et le retrait.",
+      "question": "Le produit à épandre est-il inclus dans la location?",
+      "answer": "Demandez des prix distincts pour le matériel, la pose et les produits. Si vous avez déjà du sel ou du sable, vérifiez si l’appareil accepte cette granulométrie."
+    }
+  },
+  "commercial-snow-insurance": {
+    "image": "insurance-commercial",
+    "en": {
+      "intro": "Organize the winter service information a property manager can bring to an insurance broker.",
+      "details": "List the properties, public entrances, tenants and winter contractors. Mark responsibility for shared paths, overnight access and follow-up inspections on the site plan.",
+      "question": "What should I bring to a coverage discussion?",
+      "answer": "Bring the current policy, contracts, property list and a sample visit report. A licensed broker can explain how the policy applies to your arrangement."
+    },
+    "fr": {
+      "intro": "Préparez les renseignements qu’un gestionnaire immobilier peut présenter à son courtier d’assurance pour l’entretien hivernal.",
+      "details": "Énumérez les immeubles, les entrées publiques, les locataires et les entrepreneurs. Sur le plan, indiquez qui s’occupe des allées communes, des accès de nuit et des inspections de suivi.",
+      "question": "Que faut-il apporter au rendez-vous avec le courtier?",
+      "answer": "Apportez la police actuelle, les contrats, la liste des immeubles et un exemple de rapport de visite. Un courtier autorisé pourra expliquer comment la police s’applique à votre situation."
+    }
+  },
+  "snow-contractor-insurance": {
+    "image": "insurance-contractor",
+    "en": {
+      "intro": "Prepare a clear description of your snow business, vehicles and subcontracted work for a broker.",
+      "details": "Separate residential, commercial and municipal routes. List equipment you own or rent, the work you subcontract and any insurance wording clients have requested.",
+      "question": "How do I describe a change in my business?",
+      "answer": "Give the date, location, equipment and tasks affected. Ask a licensed broker to review the change before relying on any assumption about coverage."
+    },
+    "fr": {
+      "intro": "Préparez une description claire de votre entreprise de déneigement, de vos véhicules et du travail confié en sous-traitance pour votre courtier.",
+      "details": "Distinguez les circuits résidentiels, commerciaux et municipaux. Énumérez les machines achetées ou louées, les tâches sous-traitées et les exigences d’assurance des clients.",
+      "question": "Comment décrire un changement dans mes activités?",
+      "answer": "Indiquez la date, les lieux, les machines et les tâches touchées. Demandez à un courtier autorisé d’examiner ce changement avant de tirer une conclusion sur la couverture."
+    }
+  },
+  "slip-and-fall-insurance": {
+    "image": "insurance-slip-fall",
+    "en": {
+      "intro": "Review how your team records winter maintenance before discussing slip-and-fall coverage with a broker.",
+      "details": "Use a sample route to explain which paths receive attention, who checks for refreezing and how a report is filed. Distinguish employee visits from contractor visits.",
+      "question": "What makes a visit record useful?",
+      "answer": "A record can connect the site, date, time and weather to the specific areas inspected and work completed. Ask your insurer which records it wants to see."
+    },
+    "fr": {
+      "intro": "Examinez la façon dont votre équipe consigne l’entretien hivernal avant de discuter de l’assurance contre les chutes avec votre courtier.",
+      "details": "À l’aide d’un trajet type, précisez les allées entretenues, la personne chargée du suivi du regel et le classement des rapports. Distinguez les visites des employés de celles des sous-traitants.",
+      "question": "Qu’est-ce qui rend un rapport de visite utile?",
+      "answer": "Un rapport peut relier le lieu, la date, l’heure et la météo aux zones inspectées et aux travaux réalisés. Demandez à l’assureur les documents qu’il souhaite consulter."
+    }
+  },
+  "used-snow-equipment": {
+    "image": "marketplace-used-equipment",
+    "en": {
+      "intro": "Prepare to compare used plows, blowers and loaders offered for sale in your area.",
+      "details": "Ask the seller for dated photos, the serial number, hours of use and maintenance records. List the accessories included and the cost of transport before comparing offers.",
+      "question": "How can I compare two used machines?",
+      "answer": "Start with the same model year and configuration. Allow for wear parts, inspection, shipping and the cost of adapting the unit to your vehicle or route."
+    }
+  },
+  "snow-equipment-listings": {
+    "image": "marketplace-listings",
+    "en": {
+      "intro": "Put together the details a buyer needs to assess a snow equipment listing before arranging a viewing.",
+      "details": "Include the make, model, year, working width, hours, current condition and pickup location. Identify each attachment and describe any repairs or missing parts.",
+      "question": "Which photographs are most helpful?",
+      "answer": "Show each side of the machine, the controls, wear surfaces and attachments. A close view of the model plate can help a buyer check compatibility."
+    }
+  },
+  "snow-forecast": {
+    "image": "tech-weather-radar",
+    "en": {
+      "intro": "Check the local forecast and compare the expected snowfall window with opening hours and scheduled deliveries.",
+      "details": "Record the forecast issue time, the period covered and whether rain or wet snow is expected. Revisit the forecast closer to the beginning of the event.",
+      "question": "Which snowfall number should I share with a crew?",
+      "answer": "Include the accumulation range, the forecast area and the time period. A total for an overnight event and a daily forecast can cover overlapping hours."
+    }
+  },
+  "snow-radar": {
+    "image": "tech-weather-radar",
+    "en": {
+      "intro": "Use the national weather radar to follow approaching precipitation and compare it with reports at the property.",
+      "details": "Choose a station near the property and check the image time. Compare successive frames for direction and speed before discussing when to check the site.",
+      "question": "Does radar show how deep the snow is on a driveway?",
+      "answer": "No. Radar images show precipitation in the atmosphere. Confirm the amount already on the ground with a local observation."
+    }
+  },
+  "snow-alerts": {
+    "image": "tech-weather-radar",
+    "en": {
+      "intro": "Find official weather notices for your area and identify who should receive a winter update at each property.",
+      "details": "Match the area named in the alert to the property and check the issue time, expected duration and next update. Keep the original notice with your route notes.",
+      "question": "Can Snow.ca send government weather warnings?",
+      "answer": "Use Environment and Climate Change Canada for active warnings and notification options. A Snow.ca quote request is separate from a weather alert subscription."
+    }
+  },
+  "storm-tracker": {
+    "image": "tech-weather-radar",
+    "en": {
+      "intro": "Follow the timing of a winter storm using forecast updates, weather radar and observations from your sites.",
+      "details": "Keep one timeline for the event. Record the first snowfall, changes between snow and rain and the latest site check, then compare those observations with the next forecast.",
+      "question": "How do I track conditions across multiple sites?",
+      "answer": "Record the time and location for each observation. Neighbouring properties can see different conditions, especially when the precipitation changes between rain and snow."
+    }
+  },
+  "snowfall-accumulation": {
+    "image": "tech-weather-radar",
+    "en": {
+      "intro": "Compare how much snow was forecast with the amount observed at a property over a specific period.",
+      "details": "Keep event accumulation separate from total snow depth. Record when the previous clearing ended and whether wind has shifted snow across the site since then.",
+      "question": "Is seasonal snowfall the same as snow depth?",
+      "answer": "No. Seasonal snowfall adds up new snow over many events. The depth at a site also reflects settling, melting, drifting and previous clearing."
+    }
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "/resources/comparisons/ice-melt-vs-salt": {
+    "image": "article-ice-melt-vs-salt",
+    "topics": [
+      "ice-melt",
+      "rock-salt"
+    ],
+    "tables": [],
+    "title": "Ice melt or rock salt?",
+    "intro": "Read the ingredients first. Two bags marketed for the same driveway can contain different products and cover very different areas.",
+    "sections": [
+      [
+        "What the label tells you",
+        "Rock salt usually refers to sodium chloride. A bag labelled ice melt might contain sodium chloride alone or a mixture with calcium or magnesium chloride. Look past the trade name and compare the ingredient list, product format and intended surface."
+      ],
+      [
+        "Compare the whole order",
+        "For a small walkway, a resealable bag may mean less waste. For a lot, compare delivered cost and the area covered under similar conditions. Include storage, handling and any equipment you need for spreading."
+      ]
+    ]
+  },
+  "/resources/cost/snow-cleaning-cost": {
+    "image": "article-snow-removal-cost",
+    "topics": [
+      "snow-shoveling",
+      "snow-hauling"
+    ],
+    "tables": [
+      1
+    ],
+    "title": "The cost of snow cleaning",
+    "intro": "A driveway, a walkway and a bank left by a municipal plow are three distinct jobs. A useful price starts with a list of the areas you want cleared.",
+    "sections": [
+      [
+        "Start with the smallest visit",
+        "List each walkway, entrance and flight of steps. Include their lengths, the width needed after clearing and the number of visits you expect. A minimum callout charge can matter more than the length of a short walkway."
+      ],
+      [
+        "Price the return trip",
+        "When a street plow passes after your driveway is clear, a ridge of snow may block the entrance again. Ask whether the return pass is included and whether it has its own scheduling window."
+      ]
+    ]
+  },
+  "/resources/cost/snow-removal-cost": {
+    "image": "article-snow-removal-cost",
+    "topics": [
+      "snow-removal",
+      "commercial-snow-removal"
+    ],
+    "tables": [
+      0,
+      2
+    ],
+    "title": "What does snow removal cost in Canada?",
+    "intro": "Compare the cost of one visit, a winter contract and commercial site maintenance using the same scope of work.",
+    "sections": [
+      [
+        "Work out your break-even point",
+        "Divide a seasonal quote by the cost of a comparable single visit. For example, an $800 season and a $100 visit break even at eight visits if the work is identical. Check whether a second trip during the same storm counts as another visit."
+      ],
+      [
+        "Look for separate charges",
+        "For a commercial property, attach a marked site plan to every request. Ask each bidder to separate plowing, hand work, ice treatment and off-site hauling. A lower plowing rate can be offset by charges for each additional task."
+      ]
+    ]
+  },
+  "/resources/guides/best-snow-blower": {
+    "image": "article-best-snow-blower",
+    "topics": [
+      "snow-blowers",
+      "snow-blower-rental"
+    ],
+    "tables": [
+      1
+    ],
+    "title": "Choosing a snow blower for Canadian winters",
+    "intro": "The machine that fits your driveway also has to fit the gate, turn at the end of the path and handle the snow left behind by the street plow.",
+    "sections": [
+      [
+        "Measure the shortest and longest runs",
+        "Record clear width at gates and between parked vehicles. Count how many passes a given machine would need to cross the driveway, then consider how often you would need to turn or redirect the discharge."
+      ],
+      [
+        "Compare the work after a storm",
+        "Light snow on a flat path and a heavy ridge across the driveway call for different capabilities. Ask for a demonstration in conditions like yours. A short rental can reveal whether a machine is comfortable to steer and store."
+      ]
+    ]
+  },
+  "/resources/guides/best-snow-blower-2026": {
+    "image": "article-snow-blower-2026",
+    "topics": [
+      "snow-blowers",
+      "snow-shovels"
+    ],
+    "tables": [
+      0
+    ],
+    "title": "2026 snow blower comparison",
+    "intro": "A shortlist of models for different Canadian winters, from wet coastal snow to wide rural driveways.",
+    "sections": [
+      [
+        "How to read the shortlist",
+        "Use the examples below to identify the type of machine you want to try. Compare the exact model code, clearing width and included accessories with the unit in the dealer’s quote."
+      ],
+      [
+        "Budget beyond the machine",
+        "For battery models, price the complete set of batteries and charger. For gas models, ask about local servicing and winter maintenance. For either type, check the cost and availability of replacement wear parts."
+      ]
+    ]
+  },
+  "/resources/guides/calcium-vs-rock-salt": {
+    "image": "article-calcium-vs-rock-salt",
+    "topics": [
+      "calcium-chloride",
+      "rock-salt"
+    ],
+    "tables": [
+      0
+    ],
+    "title": "Calcium chloride or rock salt?",
+    "intro": "Start with the product specification, then compare delivery formats and the cost of treating the same area.",
+    "sections": [
+      [
+        "Compare like with like",
+        "Rock salt is primarily sodium chloride. Calcium chloride comes in several forms, including pellets, flakes and solutions. A tonne of a liquid product includes water, so comparing gross weight alone can be misleading."
+      ],
+      [
+        "Calculate a delivered cost",
+        "Ask for a quote that identifies the grade, concentration, minimum delivery and container charges. Use the product label to compare expected coverage for the conditions at your site."
+      ]
+    ]
+  },
+  "/resources/guides/electric-snow-thrower": {
+    "image": "article-electric-snow-thrower",
+    "topics": [
+      "snow-blowers",
+      "snow-blower-rental"
+    ],
+    "tables": [
+      0
+    ],
+    "title": "Is an electric snow thrower right for you?",
+    "intro": "Estimate how long one complete pass takes, then compare that workload with the battery, charging time and storage space a machine requires.",
+    "sections": [
+      [
+        "Time one complete clearing",
+        "Include the front walk, the space between vehicles and the ridge at the street. Wet snow or a long driveway can make a nominal runtime a poor guide to whether a single charge will finish the job."
+      ],
+      [
+        "Compare complete kits",
+        "One model price may cover only the tool while another includes two batteries and a dual-port charger. Ask about replacement batteries, whether you can use packs you already own and where to obtain service."
+      ]
+    ]
+  },
+  "/resources/guides/roof-snow-load": {
+    "image": "article-roof-snow-load",
+    "topics": [
+      "roof-snow-removal",
+      "snow-hauling"
+    ],
+    "tables": [
+      2
+    ],
+    "title": "Roof snow load and professional assessment",
+    "intro": "Snow depth alone cannot tell you whether a particular roof can carry its load. Ask a qualified structural professional to assess the building.",
+    "sections": [
+      [
+        "What an assessor will need",
+        "Gather available roof drawings, inspection records and details of later additions. Note any changes in roof height, adjacent walls and equipment locations that may affect where snow collects."
+      ],
+      [
+        "What to ask a clearing contractor",
+        "Describe the building access, roof covering and areas below the work zone. Ask how the crew will protect the roof surface, manage the area below and remove snow from the property. A clearing quote and a structural assessment cover different work."
+      ]
+    ]
+  },
+  "/resources/guides/snow-plow-buying-guide": {
+    "image": "article-snow-plow-guide",
+    "topics": [
+      "snow-plows",
+      "snow-plow-truck-rental"
+    ],
+    "tables": [
+      1
+    ],
+    "title": "How to choose a snow plow",
+    "intro": "Compare the blade, mount and controls as one installation for your truck or carrier.",
+    "sections": [
+      [
+        "Match the blade to the route",
+        "For long stretches, look at how the blade angles snow toward the edge. In lots with islands, compare manoeuvrability, turning room and the distance from the last pass to the pile."
+      ],
+      [
+        "Get an installation quote",
+        "Send the installer your vehicle year, make, model and configuration. Ask them to confirm the fit and include mounts, lighting, electrical controls, labour and any vehicle changes in writing."
+      ]
+    ]
+  },
+  "/resources/guides/snow-shovel-buying-guide": {
+    "image": "article-snow-shovel-guide",
+    "topics": [
+      "snow-shovels",
+      "snow-shoveling"
+    ],
+    "tables": [
+      0
+    ],
+    "title": "Choosing a snow shovel",
+    "intro": "A broad pusher clears an open lane. A narrow scoop fits porch steps. Compare the job, blade and handle before buying.",
+    "sections": [
+      [
+        "Choose the movement first",
+        "Think about where the snow ends up. For a straight pass with room at the end, compare pushers. Where space is tight or snow needs to move over an edge, compare the weight and shape of a smaller scoop."
+      ],
+      [
+        "Check the parts that wear",
+        "Look for a replaceable edge, a handle joint you can inspect and a grip that fits a winter glove. For multiple entrances, include storage space and the cost of spare edges in your comparison."
+      ]
+    ]
+  },
+  "/resources/how-to/remove-ice": {
+    "image": "article-remove-ice",
+    "topics": [
+      "de-icing",
+      "ice-control"
+    ],
+    "tables": [],
+    "title": "Removing ice from paths and driveways",
+    "intro": "Identify where the ice forms and what feeds it. A treatment request is more useful when it describes the surface and why the ice keeps returning.",
+    "sections": [
+      [
+        "Trace the water",
+        "Look at the route from the top of the driveway to the street. Mark where runoff from a downspout, a snow pile or a shaded entrance crosses a walking path. Record when the ice returns after treatment."
+      ],
+      [
+        "Choose a treatment plan",
+        "Check product labels for intended surfaces, operating conditions and use instructions. If the problem keeps returning, ask a contractor to assess the source of the water and quote ongoing checks separately from a single treatment."
+      ]
+    ]
+  },
+  "/fr/ressources/comparaisons/fondant-vs-sel": {
+    "image": "article-ice-melt-vs-salt",
+    "topics": [
+      "ice-melt",
+      "rock-salt"
+    ],
+    "tables": [],
+    "title": "Fondant à glace ou sel de roche?",
+    "intro": "Deux sacs destinés à une même entrée peuvent avoir des compositions et des rendements différents. Commencez par la liste des ingrédients.",
+    "sections": [
+      [
+        "Lire l’étiquette",
+        "Le sel de roche est principalement composé de chlorure de sodium. Un fondant peut en contenir seul ou en mélange avec du chlorure de calcium ou de magnésium. Vérifiez la composition et les surfaces prévues."
+      ],
+      [
+        "Comparer la commande complète",
+        "Pour une petite allée, un sac refermable peut réduire les pertes. Pour un stationnement, comparez le prix livré et la superficie couverte dans des conditions semblables. Tenez compte du rangement et de l’épandeur."
+      ]
+    ]
+  },
+  "/fr/ressources/couts/cout-deneigement": {
+    "image": "article-snow-removal-cost",
+    "topics": [
+      "snow-removal",
+      "commercial-snow-removal"
+    ],
+    "tables": [
+      0
+    ],
+    "title": "Combien coûte le déneigement au Canada?",
+    "intro": "Comparez le tarif par passage au forfait saisonnier pour une même surface et les mêmes travaux.",
+    "sections": [
+      [
+        "Calculer le seuil de rentabilité",
+        "Divisez le prix de la saison par le prix d’un passage. Un forfait de 800 $ et des visites à 100 $ s’équivalent à huit passages si les travaux sont identiques. Vérifiez comment sont comptés les retours pendant une tempête."
+      ],
+      [
+        "Comparer les travaux inclus",
+        "Sur un plan, identifiez les surfaces, les marches et les accès. Demandez des prix distincts pour le pelletage, l’épandage et le transport de la neige."
+      ]
+    ]
+  },
+  "/fr/ressources/couts/cout-nettoyage-neige": {
+    "image": "article-snow-removal-cost",
+    "topics": [
+      "snow-shoveling",
+      "snow-hauling"
+    ],
+    "tables": [
+      1
+    ],
+    "title": "Le coût du nettoyage de neige",
+    "intro": "Une allée, des marches et un banc de neige en bordure de rue demandent des interventions différentes. Précisez chaque zone à dégager.",
+    "sections": [
+      [
+        "Estimer le travail manuel",
+        "Indiquez la longueur et la largeur des allées, le nombre de portes et les escaliers. Pour une petite surface, les frais minimaux de déplacement peuvent peser davantage que le temps de travail."
+      ],
+      [
+        "Prévoir le retour de la charrue",
+        "Le passage de la charrue municipale peut refermer une entrée déjà dégagée. Vérifiez si le retour est compris et demandez dans quel délai il peut avoir lieu."
+      ]
+    ]
+  },
+  "/fr/ressources/guides-pratiques/achat-pelle-neige": {
+    "image": "article-snow-shovel-guide",
+    "topics": [
+      "snow-shovels",
+      "snow-shoveling"
+    ],
+    "tables": [
+      0
+    ],
+    "title": "Choisir une pelle à neige",
+    "intro": "La bonne lame dépend du trajet à dégager et de l’endroit où déposer la neige.",
+    "sections": [
+      [
+        "Choisir le mouvement",
+        "Un poussoir large convient à une allée droite avec de l’espace au bout. Pour des marches et des coins étroits, comparez la forme et le poids des pelles plus petites."
+      ],
+      [
+        "Vérifier les pièces d’usure",
+        "Examinez le bord de la lame, la fixation du manche et la prise avec des gants d’hiver. Pour plusieurs entrées, comparez aussi les possibilités de rangement et le prix des pièces de rechange."
+      ]
+    ]
+  },
+  "/fr/ressources/guides-pratiques/retirer-la-glace": {
+    "image": "article-remove-ice",
+    "topics": [
+      "de-icing",
+      "ice-control"
+    ],
+    "tables": [],
+    "title": "Retirer la glace des allées et des entrées",
+    "intro": "Repérez les zones glacées et la provenance de l’eau. Ces renseignements facilitent le choix d’une intervention ponctuelle ou d’un suivi.",
+    "sections": [
+      [
+        "Suivre le trajet de l’eau",
+        "Repérez les endroits où l’eau provenant d’une gouttière, d’un banc de neige ou d’une entrée ombragée traverse le passage. Notez à quel moment la glace revient après un traitement."
+      ],
+      [
+        "Préparer une demande de déglaçage",
+        "Consultez les usages et les consignes du fabricant pour le revêtement en place. Si le problème revient, demandez une évaluation de la source d’eau et un prix distinct pour les visites de suivi."
+      ]
+    ]
+  },
+  "/fr/ressources/guides/chlorure-calcium-vs-sel": {
+    "image": "article-calcium-vs-rock-salt",
+    "topics": [
+      "calcium-chloride",
+      "rock-salt"
+    ],
+    "tables": [],
+    "title": "Chlorure de calcium ou sel de roche?",
+    "intro": "Comparez les spécifications du produit, les formats de livraison et le coût pour une même superficie.",
+    "sections": [
+      [
+        "Distinguer les formats",
+        "Le sel de roche est surtout composé de chlorure de sodium. Le chlorure de calcium se vend en granules, en flocons ou en solution. Une tonne de solution comprend le poids de l’eau."
+      ],
+      [
+        "Calculer le prix livré",
+        "Demandez la concentration, le volume minimal et les frais de contenant. Utilisez les indications de l’étiquette pour comparer la superficie couverte selon les conditions du site."
+      ]
+    ]
+  },
+  "/fr/ressources/guides/meilleure-souffleuse-2026": {
+    "image": "article-snow-blower-2026",
+    "topics": [
+      "snow-blowers",
+      "snow-shovels"
+    ],
+    "tables": [
+      0
+    ],
+    "title": "Comparatif des souffleuses 2026",
+    "intro": "Des modèles pour différents hivers canadiens, de la neige mouillée des régions côtières aux longues entrées rurales.",
+    "sections": [
+      [
+        "Lire la sélection",
+        "Utilisez les exemples pour choisir le type de machine à essayer. Comparez le numéro du modèle, la largeur de travail et les accessoires compris avec l’offre du détaillant."
+      ],
+      [
+        "Prévoir les autres dépenses",
+        "Pour une machine à batterie, vérifiez le prix des batteries et du chargeur. Pour un modèle à essence, renseignez-vous sur l’entretien local. Comparez aussi la disponibilité des pièces d’usure."
+      ]
+    ]
+  }
+}
