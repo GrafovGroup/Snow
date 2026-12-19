@@ -31,9 +31,8 @@ def assets():
         shutil.copyfile(BRAND/(src+'.svg'), dst/(dest+'.svg'))
     shutil.copyfile(dst/'mark.svg', OUT/'icon.svg')
     shutil.copyfile(dst/'polar.webp', OUT/'og-default.webp')
-    fonts = ROOT/'site/_next/static/media'
-    for name, prefix in [('geist','caa3a'),('mono','797e4')]:
-        shutil.copyfile(next(fonts.glob(prefix+'*.woff2')), dst/(name+'.woff2'))
+    for src, dest in seo.MEDIA_ALIASES.items():
+        shutil.copyfile(ROOT / 'site' / src[1:], OUT / dest[1:])
     if not (OUT/'images').exists():
         shutil.copytree(ROOT/'site/images', OUT/'images')
 

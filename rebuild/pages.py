@@ -379,6 +379,18 @@ class Interior:
         if not slug:
             body += self.comparison(topic)
         pairs = [(copy['question'], copy['answer'])]
+        if not slug and topic == 'snow-melters':
+            pairs.append((
+                self.t('What should I include in a snow melter maintenance or repair request?',
+                       'Que dois-je préciser pour l’entretien ou la réparation d’une fondeuse à neige?'),
+                self.t('Include the make, model, operating hours and location. Describe the issue or the maintenance you need, and ask the supplier to confirm service availability, travel charges and parts lead times.',
+                       'Indiquez la marque, le modèle, les heures de fonctionnement et le lieu. Décrivez le problème ou l’entretien souhaité. Demandez au fournisseur de confirmer ses disponibilités, les frais de déplacement et les délais pour les pièces.')))
+        if not slug and topic == 'snow-pushers':
+            pairs.append((
+                self.t('Which loader attachments fit my machine?',
+                       'Quels accessoires conviennent à ma chargeuse?'),
+                self.t('Send the loader model, coupler type and the width of the narrowest passage. Ask the supplier to check the attachment weight and hydraulic requirements against your machine’s specifications.',
+                       'Précisez le modèle de la chargeuse, le type d’attache et la largeur du passage le plus étroit. Demandez au fournisseur de vérifier le poids et les besoins hydrauliques de l’accessoire selon les spécifications de votre chargeuse.')))
         if not informational:
             if slug:
                 q = self.t(f'How do I check availability in {place}?', f'Comment vérifier la disponibilité à {place}?')

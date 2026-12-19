@@ -2,7 +2,7 @@
 
 [Desktop](previews/desktop.jpg) · [Mobile](previews/mobile.jpg) · [Français](previews/french.jpg) · [Services](previews/services.jpg) · [Montréal](previews/montreal.jpg) · [Quote form](previews/quote.jpg) · [Polar logo](ice-crystal/01-polar/logo-standard.svg)
 
-This is the source for the bilingual rebuild. The [December 16 capture](../README.md), including its original HTML and checksums, remains independent. Only the generated WHC release belongs in the public document root.
+This is the source for the bilingual rebuild. The [December 16 capture](../README.md), including its original HTML and checksums, remains independent. Deploy the generated WHC release and preserve the host’s search ownership and certificate validation files.
 
 ## Build and preview
 
@@ -27,6 +27,8 @@ Open the [English homepage](http://127.0.0.1:8798/), [French homepage](http://12
 
 ## Quote requests, messages and signups
 
+The bilingual footer, quote and contact pages display **(888) 471 - SNOW (7669)**. Call links dial `+18884717669`. Keep the numeric phone number and its public label together in [seo.py](seo.py). The form recovery links reuse the footer details.
+
 All ten English and French forms use the [Snow.ca Formspree workflow](https://formspree.io/forms/xqpbdvav/workflow). The verified notification address is `info@snow.ca`. Manage the recipient in Formspree. The public endpoint is defined once in [seo.py](seo.py). The account’s submission archive and spam filtering are enabled. Check the Formspree dashboard for submissions, spam, file storage and account limits.
 
 [templates.py](templates.py) builds multipart HTML POST forms with a localized subject, request type, page, language and a spam trap. They support ordinary HTML submission without JavaScript. The [Vanilla JS handler](assets/site.js) uses the browser’s FormData and fetch APIs for inline feedback, field validation and duplicate-click prevention. It preserves input if delivery fails or cannot be confirmed. Quote requests can include up to five JPEG, PNG or WebP photos of 5 MiB each. Browser checks are for user feedback. The receiving service controls server-side acceptance.
@@ -38,10 +40,19 @@ Production allows Formspree in both the form and connection policies. The legacy
 ```sh
 python3 tools/verify.py
 python3 rebuild/tests/routes.py --apache
+python3 rebuild/tests/url_parity.py --apache
 node rebuild/tests/interactions.cjs --proofs
 ```
 
 The route fixture needs Apache 2.4 and OpenSSL. Browser tests use Node, Playwright and Chrome. Use `CHROME_PATH` to specify an executable. All form submissions in the test suite are intercepted locally. The `--proofs` switch refreshes the preview images. Use `--forms-only` to skip the layout checks. A live submission creates a real Formspree record and email.
+
+## Search continuity
+
+The [URL comparison](tests/url_parity.py) checks all 10,710 original requests against the release. It verifies page canonicals, language and crawler directives, quote parameters, redirects and media. Run it without `--apache` for the inventory check alone. The [sitemap](https://snow.ca/sitemap.xml) retains the original 2,972 distinct addresses, lists 833 additional indexable pages and omits the four existing noindex entrances. The duplicate French homepage listing has been removed.
+
+Use the HTTPS property `https://snow.ca/` in [Google Search Console](https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fsnow.ca%2F) and [Bing Webmaster Tools](https://www.bing.com/webmasters/sitemaps?siteUrl=https://snow.ca/). Preserve both the Google HTML verification file and `BingSiteAuth.xml` in the WHC document root. They are separate from the release ZIP. On a new host restore them from the deployment backup or obtain them from the corresponding account. Leave earlier verification tags and DNS records in place.
+
+Known malformed links have explicit permanent redirects. A URL with an arbitrary numeric suffix still returns 404. Old image requests, font paths and map graphics lead to the corresponding static media. The former Next.js JavaScript and CSS bundles are retired.
 
 ## WHC deployment
 

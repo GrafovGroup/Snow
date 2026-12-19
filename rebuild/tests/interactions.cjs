@@ -57,6 +57,11 @@ if(!formsOnly)for(const width of [320,390,768,1024,1100,1280,1440]){
     const errors=[];
     if(document.documentElement.scrollWidth>innerWidth+1)errors.push('overflow '+document.documentElement.scrollWidth);
     if(!document.querySelector('main h1'))errors.push('heading');
+    if(!document.querySelector('.sitefoot a[href^="tel:"]'))errors.push('missing phone');
+    for(const a of document.querySelectorAll('a[href^="tel:"]')){
+      if(a.getAttribute('href')!=='tel:+18884717669'||a.textContent.trim()!=='(888) 471 - SNOW (7669)')errors.push('phone link');
+    }
+    if(/888-471-(SNOW|7669)/.test(document.body.innerText))errors.push('old phone display');
     const brand=document.querySelector('.brand'),actions=document.querySelector('.head-actions');
     if(brand.getBoundingClientRect().right>actions.getBoundingClientRect().left)errors.push('nav');
     for(const img of document.images)if(img.loading!=='lazy'&&img.complete&&!img.naturalWidth)errors.push(img.src);
@@ -143,6 +148,8 @@ for(const url of ['/quote','/fr/soumission','/contact','/fr/contact','/crew','/f
   reply={status:200,body:'Not JSON'};
   await send.click();
   await p.waitForFunction(()=>document.querySelector('.request [role=status]').textContent.includes('info@snow.ca'));
+  assert.equal(await status.locator('a[href="tel:+18884717669"]').innerText(),'(888) 471 - SNOW (7669)');
+  assert.equal(await status.locator('a[href="mailto:info@snow.ca"]').innerText(),'info@snow.ca');
   assert.equal(await p.inputValue('[name=email]'),'other@example.invalid');
  }
  reply={status:200,json:fr?{next:'/thanks'}:{ok:true}};

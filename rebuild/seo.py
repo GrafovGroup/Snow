@@ -21,11 +21,13 @@ CONTENT = HERE.parent / 'archive/content'
 BASE = 'https://snow.ca'
 BRAND = 'Snow.ca'
 PHONE = '+1-888-471-7669'
+PHONE_DISPLAY = '(888) 471 - SNOW (7669)'
+PHONE_HREF = 'tel:' + PHONE.replace('-', '')
 EMAIL = 'info@snow.ca'
 FORMSPREE = 'https://formspree.io/f/xqpbdvav'
 # Advance this timestamp for each release. Repeated builds of a given
 # release use identical ZIP file times and therefore identical bytes.
-RELEASE_TIME = (2026, 12, 19, 17, 0, 0)
+RELEASE_TIME = (2026, 12, 19, 18, 10, 0)
 # The English and French guides were rewritten for this edition.
 GUIDES_REVISED = '2026-12-19'
 
@@ -165,6 +167,56 @@ def _repair_routes():
         '/fr/assurance/propriete-hivernale': '/fr/assurance/biens-d-hiver',
         '/resources/how-to/snow-shovel-buying-guide': '/resources/guides/snow-shovel-buying-guide',
     }
+    # Confirmed pre-launch crawl errors. Match just these observed typos.
+    # Arbitrary numbered paths and future real slugs must stay independent.
+    numbered = (
+        '/cabinet2',
+        '/equipment/rentals/bobcat10',
+        '/equipment/rentals/mini-skid-steer9',
+        '/equipment/rentals/skid-steer8',
+        '/equipment/rentals/snow-blower7',
+        '/equipment/rentals6',
+        '/equipment/salt-spreaders3',
+        '/equipment/snow-blowers0',
+        '/equipment/snow-melters4',
+        '/equipment/snow-plows1',
+        '/equipment/snow-pushers5',
+        '/equipment/snow-shovels2',
+        '/fr/equipement/chasse-neige1',
+        '/fr/equipement/fondeuses-a-neige4',
+        '/fr/equipement/location/bobcat3',
+        '/fr/equipement/location/mini-chargeuse7',
+        '/fr/equipement/pelles-a-neige2',
+        '/fr/equipement/pousseurs-a-neige5',
+        '/fr/fournitures/chlorure-de-calcium2',
+        '/fr/fournitures/chlorure-de-sodium4',
+        '/fr/fournitures/fondant-a-glace0',
+        '/fr/fournitures/sable-de-traction7',
+        '/fr/fournitures/sel-de-deglacage1',
+        '/fr/services/controle-de-glace7',
+        '/fr/services/deblaiement-de-neige3',
+        '/fr/services/deglacage6',
+        '/fr/services/deneigement-residentiel2',
+        '/fr/services/deneigement0',
+        '/fr/services/pelletage-de-neige4',
+        '/fr/services/transport-de-neige9',
+        '/insurance3',
+        '/supplies/calcium-chloride2',
+        '/supplies/deicer6',
+        '/supplies/ice-melt0',
+        '/supplies/rock-salt1',
+        '/supplies/sodium-chloride4',
+        '/supplies/traction-grit7',
+        '/technology/dispatch1',
+        '/technology/weather-intelligence0',
+    )
+    routes.update({p: re.sub(r'[0-9]+$', '', p) for p in numbered})
+    routes.update({
+        '/services/windrow-clearing': '/services/residential-snow-removal',
+        '/services/snowmelter-maintenance-and-repair': '/equipment/snow-melters',
+        '/equipment/loader-attachments': '/equipment/snow-pushers',
+        '/equipment/snow-machines': '/equipment',
+    })
     for issue in _csv('link-issues'):
         if issue['issue'] in ('anchor destination', 'breadcrumb destination', 'Service URL'):
             routes[issue['target']] = issue['expected_target']
@@ -179,6 +231,25 @@ def _repair_routes():
 
 
 REDIRECTS = _repair_routes()
+
+
+def _media_aliases():
+    """Only the archived fonts and map graphics have static replacements."""
+    media = HERE.parent / 'site/_next/static/media'
+    aliases = {}
+    for file in sorted(media.iterdir()):
+        if not re.fullmatch(r'[\w.~\-]+\.(?:woff2|png)', file.name):
+            continue
+        name = file.name
+        if name.startswith('caa3a2e1cccd8315-'):
+            name = 'geist.woff2'
+        elif name.startswith('797e433ab948586e-'):
+            name = 'mono.woff2'
+        aliases['/_next/static/media/' + file.name] = '/assets/' + name
+    return aliases
+
+
+MEDIA_ALIASES = _media_aliases()
 
 
 def other(path):
@@ -305,8 +376,8 @@ _INTRO = {
             'Explorez les services de déneigement et de déglaçage, la location et les fournitures d’hiver au Canada. Demandez une soumission en français.'),
     '/about': ('About Snow.ca', 'Learn how Snow.ca helps Canadians compare snow removal, ice control, equipment and supplies for winter maintenance.'),
     '/fr/a-propos': ('À propos de Snow.ca', 'Découvrez comment Snow.ca aide les Canadiens à comparer les services de déneigement, les équipements et les fournitures d’hiver.'),
-    '/contact': ('Contact Snow.ca', f'Call 1-888-471-7669 or email {EMAIL} about snow removal, equipment, supplies or a quote request.'),
-    '/fr/contact': ('Joindre Snow.ca', f'Appelez au 1-888-471-7669 ou écrivez à {EMAIL} au sujet du déneigement, de l’équipement ou d’une soumission.'),
+    '/contact': ('Contact Snow.ca', f'Call {PHONE_DISPLAY} or email {EMAIL} about snow removal, equipment, supplies or a quote request.'),
+    '/fr/contact': ('Joindre Snow.ca', f'Appelez au {PHONE_DISPLAY} ou écrivez à {EMAIL} au sujet du déneigement, de l’équipement ou d’une soumission.'),
     '/privacy': ('Privacy policy', 'Learn what information Snow.ca collects through this website, how it is used and how to ask a privacy question.'),
     '/fr/confidentialite': ('Politique de confidentialité', 'Découvrez quels renseignements Snow.ca recueille sur son site, leur utilisation et comment poser une question sur la confidentialité.'),
     '/terms': ('Terms of use', 'Read the terms for using Snow.ca, reviewing site information and submitting a request for a quote.'),
@@ -572,9 +643,13 @@ def htaccess(staging=False):
     repairs = '\n'.join(
         f'RewriteRule ^{src}(?:/index\\.html|\\.html|/+)?$ __BASE__{dest} [R=301,L]'
         for src, dest in _repair_rules())
+    media = '\n'.join(
+        f'RewriteRule ^{re.escape(src[1:])}$ __BASE__{dest} [R=301,L]'
+        for src, dest in MEDIA_ALIASES.items())
     template = (SERVER / 'htaccess').read_text(encoding='utf-8')
     return (template.replace('__HOST__', host).replace('__STAGE__', stage)
             .replace('__FORMS__', forms).replace('__LEGACY__', legacy)
+            .replace('__MEDIA__', media)
             .replace('__REPAIRS__', repairs).replace('__BASE__', '' if staging else BASE))
 
 
@@ -607,7 +682,7 @@ def _guide(fr=False):
     for topic, routes in NATIONAL.items():
         if routes[0].startswith('/services/'):
             lines.append(f'- [{TOPICS[topic][fr]}]({BASE}{routes[fr]})')
-    lines.extend(['', '## Contact', '', '- ' + PHONE, '- ' + EMAIL, '',
+    lines.extend(['', '## Contact', '', '- ' + PHONE_DISPLAY, '- ' + EMAIL, '',
                   f'- [English]({BASE}/llms.txt)', f'- [Français]({BASE}/fr/llms.txt)',
                   f'- [Sitemap]({BASE}/sitemap.xml)', ''])
     return '\n'.join(lines)
@@ -643,6 +718,7 @@ def package(out):
                 'assets/reverse.svg', 'assets/geist.woff2', 'assets/mono.woff2'}
     required.update((p[1:] + '/' if p != '/' else '') + 'index.html' for p in PAGES)
     required.update(p[1:] for p in _SIZES if p.startswith('/images/'))
+    required.update(dest[1:] for dest in MEDIA_ALIASES.values())
     for path in sorted(out.rglob('*')):
         key = path.relative_to(out).as_posix()
         if path.is_symlink():

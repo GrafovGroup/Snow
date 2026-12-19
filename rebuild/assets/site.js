@@ -140,6 +140,17 @@
       status.textContent = message;
       target.focus();
     };
+    const failed = message => {
+      const contactLink = scheme => {
+        const source = $('.sitefoot a[href^="' + scheme + ':"]');
+        const link = source.cloneNode(false);
+        link.textContent = source.textContent;
+        return link;
+      };
+      status.replaceChildren(message, text(' Call ', ' Appelez au '), contactLink('tel'),
+        text(' or email ', ' ou écrivez à '), contactLink('mailto'), '.');
+      status.focus();
+    };
     const validate = input => {
       const value = input.value.trim();
       if (!value && input.required) return text('This field is required.', 'Ce champ est obligatoire.');
@@ -201,7 +212,7 @@
         return;
       }
       if (field('_gotcha').value) {
-        report(text('Unable to send. Please contact info@snow.ca.', 'Envoi impossible. Écrivez à info@snow.ca.'));
+        failed(text('Unable to send.', 'Envoi impossible.'));
         return;
       }
       const data = new FormData(form);
@@ -224,11 +235,11 @@
           credentials:'omit', redirect:'error', signal:controller.signal
         });
         if (response.status === 429) {
-          report(text('Too many requests. Please wait a few minutes and try again.', 'Trop de demandes. Patientez quelques minutes et réessayez.'));
+          failed(text('Too many requests. Please wait a few minutes and try again.', 'Trop de demandes. Patientez quelques minutes et réessayez.'));
           return;
         }
         if (response.status === 413) {
-          report(text('Please reduce the size of your submission and try again.', 'Réduisez la taille de votre envoi et réessayez.'));
+          failed(text('Please reduce the size of your submission and try again.', 'Réduisez la taille de votre envoi et réessayez.'));
           return;
         }
         const result = await response.json();
@@ -250,9 +261,9 @@
             ? text('Check your email address.', 'Vérifiez votre adresse courriel.')
             : text('Check this entry.', 'Vérifiez ce champ.'));
         }
-        if (!review()) report(text('Your message wasn’t accepted. Please try again or email info@snow.ca.', 'Envoi refusé. Réessayez ou écrivez à info@snow.ca.'));
+        if (!review()) failed(text('Your message wasn’t accepted. Please try again.', 'Envoi refusé. Réessayez.'));
       } catch {
-        report(text('We couldn’t confirm delivery. Please contact info@snow.ca or call 1-888-471-7669.', 'Envoi non confirmé. Écrivez à info@snow.ca ou appelez le 1-888-471-7669.'));
+        failed(text('We couldn’t confirm delivery.', 'Envoi non confirmé.'));
       } finally {
         clearTimeout(timer);
         form.removeAttribute('aria-busy');

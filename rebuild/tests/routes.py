@@ -72,6 +72,7 @@ def fixture(public):
                  'assets/interior.js', 'assets/mark.svg', 'assets/reverse.svg', 'assets/geist.woff2',
                  'assets/mono.woff2']
     resources.extend(p[1:] for p in seo._SIZES if p.startswith('/images/'))
+    resources.extend(p[1:] for p in seo.MEDIA_ALIASES.values())
     for name in resources:
         file = public / name
         file.parent.mkdir(exist_ok=True, parents=True)
@@ -210,6 +211,14 @@ def check_apache(public):
                 check(path + '/', 308, path)
         for source, dest in seo.REDIRECTS.items():
             check(source + '?src=test', 301, dest + '?src=test')
+        check('/supplies/rock-salt1', 301, '/supplies/rock-salt')
+        check('/fr/equipement/location/bobcat3', 301, '/fr/equipement/location/bobcat')
+        check('/equipment/rentals/bobcat10/', 301, '/equipment/rentals/bobcat')
+        check('/supplies/rock-salt99', 404)
+        check('/_next/static/media/797e433ab948586e-s.p.09zddjkbdep5a.woff2', 301, '/assets/mono.woff2')
+        for source, dest in seo.MEDIA_ALIASES.items():
+            check(source, 301, dest)
+            check(dest, content=dest[1:])
         staging = False
         rules.write_text(seo.htaccess())
         for endpoint in ['/submit.php', '/submit.php/test', '/SUBMIT.PHP', '/api/other']:

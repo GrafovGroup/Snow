@@ -58,6 +58,9 @@ RewriteRule ^quote(?:/index\.html|\.html|/+)?$ __BASE__/fr/soumission [R=308,L]
 RewriteCond %{QUERY_STRING} (?:^|&)url=(?:%2F|/)images(?:%2F|/)(cities|cities-snow|hero|crew)(?:%2F|/)([a-z0-9-]+\.webp)(?:&|$) [NC]
 RewriteCond %{DOCUMENT_ROOT}/images/%1/%2 -f
 RewriteRule ^_next/image$ __BASE__/images/%1/%2 [R=301,L,QSD]
+# Archived fonts and graphics, plus an earlier build of Geist Mono.
+__MEDIA__
+RewriteRule ^_next/static/media/797e433ab948586e-s\.p\.09zddjkbdep5a\.woff2$ __BASE__/assets/mono.woff2 [R=301,L]
 RewriteRule ^_next(?:/|$) - [R=404,L]
 
 # Repair archived anchor, metadata and language destinations in one hop.

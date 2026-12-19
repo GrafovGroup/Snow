@@ -157,6 +157,7 @@ a,button,summary{touch-action:manipulation;transition:color .16s,background-colo
 .submitrow a{font-size:14px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
 .request [role=status]:not(:empty),.requested{margin-top:16px;background:#fef2ed;color:#96300e;border-radius:8px;padding:15px;font-size:15px;font-weight:490;overflow-wrap:anywhere}
 .request [aria-invalid=true]{border-color:#b33011}
+.request [role=status] a{display:inline-block;max-width:100%;font-weight:640;text-decoration:underline;text-underline-offset:3px}
 .request .field-error{display:block;color:#96300e;margin-top:6px;font-size:14px;font-weight:500}
 .request [aria-invalid=true],.request [role=status]{scroll-margin-top:100px}
 .request[aria-busy=true] [role=status]{color:#124272;background:#edf6ff}

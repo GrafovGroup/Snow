@@ -24,6 +24,8 @@ def icon(key):
 
 LEAF = '<svg class="leaf" aria-hidden="true" viewBox="0 0 32 32" fill="currentColor"><path d="m16 1 3.1 6.1 3.3-1.9-1.7 10.1 4.5-5 1.1 2.6 4.9-.9-1.6 5 2.2 1.1-8.5 6 1.2 2.4-7.8-1.2.2 5.7h-1.8l.2-5.7-7.8 1.2 1.2-2.4-8.5-6L2.4 17 .8 12l4.9.9 1.1-2.6 4.5 5L9.6 5.2l3.3 1.9z"/></svg>'
 ARR, GO = icon('arrow'), icon('go')
+CALL = f'<a href="{seo.PHONE_HREF}">{icon("phone")}{seo.PHONE_DISPLAY}</a>'
+EMAIL = f'<a href="mailto:{seo.EMAIL}">{icon("mail")}{seo.EMAIL}</a>'
 
 
 def local(path, fr):
@@ -93,8 +95,8 @@ def footer(fr):
     groups = ''.join('<div><h2>'+title+'</h2>'+''.join(link(url,label,fr) for url,label in items)+'</div>' for title,items in groups)
     return f"""<footer class="sitefoot"><div class="wrap">
     <div class="footgrid"><div><a href="{local('/',fr)}"><img src="/assets/reverse.svg" width="170" height="35" alt="Snow.ca"></a>
-    <a href="tel:+18884717669">{icon('phone')}1-888-471-7669</a>
-    <a href="mailto:info@snow.ca">{icon('mail')}info@snow.ca</a>
+    {CALL}
+    {EMAIL}
     {link('/quote',t('Get a quote','Soumission'),fr,'footquote',ARR)}</div>{groups}</div>
     <div class="footline"><span>{LEAF} © 2026 Snow.ca</span>{link('/privacy',t('Privacy','Confidentialité'),fr)}{link('/terms',t('Terms','Conditions'),fr)}</div>
     </div></footer>"""
@@ -104,6 +106,10 @@ def shell(page, body):
     path = page['path']
     fr = page['language']=='fr'
     t = lang(fr)
+    # Keep the dated policy text in the archive, formatting the number at display time.
+    if path in (local('/privacy',fr), local('/terms',fr)):
+        call = f'<a href="{seo.PHONE_HREF}">{seo.PHONE_DISPLAY}</a>'
+        body = body.replace('888-471-SNOW (888-471-7669)', call).replace('888-471-SNOW', call)
     return f"""<!doctype html>
 <html lang="{t('en','fr')}-CA"><head>
 {seo.head(page)}
@@ -288,9 +294,9 @@ def lead(page):
     return f"""<main class="leadpage" id="main" tabindex="-1"><div class="wrap lead-grid">
     <div><nav class="crumb"><a href="{local('/',fr)}">{t('Home','Accueil')}</a> / {title}</nav>
     <h1>{title}<span>.</span></h1><p>{intro}</p>
-    <aside class="helpline"><a href="tel:+18884717669">{icon('phone')}1-888-471-7669</a>
+    <aside class="helpline">{CALL}
     <small>{t('Daily in winter, 7 a.m. to 11 p.m. ET','Tous les jours en hiver, de 7 h à 23 h HE')}</small>
-    <a href="mailto:info@snow.ca">{icon('mail')}info@snow.ca</a>{next_link}</aside></div>
+    {EMAIL}{next_link}</aside></div>
     {content}</div></main>"""
 
 
